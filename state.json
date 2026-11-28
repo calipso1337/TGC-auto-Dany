@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795270318.6987174,
-   "title": "Стив Мартин и Селена Гомес в Лондоне: трейлер 6 сезона «Убийств в одном здании»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxObFVpZDktN183LVJxbzduVGktTFgwUjd2TjlWdmdkX29kYklvd19MU0JvR2VGY0VReTBEWWhKeUt4UDNxOG4yUDZoajA4LVE2T2dheUh5cWpNX1hPYnlPUVByWUYwLWFyb2pZc2FkWUI3UmxxRU5DWTZyTzREb0VXSGFmWnBqeTdHZURRbDdRdzJnY2NZR1h0WGFUY3NBNmt6QlZadGJOM3pIalFKY3l1aURkTHJwYlpMU3ZOcFMzNDM2RUMyR2drSUNVcUw?oc=5"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795273942.2318559,
    "title": "Новый фильм франшизы «Пятница, 13-е» получил название «Jason»",
    "rubric": "Премьера",
@@ -1418,7 +1409,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
+  },
+  {
+   "ts": 1795877572.2653558,
+   "title": "«Бегущий по лезвию 2099» столкнулся с бомбардировкой отзывами",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/blade-runner-2099-rotten-tomatoes-audience-score/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg"
   }
  ],
- "last_post_hour": "2026-11-28 16"
+ "last_post_hour": "2026-11-28 17"
 }
