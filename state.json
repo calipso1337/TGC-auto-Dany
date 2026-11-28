@@ -1,24 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795263103.0273852,
-   "title": "Джеки Чан возвращается в «Час пик 4»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144251/"
-   ],
-   "image": "tmdb"
-  },
-  {
-   "ts": 1795266653.8078008,
-   "title": "Брэд Питт не прочь сыграть злодея в «Бонде» с Паттинсоном",
-   "rubric": "Слухи",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOHAxdFloRUU5YlhIMFJMSWg2UkUwUkFRUFpwcWk5ekNyU2dnWGFUcERIb1Y5UmRKYjBCQkcxdl91MTkxamJJajVldllvVm1mQm9WQ0RiSXIwWEx2MDcwYTFLQThtNHFqQ1E4M29sd3lPc0RHUXF0cGVuVnZrNDhoMnVNaTJIRnItdGVBS3E2RElTUkxyZFJrd1RHZm9JUWVBbHc3MEdnVXhMVXlzSUFtQ05LNHhtSlJUMVp5dQ?oc=5"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795270318.6987174,
    "title": "Стив Мартин и Селена Гомес в Лондоне: трейлер 6 сезона «Убийств в одном здании»",
    "rubric": "Трейлер",
@@ -1426,7 +1408,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg"
+  },
+  {
+   "ts": 1795873901.1254117,
+   "title": "Режиссеры «Мстителей: Судный день» намекнули на адаптацию «Династии М»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://screenrant.com/avengers-doomsday-house-of-m-scarlet-witch-russo-brothers/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
   }
  ],
- "last_post_hour": "2026-11-28 15"
+ "last_post_hour": "2026-11-28 16"
 }
