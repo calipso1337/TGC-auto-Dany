@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795295376.245865,
-   "title": "Тейлор Шеридан меняет жанр в спин-оффе «Короля Талсы»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/taylor-sheridan-frisco-king-switch-genres-comedy/"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795298916.3349893,
    "title": "Лука Гуаданьино подтвердил отмену новой экранизации «Американского психопата»",
    "rubric": "Слухи",
@@ -1405,7 +1396,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/kM7DZa6GwwjAohqY5CcXgffHHv4.jpg"
+  },
+  {
+   "ts": 1795901625.1510806,
+   "title": "Скотт Кан и Кейси Аффлек готовы вернуться в «Ocean's 14»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://screenrant.com/oceans-14-return-scott-caan-casey-affleck-response/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4CHlGJ9lUN97SsdUpMCA8pvvp1F.jpg"
   }
  ],
- "last_post_hour": "2026-11-28 23"
+ "last_post_hour": "2026-11-29 00"
 }
