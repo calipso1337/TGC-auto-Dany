@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795273942.2318559,
-   "title": "Новый фильм франшизы «Пятница, 13-е» получил название «Jason»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUs4alVYSXRudmVnaThfWnlUSUltUHdTbnZZTU9hbThEQjRwQWVwNVdiTG4zUEgyWk50VnNqVVlRaXNFYTFuUmtQMXFxbWhPdXBzMUVUdHYxQnBwTzE5QTN1VWhYN2xKWUJlUTlJVU4xVFBlUzVhRERDQ1dCRFpsSGo0U191NDdiWnJ3MVNxd1JCdXFrN19UZWFVVzR4WmxXaEpDcFZ3ajhsamVTeXU4cklIeWFwcXd6eVF5bms1OTdaVW1xTVNXN2xxclk?oc=5"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/j1PzqAMU4LzUnz60q9EEqmeX24n.jpg"
-   ]
-  },
-  {
    "ts": 1795277295.8361866,
    "title": "Роберт Паттинсон стал новым Джеймсом Бондом",
    "rubric": "Кастинг",
@@ -1419,7 +1407,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg"
+  },
+  {
+   "ts": 1795880449.0700195,
+   "title": "Вышел трейлер второго сезона сериала «Красная Поляна»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNejFDVFBRV25OS2I5SUlrc1lKSmhQcnJiWlFWclk2RVpPYUdsYzJtcVhRY2d1R3NSQnN1UkdCY1h3VUloek5kODRlZWs5ZWI3WVp6Ql9qTTNrdjdVc1FCLTJiTkt5eU1vZzdpSkVLUmpoR2lWSEhQdW9UUWdWTGNoakxjbi1nU0xuQS1BMDIySEEyeHIzNGdDdHlDMWRuejhVQ2MtQ3owM0ppbFZZLVkyYk52Wl9IeXJacE9SdkVSLW9PV2hYdGNnam1iMEpHSFMzUnFfY253?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-11-28 17"
+ "last_post_hour": "2026-11-28 18"
 }
