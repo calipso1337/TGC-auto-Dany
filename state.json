@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795298916.3349893,
-   "title": "Лука Гуаданьино подтвердил отмену новой экранизации «Американского психопата»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://screenrant.com/american-psycho-remake-canceled-luca-guadagnino/"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795316959.6674964,
    "title": "Махершала Али заявил, что два «Оскара» не помогают ему получать роли",
    "rubric": "Индустрия",
@@ -1406,7 +1397,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/4CHlGJ9lUN97SsdUpMCA8pvvp1F.jpg"
+  },
+  {
+   "ts": 1795905560.753337,
+   "title": "«Голодные игры: Рассвет на жнитве» лидируют в праздничный уикенд",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQV9xTlNUbXh3UjkyMEFDV0FOQjJnRFBkY25NNDNJLVJuLS1JclJmV2VSdnlyc2tWSjgxQTFTSkk0TGg5VkRtdTlNdkxETmFoZzRfa0xfNHlTNFZCRHoxZWhQRVJHRFZwNzZYcGhjTU8xWWp3VXNzdEtSWkVTdy1qNnhLQnF5REVnRVlaVndORjJFUDNJRGdsV3ptRDVjWjVfc0lUY2VRRjU3RldMY1ZTMlNWaw?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEZSRUxVaFRwNTdQOWU0UkFYOERzU2h6SFhWNE1TNTNtVzRsQWRPdlB1aFgxb01fWFMxUlpPR1d6SHVkMEJWdjV1OWRjcDlYNkRMRExSbG1ieHVDLTZObVRKRS1SeDNrUGRiVVBzdF85T3dVSDdZUW4zdGFxazU0cXRBQzZmZXp6TjAzVGd1U0plcDIwanQzdG9GSno0bUNVdGlPc2hjb1BzdS15NGEyNnctaldNMmhraFZKV1JCMA?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEtnX3BqZzlYQjBENjlXMTFpbTk3bmtNc0haU0JJMUhnV0JLaUF5NHhOVGY5WktVQmRtdDZJZ3R3ck9BaGZ0UHJNc0JqMjlXbmlmeTNDTkZvOU5uSzlYNXl5aWdlWXRkdDdoaXJLQ0x0VS1keW8wMU5FWGtHWjFvbi1ITHplNjlJV0dnM1BzT0liRFJLQ1VmU0VMZk9fUEc4WEM5bg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Q29uaVFCSWZsaEhnNk5xc2lfekJaNy1PanlUYU1XM2l6X1hBa1ZralZaWDFxTVBnRlkwcGY1ZndMOFFaZi01eDI3VGN1M05lREZQNEM4M0hYbk9XeWFKSzNZakN3QQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 00"
+ "last_post_hour": "2026-11-29 01"
 }
