@@ -1,33 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795284608.125901,
-   "title": "«Ричер» стал самым популярным сериалом Prime Video в 2026 году",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/alan-ritchson-reacher-season-4-most-watched-show-prime-video-2026/"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/h632/pSZjljGvVTZ5thYd8uEJ95MWrHU.jpg",
-    "https://image.tmdb.org/t/p/w1280/iwvP8XVpYVmJ3xfF9xdBi5uAOWl.jpg",
-    "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
-   ]
-  },
-  {
-   "ts": 1795288317.6685493,
-   "title": "Сидни Свини начала сниматься в сиквеле триллера «Служанка»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/sydney-sweeney-the-housemaids-secret-sequel-filming-update/"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/2b3RNXF7ca9bgX8FrjRBYfLnNQC.jpg",
-    "https://image.tmdb.org/t/p/w780/2apYHu9nUNFaNMXgVmv9BFz0Gda.jpg"
-   ]
-  },
-  {
    "ts": 1795291772.5088878,
    "title": "Джонни Депп возвращается в Голливуд с готическим «Эбенезером»",
    "rubric": "Индустрия",
@@ -1421,7 +1394,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/t6UrE6gNgXjlhlPjksW394jPa8U.jpg"
+  },
+  {
+   "ts": 1795894062.170702,
+   "title": "Вышел новый тизер мультфильма «Шрек 5»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDVrcmhGY1ZQWGRLbkI4UkZfZzl0OTJKeXc1UVpEWFFFTF9oRThPVFdpQmo0eHRlXzhlcHZrTkhYNDBuelE5WnlNUWpJQVdwb2QyT2YzLTYxNnlVM2dJaFo1ajZuaEpBM094YV90eE9UNzJueWZhdWhldG42VVRFdER2MWxCbXdTMENDdWJBWjljUQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/wHbZr627WHFPMpfskRwX6NBgjxv.jpg"
   }
  ],
- "last_post_hour": "2026-11-28 21"
+ "last_post_hour": "2026-11-28 22"
 }
