@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795291772.5088878,
-   "title": "Джонни Депп возвращается в Голливуд с готическим «Эбенезером»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://screenrant.com/video/ebenezer-could-finally-bring-johnny-depp-back/"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795295376.245865,
    "title": "Тейлор Шеридан меняет жанр в спин-оффе «Короля Талсы»",
    "rubric": "Сериалы",
@@ -1404,7 +1395,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/wHbZr627WHFPMpfskRwX6NBgjxv.jpg"
+  },
+  {
+   "ts": 1795896646.814716,
+   "title": "Скаут Уиллис и Уилл Пельтц снимутся в триллере «Проститутка»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/kM7DZa6GwwjAohqY5CcXgffHHv4.jpg"
   }
  ],
- "last_post_hour": "2026-11-28 22"
+ "last_post_hour": "2026-11-28 23"
 }
