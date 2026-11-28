@@ -1,24 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795281294.8760502,
-   "title": "«Голодные игры: Рассвет на жатве» собрали $56 млн за первый день",
-   "rubric": "Касса",
-   "urls": [
-    "https://collider.com/hunger-games-sunrise-on-the-reaping-beats-the-odyssey-box-office-debut-100-million/",
-    "https://variety.com/2026/film/box-office/box-office-hunger-games-sunrise-of-the-reaping-opening-day-1236954987/",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSjV1WU02bzM3RXprY1AyeHVFc2JPWjBRM0NEODBXdFFIeXI3XzYyRW9rVk90SVpFQ1lzS2g0NTZQR0NqTG83VzU0U0FIN054NmlGcWlmbTlpYmV4TlVSR04tQzFEdVQ4VV9NUXBlMXN3a19HZ21mWnJRMm5YRi0yX29iTDdBUnBtazNTY0xKQ0pPdU9zQk00aXllVXBoMnl0QVpmRGl0Q3NhUVM4NE9jTA?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaldkSEQ3azBLUl9CSnBWYTVJb0VKTGtFYk9BV3RJS0Y3NjVrVmZpSGdZRUVYUHRpYnB1NHhEdFV5eFMxZlJFUG5OWmNGN3hncFlubURnYlptQmt1ZGRkRlVYUmdXV2Zvd3ptOHJ6dlVRbVhvT1J6TG5wMGhvQzdQYnBSbnFvZDdrZ2NNSEhyTFU?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXNPN1Q2d2RqLVpiQUlhNC11V0VpS3ZnNm8yYWJrTzZreEsyWmlSV2ZUNTJ4dnM2dWpBVTBxZkMxTi1RQ3JrRXdZQ1g5d2NOVVNpOTZDdDlhbGhmOWxTZVRhV0N5RzVQelRveFNyVVpsZl9aMExKNkF2bm45OHlRdlhQWFVvb29qR2R2WVVPeFgtdm5jUnJVckM4cW1ZOHlBN2k3U0U5SktScnFtZEpGWDI5RWdUN3EyYzNPZlN1QW1TZw?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM29VR01JTllYWFRtNXFmemJaQ1F1emcyTjUtYVEtR1NvWDA2MUVBeEo3Q0NoY21OSUhuR1JGNTNYSVlWc2ZYVkt0WTJxY1djWHNnZ0t3aVBrUkpzVmM4V2VDUy1EdU9ZMU9ZUDJzcjUzMjk5b1JWSlRyamRXV2ZKZzdSMWZPM3FCU3pVdFFPaWhBYlhvMlo5TDFVd0FFWGx6bFk2MHVRUFdLY21uN1Bj?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSXFCX01mM0x1X1o2dHZubzNURHMzS3RfdDBGZUduaWpOcDEyUkg0cUtNSFNUZkdIRTBQYW9McXpqYU9ETmpVUW9XS05LRUhBWVFtRHZJRktDWVJzNjY5TEpjdkVrdmlGM0tQSERCbzZHM0xlbmpjcmRFRXZFMXpGNVYxTkFCSXFXQjQxVDVrRC10SzloM0MxOU55OXpDVTdzVTZfTGhicFZNSUt2S2JVdDFaNk4?oc=5"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-   ]
-  },
-  {
    "ts": 1795284608.125901,
    "title": "«Ричер» стал самым популярным сериалом Prime Video в 2026 году",
    "rubric": "Сериалы",
@@ -1417,7 +1399,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg"
+  },
+  {
+   "ts": 1795888117.3264222,
+   "title": "Для сериала о «Гарри Поттере» высадили настоящий Запретный лес",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PX1Juc1Y1X2FvcGx1MGZ6MW14QnBnbGZGVFBpa19KUWhsZkUydno1X2FiR3gzUU5USVgtci1mSEtybW0tTFZXQUJiREI4ZEZON1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXb1hkbVRmdDhvcmc2U3JnRWZyT05wRlotZ2NueFZxOTNJWVJlVE5yUjBWLVFVOGFzN3FBWTVWRnhja1hNLVBmTUpB?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg"
   }
  ],
- "last_post_hour": "2026-11-28 19"
+ "last_post_hour": "2026-11-28 20"
 }
