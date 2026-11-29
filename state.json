@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795324110.7165194,
-   "title": "Дженнифер Лопес намекнула на сиквел «Если свекровь — монстр»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/jennifer-lopez-jane-fonda-monster-in-law-follow-up-1236955143/"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/FjqN9Aaqxd63Bfjoft6APu4Fua.jpg"
-   ]
-  },
-  {
    "ts": 1795327721.1272466,
    "title": "Роберт Родригес может снять ремейк «Побега из Нью-Йорка»",
    "rubric": "Индустрия",
@@ -1407,7 +1395,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg"
+  },
+  {
+   "ts": 1795929614.965794,
+   "title": "Дэвид Финчер допустил, что «Клифф Бут» станет его последним фильмом",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/"
+   ],
+   "image": "article",
+   "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/GettyImages-2305495627-e1795913393296.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 07"
+ "last_post_hour": "2026-11-29 08"
 }
