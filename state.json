@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795356800.9993157,
-   "title": "Дени Вильнёв экранизирует книгу «Ядерная война: сценарий»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.film.ru/news/deni-vilnyov-snimet-kino-o-yadernoy-voyne"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/l6pOvhDhN5C8Zh9p5rkRCDQlEkE.jpg"
-   ]
-  },
-  {
    "ts": 1795363667.8101053,
    "title": "Квентин Тарантино стал отцом в третий раз",
    "rubric": "Индустрия",
@@ -1398,7 +1386,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg"
+  },
+  {
+   "ts": 1795962898.8044443,
+   "title": "Крис Хемсворт рассказал о съёмках с дочерью в новых «Мстителях»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXNTMDlid0dIMkZYNTZMYzllbDdWNHhLUHVuYXBTTkg4clVzYk5acTBnNHZJcXN1VWZTN0c5Um5YUV9aZGVjQWo1SFdMU3Y4SUdrb0JOLVd2MFdZeG9nbl9aY1ZpcExyYjNRaTBDZGNWczkwRGVLblZzcDlhZWhzQ3IxNFA0WWs5SEdCeUw5VGNIMVRzZVJkSdIBngFBVV95cUxPZng1S05RdTBrSmp0bUhmQlhPdno4YnlKc1pIOWw1T0FPT3FNaWpYRXRzX0JQWUhjWGtmNUFpMnN1dzJmU2lJWE1BQUxOMHpIZVpFWjktZG9CVVhRZGtLakNxaHB1Q1cycFlWT05NYlRZMEx0RWgzdE1SYWwzaUpnYzFHVkhmX0FfN3hObGExS2VVSEVrMnVGSzdsLXhBdw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/icix1gjdMwtbRWBrFsv5WcrTTvb.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 16"
+ "last_post_hour": "2026-11-29 17"
 }
