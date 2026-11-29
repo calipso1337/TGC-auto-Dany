@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795372668.6783104,
-   "title": "Роберт Эггерс устал от хорроров и хочет сменить жанр",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/11/robert-eggers-eager-move-away-horror-genre-1237231196/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/8Mbq0G8FguELKC8zNFunapPpkt5.jpg"
-  },
-  {
-   "ts": 1795374531.5642302,
-   "title": "Ноа Шнапп пробовался на роль Хеймитча в новых «Голодных играх»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/noah-schnapp-auditioned-hunger-games-1236955369/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
-  },
-  {
    "ts": 1795378471.2827928,
    "title": "Финальный сезон «Дома Дракона» выйдет только в 2028 году",
    "rubric": "Сериалы",
@@ -1413,7 +1393,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/86b0NGY1i0bt3ckhkcHxiCSMxk1.jpg"
+  },
+  {
+   "ts": 1795979356.3873556,
+   "title": "Дени Вильнёв объяснил название фильма «Дюна: Часть третья»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 21"
+ "last_post_hour": "2026-11-29 22"
 }
