@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795367279.996107,
-   "title": "Седьмой сезон сериала «Страйк» выйдет в декабре",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxS19hbExQYWVac0VqRDhzZG9XczAyNHg3LWhOclYzNkZsTm53dHo3RldmMG53UlNxMzF0VHNPeG5JUW9qSklRN1A1MngxOTZPRUFaVDRYOVR3WXc5eGN3?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeGF1RlNEQTI2dU9hY3YySk1lcS1ROVdOWFk5MXZjRVVPaFlFRUtqa2RrUlR6TV9oODNUUUtpUm9TTmpFeUlTMFFYeENfZThjX212b2NrNkJmbGY5M0hVb0EyUjdrTmNzcVRKd2JZMVVZeEJ1aXl3SktYalJGaEdpOW4zMjJVZ0hFdzgxalFxZw?oc=5"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/h632/xX6aB2rH84LiwPB4c25iPTzMB9t.jpg",
-    "https://image.tmdb.org/t/p/w1280/bEiScnhsrzqIGMouk6jq3PCmVe4.jpg",
-    "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg"
-   ]
-  },
-  {
    "ts": 1795372668.6783104,
    "title": "Роберт Эггерс устал от хорроров и хочет сменить жанр",
    "rubric": "Индустрия",
@@ -1407,7 +1392,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rFj9IKlL75B2pXhZA60jkNWvxeW.jpg"
+  },
+  {
+   "ts": 1795972995.8821256,
+   "title": "Мультфильм «Заклятые» стартовал в прокате со сборами $32 млн",
+   "rubric": "Касса",
+   "urls": [
+    "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
+    "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 19"
+ "last_post_hour": "2026-11-29 20"
 }
