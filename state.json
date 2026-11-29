@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795383391.3014083,
-   "title": "Дэвид Литч рассказал о статусе «Четырнадцати друзей Оушена»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/11/david-leitch-oceans-14-update-lot-motivation-make-sequel-1237231206/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/1jITtYNvrcdE98anIblRK3f9xnt.jpg"
-  },
-  {
    "ts": 1795386070.090427,
    "title": "Райан Джонсон не исключает возвращения к «Звёздным войнам»",
    "rubric": "Слухи",
@@ -1403,7 +1393,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/brgVazfXiyKvcgjpAbscZqoIFQj.jpg"
+  },
+  {
+   "ts": 1795989679.1736958,
+   "title": "Люк Уилсон поделился деталями сиквела «Привет семье!»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/",
+    "https://screenrant.com/family-stones-luke-wilson-november-2027-release/"
+   ],
+   "image": "article",
+   "image_url": "https://variety.com/wp-content/uploads/2026/11/MCDFAST_FE027.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 23"
+ "last_post_hour": "2026-11-30 01"
 }
