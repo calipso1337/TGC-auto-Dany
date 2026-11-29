@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795320574.999611,
-   "title": "Сериал «Шершни» завершится на четвёртом сезоне",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/11/yellowjackets-creators-ending-show-ahead-five-season-plan-1237231035/"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
-   ]
-  },
-  {
    "ts": 1795324110.7165194,
    "title": "Дженнифер Лопес намекнула на сиквел «Если свекровь — монстр»",
    "rubric": "Кастинг",
@@ -1407,7 +1395,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/egCSujwhXCKYjRo4IAhWFEKXDB.jpg"
+  },
+  {
+   "ts": 1795926054.1743236,
+   "title": "Дэнни Трехо хотел уйти из фильма «Ломбард», но ему пригрозили судом",
+   "rubric": "Слухи",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/danny-trejo-daily-wire-pro-ice-movie-sue-hell-out-of-me-1236764440/",
+    "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/",
+    "https://variety.com/2026/film/news/danny-trejo-ben-shapiro-daily-wire-pawn-shop-1236960102/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/7JrUkRGBscZ1Hy5JinaaXjjzSCF.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 06"
+ "last_post_hour": "2026-11-29 07"
 }
