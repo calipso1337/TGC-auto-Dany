@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795363667.8101053,
-   "title": "Квентин Тарантино стал отцом в третий раз",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144264/"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795367279.996107,
    "title": "Седьмой сезон сериала «Страйк» выйдет в декабре",
    "rubric": "Сериалы",
@@ -1406,7 +1397,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg"
+  },
+  {
+   "ts": 1795968786.2790334,
+   "title": "Новая часть «Дэдпула» находится в разработке",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVJGMjF4ZVI1Y1lPQzB5UHlkN1pRQm1kbEpKbWJHUzZpRlNfaVlpTGV6emVjZjNldDF2ejFFVlZyZkMxdEpFRWhHNVNqT0xjcmttZkpIX2N6N2ZJUk5jdzNQeFJhMFFCczd2N2NGSGpVbVQ4akpZMy1ocm5ZT2lyV0dYazRnenBHWmRESGVCaXNaZ1VFaldtT09rcnpkZG4tZ0hJ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/rFj9IKlL75B2pXhZA60jkNWvxeW.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 18"
+ "last_post_hour": "2026-11-29 19"
 }
