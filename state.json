@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795327721.1272466,
-   "title": "Роберт Родригес может снять ремейк «Побега из Нью-Йорка»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/11/john-carpenter-robert-rodriguez-running-helm-escape-new-york-1237231028/"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795331353.6532383,
    "title": "Создатель «Игры в кальмара» заговорил о четвёртом сезоне",
    "rubric": "Сериалы",
@@ -1405,7 +1396,17 @@
    ],
    "image": "article",
    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/GettyImages-2305495627-e1795913393296.jpg"
+  },
+  {
+   "ts": 1795935492.8271723,
+   "title": "Тизер сериала Солнечная долина от продюсеров Тьмы",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlg1dkJ0WklxMnFJaWJjNmc5S09vQTg4VXZONm1XbFhCRFJaQTAxSm1qVXZuZzg2SjF1aERYTHNoRnZFMnIwbW44VVFXc3M2ZVdHNW5JTnZJQXdYRnppSVVyVXA0VDEydzgzRTFJV2JoQmNlTVRMc0pmTmhUZEdIYUw2RURYTlpIZFVFdnZOSkh2NHA0eFhYZ1F1Q1BKMGxVSXQ2b0kwalpSZw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/75HgaphatW0PDI3XIHQWZUpbhn6.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 08"
+ "last_post_hour": "2026-11-29 09"
 }
