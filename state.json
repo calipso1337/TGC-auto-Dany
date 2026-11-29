@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795334900.2016141,
-   "title": "«Дедмобиль» с Юрием Стояновым стал самой кассовой российской новинкой",
-   "rubric": "Россия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalNQM3RvQ1RBaTRWUjAtUV9vTHRjY0cwN0RRNUpBdGRka1BQekdwMy1jSk82RThxOUpFZzdsUWctM2NiQU1pNnlNTHFpaXlLdzhMcW43NVJsamtJSlVVOE1scnNzVVo5aHBFS3NVX1RvZGoyOGczRWRqM2lOX1NXdGpOVGFqX2hfODZ0SGtnYzJTbGNZaUNRSlJiRG0zc2NWX0x0WUFR?oc=5"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/sGJKN7OhLTpZ2TwstYyyAUr4x1V.jpg"
-   ]
-  },
-  {
    "ts": 1795338678.0643466,
    "title": "Disney показала трейлер шестой части «Ледникового периода»",
    "rubric": "Трейлер",
@@ -1408,7 +1396,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
+  },
+  {
+   "ts": 1795940308.507573,
+   "title": "Новые кадры фильма Мстители: Доктор Дум",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0txd0JfbmpUcmZPWFBzaVJIdFF1aDlVMnhjQklsRzNVdTBVOHNrZVV3VzlQQUZGRXk5T3ltTUZVRGxoMl9raExUeTA0T2lyMjQybW9valVTV1kyLXFNVDhTX1B0bWxwcmRVTmF5eXc3VGp1SnQ2YUhCT3BVcGFTV3FYSGJiT1ZBY3cwVTlZejFmOUpWZHhIRElJRVEyUTg2aGZEd3BtMi1DNDNZUElROXlIUkNBLU12LUE?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/m2tRchG8dof0MFOnFgJ8MAi38wK.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 10"
+ "last_post_hour": "2026-11-29 11"
 }
