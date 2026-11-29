@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795378471.2827928,
-   "title": "Финальный сезон «Дома Дракона» выйдет только в 2028 году",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/house-of-the-dragon-season-4-final-season-2028-release/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg"
-  },
-  {
    "ts": 1795383391.3014083,
    "title": "Дэвид Литч рассказал о статусе «Четырнадцати друзей Оушена»",
    "rubric": "Индустрия",
@@ -1403,7 +1393,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg"
+  },
+  {
+   "ts": 1795984029.7752385,
+   "title": "Леонардо Ди Каприо отказался от роли в сиквеле фильма Тарантино",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/brgVazfXiyKvcgjpAbscZqoIFQj.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 22"
+ "last_post_hour": "2026-11-29 23"
 }
