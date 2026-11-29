@@ -1,15 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795331353.6532383,
-   "title": "Создатель «Игры в кальмара» заговорил о четвёртом сезоне",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcmVSYldRRUw4OTdUTTl4VHlzSW9XUU01djVzZFlnNzNpLWZGd09tMHpwaFNVUW1icHpPeTc5WkZ1cEhLbXBRcjZERmhKQjhkWTM2UXVHaXB1dzZiTU9ZQ21kWDZRQk5Hb1QzUW10UFQ5bTlmOFV1d0FGMzF5YXBzUkFMTzJzbVZjTUMtczZrZTRaRFFPMmlXWjkzOXF6UkRXX1ZTMGhhVmxkVmlVY1pTY0QxN0MwWUhKTzNTbDYtZlJCSTdhOTh4NGRiZkw?oc=5"
-   ],
-   "image": "tmdb"
-  },
-  {
    "ts": 1795334900.2016141,
    "title": "«Дедмобиль» с Юрием Стояновым стал самой кассовой российской новинкой",
    "rubric": "Россия",
@@ -1406,7 +1397,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/75HgaphatW0PDI3XIHQWZUpbhn6.jpg"
+  },
+  {
+   "ts": 1795936190.8539689,
+   "title": "Знакомство с факерами установило рекорд кассы",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpWG1pSHBhVXdUYURZdHNSa0xadHEyWGNNTEt5bzNUempPTEdtdmhNMEFpMi15MmJsckcwUUJyUmZHUVBfZURWNHlKQnBrOGxBVHpySlo1WG1Yc2gzSURxM242NlBRUEk?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vdE05VGU4WUpXWWtrSXIybXMwbHVRaHhhQ1VhZGdXWGhIUDNKY21sbkpERElSbHhDclRFdjdQeXc4bHlKaVpkdk5zU1lQMVVDNHdMTHZxNDIxcV9rYXRCOWYwa181RDZiX1l5ZEFFVmsxN1E?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 09"
+ "last_post_hour": "2026-11-29 10"
 }
