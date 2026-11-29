@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795349328.4937782,
-   "title": "«Годзилла: Минус ноль» обошла «Дикий лес» в прокате США",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMTlsREMxTU5jOWppVXA1a3FtODR3RUdWMnNGUkRZazlWUXdVaDVVY2NYVy1TdTlhak03Y3FKcUpBT2ZhN0ViM0d2YW1zcEh1aDJuX2JzekstVkhjbEtiMEpacnp1dEVkQmpxMmNtMnIwVlZ4WGppYnZIT1A3NDdVTGpxdG1jUTY5czRaR2tKcDRrYTIxVkJBSW1JRFpNWGxEenJGaFBueUJBaDJMQ1lGT3ZwcHBNMFJSdU9kN1lVSkRHVlM4N3lvenRn?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMWpRRmdfeVM5LVBNeTJPbEJBQjBZWmVHVV9JSjIxRi01OWhVVm01SVgtMURGVDRVUzk1dGxIXzRfcXdjRndKNkREWHlIZHc0dU4xbFlWYm5MbjZqMTdBN3FWcmFmaHNUTnU4NFR0Ml9SR3ZCNmZiNTh0dWxBVjV4OThRVVY5Q3RZSW5PcjlVTTNGNGZYb09DNFpibm4xZ1RoSUtCTEZVNjkzWHY0ZmhGVnBwRFNYNWlVN0wzWXgyNTdCMHY0MWpj?oc=5"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/nU5YaWbnF4dmdpSQz06Dn2uL0Hk.jpg",
-    "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg"
-   ]
-  },
-  {
    "ts": 1795353069.0598404,
    "title": "В сериале о Гарри Поттере изменили сцену в Большом зале",
    "rubric": "Сериалы",
@@ -1401,7 +1387,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/pp7ZpQ3JNh0RMA38CWbueo0dyAQ.jpg"
+  },
+  {
+   "ts": 1795955451.9251149,
+   "title": "Как правильно смотреть «Одиссею» дома: совет Кристофера Нолана",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.film.ru/news/kak-pravilno-smotret-odisseyu-doma"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 14"
+ "last_post_hour": "2026-11-29 15"
 }
