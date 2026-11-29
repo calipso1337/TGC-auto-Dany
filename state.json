@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795316959.6674964,
-   "title": "Махершала Али заявил, что два «Оскара» не помогают ему получать роли",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/mahershala-ali-oscars-wins-hollywood-1236955111/"
-   ],
-   "image": "tmdb",
-   "blocked_images": [
-    "https://image.tmdb.org/t/p/w1280/fvcpnw0HeNUiKJMsrJnGuQN260M.jpg",
-    "https://image.tmdb.org/t/p/w1280/oNXn7FAxd0mLz3P50vyqERKzQWR.jpg"
-   ]
-  },
-  {
    "ts": 1795320574.999611,
    "title": "Сериал «Шершни» завершится на четвёртом сезоне",
    "rubric": "Сериалы",
@@ -1410,7 +1397,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/qW47xOGl0dOMRUtAS2XugBlOO1t.jpg"
+  },
+  {
+   "ts": 1795922857.363042,
+   "title": "Капитан Прайс появится в фильме по Call of Duty",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144370/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/egCSujwhXCKYjRo4IAhWFEKXDB.jpg"
   }
  ],
- "last_post_hour": "2026-11-29 01"
+ "last_post_hour": "2026-11-29 06"
 }
