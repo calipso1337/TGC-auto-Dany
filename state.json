@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795418313.855915,
-   "title": "Бюджет нового «Супермена» составит рекордные $330 млн",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXhtbWRzeTdjNVlJejNNXzRjeXE4SXpKaFBZNkdSSWJvYUlRdzRSZlB4Y0tqZ3dUN0dtX3JMUU04LTN2N3NDaEpiR05GbklFZXNuekRMYnFJUzZsX2VWSllDOWticUx3WHpIaEg0LTE0S2w0TXEyV19RSGVPd3dsOUxmTDBfRGFGOV9QVnRJTy1pc0xOdDhDeWVTY3VIUllJUU9zTjVUd3NVS3FISGNCalN5Mnl1NkNRU3JoQTVlZWJzc2xoLWpZMmxQTQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/bazlsLkNuhy3IuhviepqvlMm2hV.jpg"
-  },
-  {
-   "ts": 1795421704.7596114,
-   "title": "«Глиноликий» выходит на стримингах после победы над провалом DC",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTZrM2hjcEVtWlZWRnpGTWhfQTd1ekh0ZFl4TkJUcWFPLVJuWDdlYVJlTkNqd3pQa012ZVg3cUJKa0Q0M2FuSjc2VWd2UllWWDI0SEQ0MDRwWnhMWUl4ZG5USEgwQlJlclJqdExMdEdLeHNBVTJuRHRSVGR3SV9SZkJnR1FucDJ4UFo4LQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE01X2RqeHJpM0RNV1V4MkpIcmk2azR1ZzRoY1FydTFPQWxsRERHRjN4TGRzVzl4eW5SNnN1S3hVZG1PSHd0REV3V0htRVJFQXN0LUdqRVdBRnFLNU1mOG04?oc=5",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQblJmUG5jZ0xndTdHaURNVzFZVVdseUJKWkZ5M3p1SHBFdFY2RVlxNUYxSFVzelFtRllYRGFBc2FHb29seWNmZzFxMUlNMng3TE4wTnR0VDYyTG9QdlFEUjdvSjg2aXZ4anZkUTRvcG44bW9zSXlBdUhhcDlUUHZnU0llcU5xTFV3UVFYMDc2akhMZlBtQXc4Qi1lZlY5ZFRmRTU4dGdvNWx2aWVoaFR0bzY4TllQRU52NmpLeDRTS1lrVWZhS2g0Sm8tWGpCQWphUEZPVUYyczdBSjBmTkE?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg"
-  },
-  {
    "ts": 1795426022.1799335,
    "title": "Финальный сезон «Эмили в Париже» пройдёт в Греции",
    "rubric": "Сериалы",
@@ -1403,7 +1381,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/h46DKNcwyQSA2XcdvWfDFE062ru.jpg"
+  },
+  {
+   "ts": 1796028119.107128,
+   "title": "Вышел трейлер фильма «Петров и Васечкин. Герои нашего времени»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-novyh-petrova-i-vasechkina"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lCOoDn76JcWDDVfiTMSa7Z7Bgzv.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 10"
+ "last_post_hour": "2026-11-30 11"
 }
