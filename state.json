@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795465357.5609636,
-   "title": "Стивен Спилберг снимет вестерн с Киллианом Мерфи",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/steven-spielberg-the-heart-in-winter-paul-thomas-anderson-1236761238/",
-    "https://www.slashfilm.com/2325439/steven-spielberg-paul-thomas-anderson-western-movie-cast-details/",
-    "https://variety.com/2026/film/news/steven-spielberg-western-cillian-murphy-jessie-buckley-1236956084/",
-    "https://www.indiewire.com/news/breaking-news/steven-spielberg-paul-thomas-anderson-teaming-on-western-film-1235230075/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/99R0qr9iRbj5DQFXkvHLpQdzOEO.jpg"
-  },
-  {
    "ts": 1795470993.784963,
    "title": "Сериал «Тед Лассо» официально продлили на пятый сезон",
    "rubric": "Сериалы",
@@ -1422,7 +1409,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/i87R2uZafgOmFdbT7PgCBXjsL5s.jpg"
+  },
+  {
+   "ts": 1796072257.6372237,
+   "title": "Педро Паскаль рассказал, почему сменил имя в начале карьеры",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/pedro-pascal-changed-name-alex-roles-limited-latino-1236961155/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 22"
+ "last_post_hour": "2026-11-30 23"
 }
