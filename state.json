@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795433732.2173767,
-   "title": "Эмир Кустурица хочет снять фильм о Владимире Путине",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaXlfdlBzbzFuanByZUVaQzktdmY1SVQyS0ZzMHFWREFJc3JUcTNwcXJOSU1YZWtJLVpFUHROUXNCZEl2emUtSFNEVEJzeV8xRlE3b0xrT2RTNk9kOURQR1pzMDViT0NaeFVBQjdLa1Y2X0VwYTZBemdOb1phUnBOTU5OMGgzbGpMZnQ4?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/fOseFlKN7CH0UfieRw735QrRYJ5.jpg"
-  },
-  {
-   "ts": 1795437827.2675312,
-   "title": "Райан Джонсон снимет параноидальный триллер",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144279/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg"
-  },
-  {
    "ts": 1795439292.3706074,
    "title": "Вышел тизер пятого сезона «Непобедимого»",
    "rubric": "Трейлер",
@@ -1404,7 +1384,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/iQNNpcskPAHuD43rT3RImr2lqhm.jpg"
+  },
+  {
+   "ts": 1796042986.3970041,
+   "title": "Трейлер ромкома «Будь моим парнем» с Бортич и Куликом",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-romkoma-bud-moim-parnem"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/hwyuaaYkLVmXVzgb8A5nsQB2ynD.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 14"
+ "last_post_hour": "2026-11-30 15"
 }
