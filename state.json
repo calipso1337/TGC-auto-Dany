@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795470993.784963,
-   "title": "Сериал «Тед Лассо» официально продлили на пятый сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zRGgxeTRIeHlnNWdPQnVYMV9US09aRlJ5M0JvcWxtTjBweFJDMlR3M2lsMjVhcFo5UHdFb3otMWtEQTc1Vmo0Nms2Y3FpZ0ZLWEVyM3A4VQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOanctbDc5U1dTSU9qNFQ3RlB6ZE82Vm5ySndGVnV3VFpUY1NXeVVFSXNEdkZzdFFmOG5iNVJnYnJKaXRxM2JFaDloMFByejdDTmdaTEptd2I2VGMzdHJTZ1NoWXdvZ1pGLVBpQmxPNVJPZ0tqa01ubmJxX2NqMmEwd01hSlRLYVJQY3h4U1YtZmtpOUwtR3Q4ZDVDaFFLRXF0TURLRUlrMTFaa3B4bXZFTDN3UGdVN2FxZ3c?oc=5",
-    "https://collider.com/ted-lasso-season-5-renewed-apple-tv/",
-    "https://deadline.com/2026/11/ted-lasso-renewed-season-5-apple-tv-1237231022/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4bG49jVR7NrCNQjahDUsDqvIwle.jpg"
-  },
-  {
-   "ts": 1795471959.437776,
-   "title": "Дакота Джонсон сыграет в драмеди «Расскажи мне всё» для Lionsgate",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/dakota-johnson-tell-me-everything-lionsgate-spec-sale-1236956258/",
-    "https://deadline.com/2026/11/dakota-johnson-tell-me-everything-lionsgate-1237231777/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/6svxanfwQWPKtWO7kG45whmerKO.jpg"
-  },
-  {
    "ts": 1795491956.6669698,
    "title": "«Мстители: Доктор Дум» останутся без наград раннего сезона",
    "rubric": "Премии",
@@ -1433,7 +1409,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/fvktGE1jlmG96Lkz3wpcM8aVepr.jpg"
+  },
+  {
+   "ts": 1796078601.3903217,
+   "title": "Квентин Тарантино готов снять больше 10 фильмов",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://screenrant.com/quentin-tarantino-10-movie-rule-response/",
+    "https://www.slashfilm.com/2331517/quentin-tarantino-10-movie-rule-end/",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CcWxWSW5qQUtrTDY1VjM4Q05sd0wwTE04MTktWGVka1ZMSlI2QWVwN3FReGpnQ1Z2OFF2LUVBOENrREoxdnNOWDVDRlp6ajBVUll2WUNKMTV3MXhlLTJ4LXNpbHRGMzA?oc=5",
+    "https://www.kinonews.ru/news_144402/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 00"
+ "last_post_hour": "2026-12-01 01"
 }
