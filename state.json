@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795386070.090427,
-   "title": "Райан Джонсон не исключает возвращения к «Звёздным войнам»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://www.indiewire.com/news/breaking-news/rian-johnson-star-wars-return-update-1235229946/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/ggwlJvCn0laNGjcvwGchuwC00hQ.jpg"
-  },
-  {
-   "ts": 1795403329.0603743,
-   "title": "Хейли Стейнфилд вернётся к роли Кейт Бишоп в «Мстителях: Судный день»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/hailee-steinfeld-avengers-doomsday-kate-bishop-1236955585/",
-    "https://collider.com/avengers-doomsday-cast-hailee-steinfeld-kate-bishop/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
-  },
-  {
    "ts": 1795409805.8021555,
    "title": "Документалка «Увидеть все» собрала $100 млн в мировом прокате",
    "rubric": "Касса",
@@ -1404,7 +1383,17 @@
    ],
    "image": "article",
    "image_url": "https://variety.com/wp-content/uploads/2026/11/MCDFAST_FE027.jpg"
+  },
+  {
+   "ts": 1796010625.750167,
+   "title": "Саймон Пегг и Эдгар Райт могут воссоединиться",
+   "rubric": "Слухи",
+   "urls": [
+    "https://www.film.ru/news/trilogiya-kornetto-mozhet-byt-prodolzhena"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/3BqgbeAkNnDcIVtrDvG6LJnEkZK.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 01"
+ "last_post_hour": "2026-11-30 06"
 }
