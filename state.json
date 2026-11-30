@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795426022.1799335,
-   "title": "Финальный сезон «Эмили в Париже» пройдёт в Греции",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakY2aWNNOGFwcXBydlludmlYMnEycDR5d2RuSjNONWFJS1ZFd0JnQktncHRvd0Q0dDczc2hEa204RkU1UEZsQmZHRUhFNWh3VGdBTUE4eUJhMGhVVk83MWhXQ2R1Y1FzaFMyNmxHTzZzSVBySzlRcjItOENKaWx5ejNxdi1iRS1WY2x1WnFYNEZ4LVBHMmgwaXlYZUJOMkZGVUxzVmhLdlk0Y1dOQUkwX2J30gHCAUFVX3lxTE9vMUVpQXBBd2JORUNEMzBpWnNvak13RFZLczNhd2Fwbmhjc2gxX0Fjbm5pMi1kcjhyY21wVFJSdERPdGVWOVFlbkhoelZvamJuZkpQZWNNYXRRVG9HN0pIV3pNc29QNzRhQkVVYWo1LXFIdUpabU51X0tjWnNpeENLZzdobE9vWndOY1VTcUVmTlk5Ml9tdGNwdU1SdndTb3dxTUhZaVRNam1kdnA2dTZDZXJQTTNrVDdSTmgwMEdNd3FR?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg"
-  },
-  {
    "ts": 1795429596.5940683,
    "title": "Режиссёр «Блэйда» рассказал о проблемах Marvel при работе над фильмом",
    "rubric": "Индустрия",
@@ -1391,7 +1381,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/lCOoDn76JcWDDVfiTMSa7Z7Bgzv.jpg"
+  },
+  {
+   "ts": 1796031387.0715106,
+   "title": "Четвёртый сезон «Триггера» выйдет 2 января",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWxZeGx5MGJGbWJGU3M5NkRURi1DUFVIMTRRb2hFcEs3VkdxYVltdWtldjVKUzJSYmJPNWw4TlIyZGFlY1BFUFFNSkxtUHB1bF9XMHFvNXFPQmQ4WjBIZWNON3l0Rm1xOW9tZkxMQjBvTGkwUzdOTmV2blFoZmFxajVTTV9nUFYwSGdfV1pkWkxUd1A4VmFRaTJtUXdWeV8yWlFWcDdJZDduWklUeXBOT21aQ2wtTGdLNFktdzVsdkYydW9jblRCTnRQZUE?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhalhIUmM3OWZLTkx6RmlFXzBEUkZ2d0hTQTdVR25vM1c2b1g0MFlMcVJkdk83ZHlUc1FRYjBUVTF1bllPd1NfTmxHRlhoZDljTXFMeGhHSVdlTEFIdm1VMUNWZ21vZkxZb2prR2tYTWZZTFladS1jS3RXMENER1k?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/vG3U8t5OKHO2xHap9QqclincYl5.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 11"
+ "last_post_hour": "2026-11-30 12"
 }
