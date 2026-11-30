@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795452408.7395134,
-   "title": "Чарли Кокс не получил роль Джеймса Бонда из-за возраста",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/charlie-cox-james-bond-audition-too-old-1236955818/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/91fFBazOvuNjwjcES2b199Ukspn.jpg"
-  },
-  {
-   "ts": 1795454105.9521408,
-   "title": "Дебора Энн Уолл сыграет Фей в сериале God of War",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/11/god-of-war-deborah-ann-woll-faye-amazon-series-1237230639/",
-    "https://screenrant.com/god-of-war-tv-series-prime-video-cast-deborah-ann-woll-faye-return/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ohhQch6G9BKCKS9ZkqoV1XYcOxh.jpg"
-  },
-  {
    "ts": 1795465357.5609636,
    "title": "Стивен Спилберг снимет вестерн с Киллианом Мерфи",
    "rubric": "Индустрия",
@@ -1399,7 +1378,27 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ucenozHdONo8WmaxlW6DQT1fDKY.jpg"
+  },
+  {
+   "ts": 1796060103.3581295,
+   "title": "Первый трейлер «Звёздных войн: Звёздный истребитель»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTk1FZTZtMU9LN1B0N0FSTC1iSHZNVGJSSUdwdFFxVVZReUotLXdCX3YzcUNwNTR2ckp4bVBacXMzb3Y2M2tyVTMxTkxuS1U5cGIySXh2SGdkV2Y2MTZIX2NGTVdJMlVHWTRILU4wRUZQN2VHRFV3VG5VUXJqcmJtQ1RpX2dtVUlyMVJpS1E5dVdOWVFzamljTFdidjduQldEQkx1RGVJVmp4SWYwYUNqSFROVzZsTGc3U25Kb1hxWVYzUHNmWTNScw?oc=5",
+    "https://deadline.com/2026/11/star-wars-starfighter-first-trailer-1237235390/",
+    "https://www.mirf.ru/news/zvezdnye-voiny-zvezdnyi-istrebitel-pervyi-rolik-s-raianom-goslingom",
+    "https://www.indiewire.com/news/trailers/star-wars-starfighter-first-trailer-ryan-gosling-1235188796/",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWxObExXdWJBMTZpVF9FZDhESU5oZk0yOHFNS3pPWGRxM2dWVlpXclVibmdRRnhVWkc0aUlmQXFXZVNZcDJjVUkteHBRdVJPdVVOc2lSV2w3d0J2QmxvT1JuaHFNQnFPdWNiWDFOYmI3blltSVFBSXBxN3p1dmhpajhFVWNSR09RWFh6bWNXX1A3MUJiZlFkeDU0Q01TemJnU0Jjdi1nRXIyZ2xWaFEzV2Z5M3BJUE14NmwwLUh5Zjk5Nkt4THV0czJ0MnoxNU9JeF9rMzFYOVIxZXNJclE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnRRN2FsQUVlMkxqZ0FKMHF0aFN0N0Etd2NCbVVIYkZ2eHFXUXRXZkdaeW5GbnRQRzIxcFo4bVlDNFB6QzZsYzJxRDZmYUdTWFdDRVl5VDEyOERYSnE1ZXhSMGlUUGVwUERZNHZRc3JFazhvLXVrbERmcUZYREpWb2lWQWdianJxZkxWcVU5eURnanI2cGRqTDlYNE9pbTVHbVFYT2lndXJkUUFNOUNfanlGajJrWWh6WGFSZjE1RkRJQnlQM2NhcjI1T1RnWHRPcmhB?oc=5",
+    "https://collider.com/star-wars-starfighter-trailer/",
+    "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
+    "https://www.slashfilm.com/2331041/star-wars-starfighter-ryan-gosling-trailer/",
+    "https://screenrant.com/star-wars-starfighter-trailer-ryan-gosling-official/",
+    "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 19"
+ "last_post_hour": "2026-11-30 20"
 }
