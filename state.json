@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795429596.5940683,
-   "title": "Режиссёр «Блэйда» рассказал о проблемах Marvel при работе над фильмом",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNREhodDI1T3dPTmFMcVcyaE4wQWx1eHVfU3Ewd2EybmE4VzJ5N05DS0tiZll1czBxVFRzVF81YS00NDJFcUhyajU3dVZOTVhTcmxwemZidjQtYnFhcmVqVG00bnM2ZnUwbTBaREFjeFZLWGtENzAwb3o5Wl9ROFd6bdIBhgFBVV95cUxNNGZObkJtQ1RuaFcybHdQNV85enZFTExYckRJWGhBOUFXWGF0WXc3SlQwVEszV21hQ1pxZWRad0JaQlBaMWhCSnd2bnRPc3MtSjVtWGFoelpybTRqVUZBZk9KTVRlVms1aHFoOG1vZS0xaVE2Y050ZVZZclREVEgwN0d5bE5Ydw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg"
-  },
-  {
    "ts": 1795433732.2173767,
    "title": "Эмир Кустурица хочет снять фильм о Владимире Путине",
    "rubric": "Индустрия",
@@ -1392,7 +1382,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/vG3U8t5OKHO2xHap9QqclincYl5.jpg"
+  },
+  {
+   "ts": 1796036328.64919,
+   "title": "Кейт Бланшетт, Кейт Уинслет и Оливия Колман требуют защиты от дипфейков",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 12"
+ "last_post_hour": "2026-11-30 13"
 }
