@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795415385.572223,
-   "title": "Глен Пауэлл в трейлере комедии «Король камбэка»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-korolya-kambeka-s-glenom-pauellom"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/r7uH0Wa7rzHyK83XQpxRZVH76u7.jpg"
-  },
-  {
    "ts": 1795418313.855915,
    "title": "Бюджет нового «Супермена» составит рекордные $330 млн",
    "rubric": "Индустрия",
@@ -1403,7 +1393,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/gL7CybVuRKOVNr3UGYqroo4c8i0.jpg"
+  },
+  {
+   "ts": 1796022636.1275988,
+   "title": "Дени Вильнёв разочарован конкуренцией «Дюны 3» и новых «Мстителей»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUVlNTAtRG1NeHpjM3c1Ml9IRWRRQ1JyTnJZb0g3VnpWQ3I5d1lZTGJLb2s4a1doRVBRaTduZzRqY3M1b1NNN2VXREdSdThtUWM5OGoyVkw1djNWZG5KUkl4YkZWN2dVNmNkWjYzNmJBVjVtS3A4WXZvQ3VHVHBXTm5aRjZ4cTQyYVp2YllvUFpJZkozMlBPb2pB?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/h46DKNcwyQSA2XcdvWfDFE062ru.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 09"
+ "last_post_hour": "2026-11-30 10"
 }
