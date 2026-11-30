@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795443051.5775616,
-   "title": "Мэтт Бомер вошел во 2-й сезон сериала «День шакала»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZUN3UHNwOWswUzJqc3lpcTlmTVhZaV9IU2RBRkg5U1Q0bUx6VGtXOFdDWUdpTFBnTFF4cXZDUzlGd1psR29tWUp1S21IVWVnLWFqQ2gtTkpsTFBUbUtHOW1fdXZvRkZpMUk4VHNwM24yVDVNWWlST0VNazZsZFJ3T3JQU1g3N3J1YTNNQTB1SEJhWHBnRkQ1UDlBeVkyWkhEMlQ2NzNNS1FyRzYxcGJGOQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/v0z2jRhWWSiPmUEs0dfg7P04m6T.jpg"
-  },
-  {
    "ts": 1795446604.153555,
    "title": "Вышел финальный трейлер блокбастера «Мстители: Судный день»",
    "rubric": "Трейлер",
@@ -1394,7 +1384,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg"
+  },
+  {
+   "ts": 1796048227.7422245,
+   "title": "«Этим летом я стала красивой» получит полнометражный фильм",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://screenrant.com/the-summer-i-turned-pretty-movie-release-date/",
+    "https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/",
+    "https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
+    "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/jCQV3rHNbgHKo3N4G6CARbVEjPV.jpg"
   }
  ],
- "last_post_hour": "2026-11-30 16"
+ "last_post_hour": "2026-11-30 17"
 }
