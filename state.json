@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795504093.6486635,
-   "title": "Дэвид Финчер отказался от «Колец власти»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.mirf.ru/news/devid-fincher-otkazalsya-snimat-serial-kolca-vlasti-i-predlagal-zvezdnye-voiny-pro-droidov"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/i1phX1JpaqSnHBBGta6LBFYVCZq.jpg"
-  },
-  {
    "ts": 1795510468.3789995,
    "title": "Адам Драйвер сыграет злодея Зловещего в «Людях Икс»",
    "rubric": "Кастинг",
@@ -1423,7 +1413,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
+  },
+  {
+   "ts": 1796111798.726867,
+   "title": "Николь Кидман и Сандра Буллок воссоединились",
+   "rubric": "Премьера",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHJHVnlZeTB6QnFlejBnclpyd0JCUk1rWHd4aWpCVjdiRVZuZU1WSjJMd1BBcU1ZaEVHOEM0Z3h5Y1hSQXFkMW9fbWVXejE5dzJCVGMtMkdmOGZLaXl0aE1IRzhTdVJWZDloNTR2RDhwbnRSbE14Vy1TaTFhcjB1U2t4d1FtbzRpTTZVOVpSTk8xblp4SC14LXlGeDJxbERZV3FUdU13NVU3ZGNKRWc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 09"
+ "last_post_hour": "2026-12-01 10"
 }
