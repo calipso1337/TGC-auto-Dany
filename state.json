@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795513341.694863,
-   "title": "«Голодные игры: Рассвет на жатве» мощно стартовали в прокате",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON29Pa3RTemEtV1RDRnY0bDYwemppZVpyNHZqeTU0U2tpQkxBWkFmdEwxaEFhendSSTc0MURVREV2RFRvTmctVkRFSVp1SGdOVVpjdmdkZGpRY1NWQVhNMEpOZTV0ZFFIcW44M0dNb21LT21kaVRqUk9rUHZuc290Qk5uZVV4RWJr0gGOAUFVX3lxTE92Q3VDTUVjc3d1eThBSzVzaTZKamx2NWVvQlg4RzFPQVc1YUZBVENvRVhyb1NUUTV4S3JDTHpETDZRUEFJcDc0VlltaFlfSE94Uk9NWDBpcDZyUHBwcVRnb2U4WUxhaHF1QlZYYm8yTUgzUTBzZlAyeUhIdUpzMldfNUJQNVVtelhUbzJYaHc?oc=5",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV3RwcVNUTF9QVWZwb2FnSVFjT0ZOR0Y1a3Nqc2ZHcXhVRXN6VWVBOVRnWDVMVDVyaTM2WklKc2JJb1N0WTN0Ym5ZaXU0UWxWbWxGT2xOVTREam1NNlVMZ1d5bXVFZjFYeGU3YkZiNGNleXM3WVpJVGxIcXZ2NmpuZGFwUG5ldTg0X1VUQ0o5WXFiT09I?oc=5",
-    "https://variety.com/2026/film/box-office/the-hunger-games-sunrise-on-the-reaping-ramayana-uk-ireland-box-office-1236956785/",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWV9peVliNVJ5TVFqN3ozTjRMd3p4QUR2Ump1cm9NY3hCOWJZTElJZWZNdnlnM3djZVJBbHN3XzNBQ1lmeHJGTTMwMmNzWlI5WTFJREhES1liUkRZOWllZjA5dmlzOGZiQzVycTR1eW1FNWV2ejdnU1JOdFAwUlIzXzlVTlFxR3IzalRMTFlBUGU2OHprVFhpWG5GWXBlT3R4SGJybVFpbUJ6UktJbk9zb0J3ZmNoXzhyZGJJY2dMdWs?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BUkVvVDNYaUM2TE1FYzl3cmQ3dFBLUVpNNHM2QWJZd01MZWlxNG9PYjBSYVZibWwyWm9hM1JVbjM3R3ZtMU9FVkFfV21XcnRwU01tUUdqZncwV0IwTmp2WFBn?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
-  },
-  {
    "ts": 1795515549.035278,
    "title": "Киллиан Мерфи и Джесси Бакли сыграют в вестерне Стивена Спилберга",
    "rubric": "Сериалы",
@@ -1434,7 +1420,17 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1796119679.3499413,
+   "title": "Звезды сериала «Клиника» воссоединятся в новом эпизоде",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlmQWg3bjdsdnR5ZXlGd284SGxGSkh2Q1FYTm1KUEZ1RVNVY2g2MjJUd3BQdDA3b0xhbWYydTYzLXNReGlnTkRlbVBmdFlCMVBLMkZhVWNvZjIwMUJOVENmTlJGdjJNMGJiZ3J3ZjBuekhiQnNBVjg5LU1Ca2hsNUdDcExoUEh6Nkd3MFl1SjRlZ0ROZVBQQtIBngFBVV95cUxNUW0tblJNRWptdklSSnZ2dXV0V2hxZTBPc1VCeFVuNEVIaTBYZUtLTXNlMnJ6QktzRS1UYmlLam1DUzRyTkVUZm9LNmp6dXBsWVZYZnNyUGlHRTZwQUh3MU02SjhhR1U2bHVXcVltZm1zMmVuM1ZFbjRuMjJQRmlWYVcwWlZrcEJMNlRsWEtsYmdwc3NKT3UtX3dQVDBzUQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 12"
+ "last_post_hour": "2026-12-01 13"
 }
