@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795555787.174376,
-   "title": "Кевин Клайн присоединился к Мерил Стрип в сериале Netflix",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/11/the-corrections-netflix-meryl-streep-casts-kevin-kline-1237232653/"
-   ],
-   "image": "article",
-   "image_url": "https://deadline.com/wp-content/uploads/2026/11/split-image-1000_93e4fb.jpg"
-  },
-  {
    "ts": 1795558612.4775698,
    "title": "«Властелин колец: Кольца власти» получит четвертый сезон",
    "rubric": "Сериалы",
@@ -1489,7 +1479,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
+  },
+  {
+   "ts": 1796163073.584196,
+   "title": "Дэвид Харбор вернется в сиквеле фильма «Ночь жестокого»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 00"
+ "last_post_hour": "2026-12-02 01"
 }
