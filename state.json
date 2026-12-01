@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795510468.3789995,
-   "title": "Адам Драйвер сыграет злодея Зловещего в «Людях Икс»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/adam-driver-x-men-mister-sinister-seth-meyers-marvel-1236956786/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/30avL0vOOqlbN5kODDZZHDwbkr8.jpg"
-  },
-  {
    "ts": 1795513341.694863,
    "title": "«Голодные игры: Рассвет на жатве» мощно стартовали в прокате",
    "rubric": "Касса",
@@ -1434,7 +1424,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg"
+  },
+  {
+   "ts": 1796117997.729398,
+   "title": "Трейлер фильма «Искусственный интеллект» с Юрой Борисовым",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWkllZUhCUkI3bHN6UHQ0OFdoNkhDeHgxajZldUNveWtzczJ0cFNJLVp6Q2drUURFN0lYT3R2Y0ItMjI2OXBmcDNtVmh0WWlQRUc5Qkt5Vm5aYmU4YjRSNnNjT082LUR3ekVET0E5bXhFQ2t0RnFzbnJzckluV09FXzZsQnpZRnVoTnl3SzNreFFSTzJaRGVPQTQ1dTlGakR5NmxHVDJxMzRLVVVqSVVuOE5teWRzZ0V6c09yQ0NRcktpOGQz?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-01 11"
+ "last_post_hour": "2026-12-01 12"
 }
