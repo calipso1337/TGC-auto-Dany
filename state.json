@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795491956.6669698,
-   "title": "«Мстители: Доктор Дум» останутся без наград раннего сезона",
-   "rubric": "Премии",
-   "urls": [
-    "https://www.film.ru/news/doktor-dum-bez-globusa-i-bafta",
-    "https://variety.com/2026/film/awards/avengers-doomsday-skips-bafta-golden-globes-vfx-oscars-1236956302/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
-  },
-  {
-   "ts": 1795493474.276386,
-   "title": "Сериал «Баба-яга» с Кэрри-Энн Мосс продлили на второй сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.film.ru/news/vtoroy-sezon-baby-yagi",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOE5ycFhHNm9BWU4tYUsyM0txcGZoUjFiaHFLeHhiUmxlYzd2WXYyWFp4LXluRXhfbTkwLTZ1SVdvaGk2VWdocU44T3lUc2JzZkVaUFh0RkU3VUVleVhzWGd5ZG5pYWFlMGtUUDRPX2REQTlzXzFjeTBZeTN5Mnl5Ym1kdzVxaUN1bWFOU3hUbTQzYXVtYjd5VFhwMXBiTm9UUUxNbmlZSnh0bVlOamhGSEdn?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hYmZ3QWg2bWdIVS1POGhwNmdWRVlXTURXRmdMbE95LUZhMlhXZ3YybDI1U25NakVuRzdISDBCMHBaWGk3ajRNRXdrbExsRmpyR2VMbE5oZzJTc28?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ua0NiaDV6V3dibDZOMVRtNWEwVXFaMTBwc0ZHOVB1UUtmSHpITnBidGtNLXI4TENUV2pHSDRhZW5XQUlyTjlzd0ZLbEJITDRUZjNtSzF3TmJ4N0JMaE0wbHdZNHRSVzQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg"
-  },
-  {
    "ts": 1795497016.5131507,
    "title": "Хироюки Санада может сыграть Третьего Хокаге в фильме «Наруто»",
    "rubric": "Кастинг",
@@ -1434,7 +1410,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/dAz4cGmh7Dk68wx4SgN9eShpnY6.jpg"
+  },
+  {
+   "ts": 1796100493.8027778,
+   "title": "«Приглашение» и Звягинцев победили на премии «Готэм»-2026",
+   "rubric": "Премии",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/",
+    "https://www.film.ru/news/pobediteli-gotema-2026",
+    "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
+    "https://www.indiewire.com/awards/results/gotham-film-awards-2026-winners-list-1235231748/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 06"
+ "last_post_hour": "2026-12-01 07"
 }
