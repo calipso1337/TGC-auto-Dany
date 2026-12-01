@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795553255.8224287,
-   "title": "Вышел новый тизер-трейлер фильма «Дюна: Часть третья»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLThBWUJISGt1c1lzRnU0cVNhUWZtaVVSTHRpYUcxV1cycVdhd1ZaanRiLUsySm1IdHBydFNSX2Q0SUhxaUJobEZjN3RhNFd6NWhzazRqbXZ5cTJXblJxM1Q5b1FfdHhZTUFmcU51MmE4QzBPSExQcWVfSnBTX2dMZmZnanFOUmZIN3VITUtDcXV2REhsZzJxejByREhBR1FDTW1tdVlMNHE?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3U2VzdkQThhNDVjaWNDcFVVTGxsVkZ6djJnTEJIQ25XakZvMXl0UlFnS3VSb0Zsa1dVSDJ5bG9ScVl5eVFLeE54R3F6OXhqVkh5bmlPUS1HNWpVVEtSREU0MFlNN0FCUmpVVnlPSFNXUThIeXBhMnIxTzRpU0dBRHZDb21NTjJsbEdMdDBnM2h5akVoM1Ew?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE00U0pTT1ZQbXhUaTl0VXRJclpWUU1oNlNvSTJuTDVxQnNjOUFhWUVYOEJBSE02dC1zcXdsR3JyTkRJUF82M1loMFJSVmROeVRxckprWFhUeUZCQVBMNUhSLVVYdTdNcDdVWS1vYWNDMUg?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-  },
-  {
    "ts": 1795555787.174376,
    "title": "Кевин Клайн присоединился к Мерил Стрип в сериале Netflix",
    "rubric": "Сериалы",
@@ -1491,7 +1479,17 @@
    ],
    "image": "article",
    "image_url": "https://variety.com/wp-content/uploads/2026/12/wicker-filmmakers.jpg"
+  },
+  {
+   "ts": 1796159256.6354032,
+   "title": "Marvel готовит комикс о Магнето в стиле «Оппенгеймера»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://screenrant.com/magneto-end-of-days-preview/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 23"
+ "last_post_hour": "2026-12-02 00"
 }
