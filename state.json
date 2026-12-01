@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795503031.3923876,
-   "title": "Аня Тейлор-Джой онемела при виде Иэна Маккеллена",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/anya-taylor-joy-lord-of-the-rings-gollum-ian-mckellen-1236956723/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg"
-  },
-  {
    "ts": 1795504093.6486635,
    "title": "Дэвид Финчер отказался от «Колец власти»",
    "rubric": "Сериалы",
@@ -1422,7 +1412,18 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1796108297.6760392,
+   "title": "«Голодные игры: Рассвет на жнецах» удержали лидерство в прокате",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tQXpLZzEwbktKUHBoeGZQT3ZjTGZnMmZYWXhVYUVlX0MyLUFnNzBJVWYwNkpFQzM0SkRTNDBWZzB1TnZicjkzVHFaeTdGWUptM0xNVFBjc2FvX1psR1V5dHBySk9zZlU?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkxiMXBuejFZNktiMVotYnNDLUhRbU1jM0lLSHIwS3hhTUJxVGJZQS1wOTZQblItNXg1QkRNRU9UZlo5OVR4UVg1d3dGWDdFTzNlQm4xXzhlZjgtQWp1by1fZjBFeE1oX0ZxQWZCczIyRm1mdHVDSTZUbENXWmxKbU9Sb203ekl4eDd0QVpxVWh6LVJTNVFZZjI1dmFQTDNaZDlXWE1GNzhlQ1dmTlhaVV8zTVFsLTQzZjEtWUNvM0I4ZjZfMnBfOGdxR1JqYzJCTlJtNXJ5REhpQWs?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 08"
+ "last_post_hour": "2026-12-01 09"
 }
