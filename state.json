@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795536458.7011795,
-   "title": "Трейлер сериала об убийстве ДжонБенет Рэмси от Netflix",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/the-murder-of-jonbenet-ramsey-show-trailer-netflix/",
-    "https://deadline.com/2026/11/the-murder-of-jonbenet-ramsey-trailer-netflix-series-1237232085/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/q12hmkA73LaOSHrrexpMbE2UcV6.jpg"
-  },
-  {
    "ts": 1795553255.8224287,
    "title": "Вышел новый тизер-трейлер фильма «Дюна: Часть третья»",
    "rubric": "Трейлер",
@@ -1441,7 +1430,25 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg"
+  },
+  {
+   "ts": 1796141562.1029925,
+   "title": "Первый трейлер «Вольтрона» с Генри Кавиллом",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://deadline.com/2026/12/voltron-henry-cavill-first-trailer-release-date-may-5-1237236923/",
+    "https://www.kinonews.ru/news_144413/",
+    "https://www.hollywoodreporter.com/movies/movie-news/voltron-movie-trailer-1236765666/",
+    "https://www.film.ru/news/treyler-voltrona-s-genri-kavillom",
+    "https://www.mirf.ru/news/pervye-treiler-i-kadry-voltrona-s-genri-kavillom",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanBGT3pKcktMMU5sa3hWa29ERkZrNS1HblktRFo5MzNla1VxUnBjSTNITnFmQmFMWlVpcG1ITjRCRWFMSFhuMzFvbnlyOHA0NTdoV2dXbXp3QkwybGh2LVM1Q0l2VFlRVVdKajhPU2xVVnN0aXN6N3VhcFBJcFBsRWNyZ3NyR3oyM0xJd0hmT3VCSEFOMzdISEFoUXpudUJRUFc4UWxCRy1Gdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zMklGV1pjcXQxV0lYVXZuazAzd1BteF80MVdCSUJYV2p5aktvcWVBaUo4U1ZmcTFZMzg2S3BhVHpuaWo1SmNUUS1FVTBoZGdFaFo4QktRSFnSAV5BVV95cUxQZ2NLMElYVGlQN2NlZGdJZnBFb1Y3WndaMXJBMTVWeVdqVjdoMGdpdWROR0I5SWFKU1Yyd045em1tZGxKamVfelpZOEdQcjlWbVpNLW9jUVVCLTJ3c2Jn?oc=5",
+    "https://variety.com/2026/film/news/voltron-trailer-henry-cavill-live-action-movie-1236961211/",
+    "https://www.slashfilm.com/2331992/henry-cavill-voltron-prime-video-movie-trailer/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lg9XqnSwODD4VbsQaNXV5vvWsVr.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 18"
+ "last_post_hour": "2026-12-01 19"
 }
