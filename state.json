@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795497016.5131507,
-   "title": "Хироюки Санада может сыграть Третьего Хокаге в фильме «Наруто»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.film.ru/news/iz-mortal-kombat-v-naruto",
-    "https://www.slashfilm.com/2326211/naruto-movie-better-than-imagined/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/l8ubUlfzlB5R2j9cJ3CN7tj0gmd.jpg"
-  },
-  {
    "ts": 1795503031.3923876,
    "title": "Аня Тейлор-Джой онемела при виде Иэна Маккеллена",
    "rubric": "Кастинг",
@@ -1423,7 +1412,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg"
+  },
+  {
+   "ts": 1796103042.6413074,
+   "title": "Трейлер игрового фильма «Магия и мускулы»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVBcERqSVZncWZHS1gyOUlKck5FeHJSa2dCTXEtRXNaWUdQb2xRb1hWb09lenFlR2l5dXdaNHo3TXJPSFZYTVZRdnFOMm9jejZmeE93Rnp0c0lHSndOa3E2ZEpnanU1dUljZFVSWUJFbER6dHJwakkybEtpMEJIM0ZyQ3JoakhKSlFmYmd5czVZcElWdUxZd2FTV3dkTXNQZFAzOWRxOHF3R3VoenhBYnMzU29DcVNGWXMzNWlDaG9udw?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-01 07"
+ "last_post_hour": "2026-12-01 08"
 }
