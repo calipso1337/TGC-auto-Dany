@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795515549.035278,
-   "title": "Киллиан Мерфи и Джесси Бакли сыграют в вестерне Стивена Спилберга",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.kinonews.ru/news_144291/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/tZxcg19YQ3e8fJ0pOs7hjlnmmr6.jpg"
-  },
-  {
    "ts": 1795519477.2355602,
    "title": "В России предложили ввести взнос 5 млн рублей за прокат зарубежного кино",
    "rubric": "Россия",
@@ -1430,7 +1420,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
+  },
+  {
+   "ts": 1796123272.2715082,
+   "title": "Disney работает над новой частью «Один дома»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX243TmZvWURURGJuYlZPX3FxbEI5ek5nWFZUN1dPMmN6X2Rkd0FMWHhReDFfbWZwVU1acVRUY2VsS0RmcTFoYnlRUHU5YTBQT3g3Wnd6U0pWMF8zRXo2ajVSSVhWMU91ZVR3R3lnWTkwVmctSGlCdG9XdEduSEdRRDBST0RpTUN1b0NQVzlBdmNRdC1keXlYVVlndDJra3PSAZABQVVfeXFMTjF5LU52SXgxQk5DbDNTUUFpYi1ZVGZGak4tc1pCZ1VLX3hmdzd6T2Y3THJPZjJDbkxRTkNNM1BsRUdEMmFRY2ZBYk5ic0sxVTUwX0Rkcm42WVNWdl9xMGFNTGRxTEotTG4tbXhLbGJmd3UzeU1sQzRsdWszWE9xRk4wVDRSV3FBVWVWT3diaWNW?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
   }
  ],
- "last_post_hour": "2026-12-01 13"
+ "last_post_hour": "2026-12-01 14"
 }
