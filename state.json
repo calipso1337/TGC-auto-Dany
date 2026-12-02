@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795592030.2243855,
-   "title": "Первый отрывок из хоррора «Вервульф» Роберта Эггерса",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/otryvok-vervulfa-roberta-eggersa"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/eI1TSAlcAogbBDvryT0dJZtEKnv.jpg"
-  },
-  {
    "ts": 1795596605.573267,
    "title": "Третий сезон сериала «Макстон-холл» станет финальным",
    "rubric": "Сериалы",
@@ -1475,7 +1465,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
+  },
+  {
+   "ts": 1796201237.3934338,
+   "title": "Паулина Андреева и Иван Янковский в сериале «Тяжелый люкс»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMm1SWlprU0dtNjNadDBncjZ4YWdwbDVFYTdRY1B6eWlKeWZJUDRVM1h5bHVtd1FxWjhiMXkyRW9hOVJJSFdna1BwR0JRZG5jNDJQaVRueVhNMXFfaHRKWWdDSzFueHVWUkIzNmZoWXZkd0ZGQnpkcVl6UnV4ankzTVYyTGNWRm1ndktBZmw4QzkxRmRLMlZqb0hsWEZjckpHdi1XcG1qVUltejgxal9jNnpn?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/9K7xQD7qROxqtQPXvlF21C1ZU4L.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 10"
+ "last_post_hour": "2026-12-02 11"
 }
