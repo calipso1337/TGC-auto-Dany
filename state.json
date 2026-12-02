@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795640147.4776084,
-   "title": "Дата релиза «Плохого лейтенанта: Токио» Такаси Миике",
-   "rubric": "Премьера",
-   "urls": [
-    "https://deadline.com/2026/11/bad-lieutenant-tokyo-release-date-1237233449/",
-    "https://variety.com/2026/film/news/takashi-miike-bad-lieutenant-tokyo-release-date-neon-1236957562/",
-    "https://www.hollywoodreporter.com/movies/movie-news/takashi-miike-bad-lieutenant-tokyo-release-date-1236763105/",
-    "https://www.indiewire.com/news/breaking-news/bad-lieutenant-tokyo-march-2027-release-date-neon-1235231121/"
-   ],
-   "image": "article",
-   "image_url": "https://deadline.com/wp-content/uploads/2026/09/03_BAD-LIEUTENANT-TOKYO_courtesyNEON.jpg"
-  },
-  {
-   "ts": 1795641918.862506,
-   "title": "Дэвид Финчер планировал фильм во вселенной «Звездных войн»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.slashfilm.com/2328489/david-fincher-rejected-star-wars-movie-pitch-characters/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg"
-  },
-  {
    "ts": 1795647226.289713,
    "title": "Мстители: Судный день против Дюны 3: прогнозы сборов",
    "rubric": "Касса",
@@ -1453,7 +1430,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg"
+  },
+  {
+   "ts": 1796248717.7828171,
+   "title": "«Проект „Конец света“» триумфует у кинокритиков США",
+   "rubric": "Премии",
+   "urls": [
+    "https://www.kinonews.ru/news_144437/",
+    "https://www.hollywoodreporter.com/movies/movie-news/project-hail-mary-best-film-national-board-of-review-1236767757/",
+    "https://variety.com/2026/film/awards/national-board-of-review-winners-2026-project-hail-mary-1236962977/",
+    "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/",
+    "https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 23"
+ "last_post_hour": "2026-12-03 00"
 }
