@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795585514.0844748,
-   "title": "Топ-20 претендентов на Оскар за визуальные эффекты",
-   "rubric": "Премии",
-   "urls": [
-    "https://variety.com/2026/film/awards/oscars-visual-effects-top-20-shortlist-disney-dune-odyssey-1236957450/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
-  },
-  {
    "ts": 1795587928.5296638,
    "title": "Disney официально подтвердила судьбу фильма «Аватар 4»",
    "rubric": "Премьера",
@@ -1474,7 +1464,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/wXz3fy3xa1hl63rC9m78jr1Wuwx.jpg"
+  },
+  {
+   "ts": 1796192007.686586,
+   "title": "Второй трейлер «Гордости и предубеждения» от Netflix",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/vtoroy-treyler-gordosti-i-predubezhdeniya"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 08"
+ "last_post_hour": "2026-12-02 09"
 }
