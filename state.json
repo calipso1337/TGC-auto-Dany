@@ -1,36 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795613124.1777384,
-   "title": "Третий сезон сериала «Перси Джексон и олимпийцы» продолжается на Disney+",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/percy-jackson-season-3-episodes-3-4-release-date-disney-plus-november-2026/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
-  },
-  {
-   "ts": 1795617567.4596398,
-   "title": "Индийский хит «Махараджа» может получить голливудский ремейк",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/markets-festivals/vijay-sethupathi-maharaja-hollywood-remake-approach-confirmed-1236957881/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/3525kjUVh6ZDiwiMRMO73F0X2rD.jpg"
-  },
-  {
-   "ts": 1795620305.5886452,
-   "title": "Кевин Файги опроверг слухи о кастинге в «Призрачного гонщика»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://screenrant.com/ghost-rider-mcu-reboot-connor-storrie-villain-casting-clarified-kevin-feige/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zbV32WKHFuEYLXLTpr0rmVjQn11.jpg"
-  },
-  {
    "ts": 1795624951.0124412,
    "title": "Кого сыграла Ана де Армас в «Бегущем по лезвию 2099»",
    "rubric": "Сериалы",
@@ -1458,7 +1428,22 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg"
+  },
+  {
+   "ts": 1796226878.953087,
+   "title": "Первый трейлер «Жены и пса» Гая Ричи",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://deadline.com/2026/12/wife-dog-trailer-guy-ritchies-benedict-cumberbatch-1237238326/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdDdF9OZzNUR3V0VzVxNThPVFpDOFVxeEVkMmlRcWp2S3RPdl9jLUFGWjVLQUwxRE40dkQxa1hRT1JYVWNiV2RCMTZUU3p6X19Ua0tnRzY3bVhwM2FYVWZ5UXhsQW4weFh5eUdiR3J2N2ozVWNTN1NXVWJOVG5mdlRZNHZTSU03MC1XZ3g5ODRsY2hFTDJTSXU5WTh4anpCeDZRMg?oc=5",
+    "https://www.film.ru/news/treyler-zhena-i-pes-gaya-richi",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjQ5ZzNUR2NjSlF1UzF5RzBnaUphclJNX0JLYlZmX092WXpQbmJ4U1ZzTlQ2TXdOZGpSSWNWR0sxclg0Vm96ZjZ3NWxfaktRTU9zNy1wOV9RZDEzUXNGRzVrSW4wVWVkZm5iMUJtcWd4bWRIdVI0cERKOU4zUzk1OG14WWJPaUNDSE1yQnBubjcyNTE4YVFaTjF1c1lneUpQVzY3ZTZhNXFoM01lUGxuN05FMUxJbGNXeTREdzUyZ2E?oc=5",
+    "https://collider.com/guy-ritchie-wife-and-dog-trailer/",
+    "https://collider.com/guy-ritchie-wife-and-dog-new-images/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/fOdKHbtVZm9t2mMPpIraWgc1kle.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 16"
+ "last_post_hour": "2026-12-02 18"
 }
