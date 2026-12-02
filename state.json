@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795624951.0124412,
-   "title": "Кого сыграла Ана де Армас в «Бегущем по лезвию 2099»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/blade-runner-2099-ana-de-armas-joi-origin-story/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
-  },
-  {
    "ts": 1795628885.1086695,
    "title": "Мстители: Судный день собрали $100 млн до премьеры",
    "rubric": "Касса",
@@ -1454,7 +1444,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/3sE6bs8YsxJEtwVFokAt5TezPl7.jpg"
+  },
+  {
+   "ts": 1796232855.367929,
+   "title": "Актёры на актёрах: 25-й сезон шоу Variety и CNN",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/"
+   ],
+   "image": "article",
+   "image_url": "https://variety.com/wp-content/uploads/2026/12/The-Odyssey-New-York-Premiere-Paramount-Pictures-Jackass-Best-And-Last-Los-Angeles-Premiere-Celebrity-Sightings-Day-6-The-82nd-Venice-International-Film-Festival-Tulsa-King-Season-3-New-York-Screening-1000.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 19"
+ "last_post_hour": "2026-12-02 20"
 }
