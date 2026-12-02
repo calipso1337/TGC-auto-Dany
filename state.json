@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795628885.1086695,
-   "title": "Мстители: Судный день собрали $100 млн до премьеры",
-   "rubric": "Касса",
-   "urls": [
-    "https://deadline.com/2026/11/avengers-doomsday-box-office-presales-1237233410/",
-    "https://screenrant.com/avengers-doomsday-box-office-nrg-opening-weekend-projections-record/",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWkhRN0xLZXVrVk9rWUVzeHlXY0RHUDFvSldqbUx3M0htY0g0bFFuMTlSOE5kUlNfdTBId1R6cEdteEV1MmlsV2Z3WThNMlhOMmlHOEVHQVVwaWdvaUhfTUFIOFNqbkVIS3FBYUUtUjB0cEtiODYxLUI3TTdNa0pOci1DTUVhMGhBZEJyMkUtYjhTc1BFSzV3Q0JVdGEtT1FTcDJHejNPaGNDeGlQa3kyM2JHYmkwV1dWeFZPa29JbU9pbnFtZmxZa255RnlQQm5WNlE4YTlscktCcmY3amhxNVhlaWxzeWlPZDBMQ1pJSi05WXBMOWc?oc=5",
-    "https://deadline.com/2026/11/avengers-doomsday-dune-3-box-office-opening-projection-1237233326/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg"
-  },
-  {
-   "ts": 1795630137.8040917,
-   "title": "Гордон Рамзи станет новым ведущим перезапуска Top Gear",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/11/top-gear-gordon-ramsay-host-bbc-2027-andrew-flintoff-1237233336/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/bJROfBstoARn6vOqqPylYLpGYDH.jpg"
-  },
-  {
    "ts": 1795635235.5902119,
    "title": "Трейлер фильма «Мстители: Судный день» побил рекорд Disney",
    "rubric": "Трейлер",
@@ -1454,7 +1431,18 @@
    ],
    "image": "article",
    "image_url": "https://variety.com/wp-content/uploads/2026/12/The-Odyssey-New-York-Premiere-Paramount-Pictures-Jackass-Best-And-Last-Los-Angeles-Premiere-Celebrity-Sightings-Day-6-The-82nd-Venice-International-Film-Festival-Tulsa-King-Season-3-New-York-Screening-1000.jpg"
+  },
+  {
+   "ts": 1796237388.2101057,
+   "title": "Второй сезон сериала «Я люблю Лос-Анджелес» получил дату премьеры",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/i-love-la-season-2-release-date-hbo-rachel-sennott-1237238541/",
+    "https://screenrant.com/i-love-la-season-2-release-date-confirmed/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/52h1FHwHLVG7oafzHTAJkmUKNMu.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 20"
+ "last_post_hour": "2026-12-02 21"
 }
