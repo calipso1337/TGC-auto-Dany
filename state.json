@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795635235.5902119,
-   "title": "Трейлер фильма «Мстители: Судный день» побил рекорд Disney",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMkEyLXphRHQ4OFZnNVRGMFdoc3N3LW9lRnNHYWFZUy0ySFp4TXRWUk9ORWhkSWZ2dG80OEQ2dENaQ1VZMlpkUlUySE9fYUVweFlycGVicUNvT1REM0lURXBfLWU2dGRRUEktU2RWakFoQjQwVWhEdlBsMF9oVzVKNlYxcy1vMXhzZ0ZOUEN2UlZXMFJPR0ctNHNXbmpORk5yaUtBZUhLcmdnbWRST05DemVTOHN6eDV6MVVfdWM0bmYxaFNy?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcElYRDY0bWhOeThQbE5ibG8tWkhsWi14WWItX2pUWl9EQVVwMm5CLXYySjhUc1U4ZGVfWjlQeW5IcHVMVjhEMnVFT0w5UTFhVGozb2c3OWxBTml1SHkzWlV6cmY1dGdHajRBVEYwbjdZVXNvV1BpeDJ6U3FRTUFLbUc1LXFHZUgwUkVyQlpWZWswNlBmUTdNRTFvSFpMOE8ySTd6dlZvb2xwNHNSZFVzX0VocUowSTEzcDBGenlPd3VBQQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
-  },
-  {
    "ts": 1795640147.4776084,
    "title": "Дата релиза «Плохого лейтенанта: Токио» Такаси Миике",
    "rubric": "Премьера",
@@ -1453,7 +1442,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
+  },
+  {
+   "ts": 1796244617.3762827,
+   "title": "Эмма Д’Арси снимется в новом фантастическом фильме Алекса Гарленда",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
+    "https://screenrant.com/alex-garland-untitled-a24-movie-sci-fi-emma-darcy-casting/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 22"
+ "last_post_hour": "2026-12-02 23"
 }
