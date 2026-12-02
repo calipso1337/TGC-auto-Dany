@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795600271.0968194,
-   "title": "Сильвестр Сталлоне хочет привлечь Арнольда Шварценеггера в «Короля Талсы»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://www.kinonews.ru/news_144328/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/mNHRGO1gFpR2CYZdANe72kcKq7G.jpg"
-  },
-  {
    "ts": 1795604356.517992,
    "title": "Второй трейлер «Волшебника Изумрудного города. Великий и Ужасный»",
    "rubric": "Трейлер",
@@ -1480,7 +1470,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/elG982NKWQDhAdJ7KO5i3mBsbtW.jpg"
+  },
+  {
+   "ts": 1796208947.73082,
+   "title": "Фильм «Зома» откроет Берлинский кинофестиваль 2027 года",
+   "rubric": "Фестивали",
+   "urls": [
+    "https://deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196/",
+    "https://variety.com/2026/film/global/berlin-film-festival-zoma-leonie-benesch-barbara-sukowa-1236962433/",
+    "https://www.hollywoodreporter.com/movies/movie-news/zoma-with-leonie-benesch-to-open-2027-berlin-film-festival-1236764703/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/dtCtUglG0XE0g47akbNHk4jptqP.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 12"
+ "last_post_hour": "2026-12-02 13"
 }
