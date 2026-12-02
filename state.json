@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795587928.5296638,
-   "title": "Disney официально подтвердила судьбу фильма «Аватар 4»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/james-cameron-avatar-4-confirmed-disney-release-slate/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/qzMYKnT4MG1d0gnhwytr4cKhUvS.jpg"
-  },
-  {
    "ts": 1795592030.2243855,
    "title": "Первый отрывок из хоррора «Вервульф» Роберта Эггерса",
    "rubric": "Трейлер",
@@ -1474,7 +1464,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg"
+  },
+  {
+   "ts": 1796196555.187744,
+   "title": "Шахрукх Кхан возглавил рейтинг IMDb и открыл продажи билетов на «King»",
+   "rubric": "Касса",
+   "urls": [
+    "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
+    "https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
   }
  ],
- "last_post_hour": "2026-12-02 09"
+ "last_post_hour": "2026-12-02 10"
 }
