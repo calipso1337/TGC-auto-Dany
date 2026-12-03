@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795711816.2429338,
-   "title": "Фильм Тэя Веста «Эбенезер» с Джонни Деппом теряет 365 кинотеатров в США",
-   "rubric": "Касса",
-   "urls": [
-    "https://collider.com/ebenezer-johnny-depp-box-office-theater-loss-november-2026/",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYWFMeWZwX2RtNU51aTlVb0dvOWMzTThIYXprVFNMcklXT0I4a2JhR3gxakQ2NkdZNGFMajlqdkNHUm51SWdwZDg2RW9QYXZVeVhfSUlreDZxS3REOFJEa0pBMWNhZUU3Vjg1Q19MejhPSjlMSGZrc1BfWEM2akFBXzdxM2o?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
-  },
-  {
    "ts": 1795715881.4764066,
    "title": "Голодные игры лидируют в прокат США",
    "rubric": "Касса",
@@ -1465,7 +1454,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg"
+  },
+  {
+   "ts": 1796319637.3565543,
+   "title": "Сборы фильма Мстители: Судный день превысят $300 млн",
+   "rubric": "Касса",
+   "urls": [
+    "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-projections-update/",
+    "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1J5Zlo0RVg2QmNJZGY5anFQSVBkcW80TldoV0JTTUZfSExYaWZudHo3NTNUOGVDaURkOS13YXo1YlZMTWZVRE13RW9FamxNR3JRRmVCZnI5MURTT0ZlYWxiOUM3MVN0a2szX2RXVUM3ZUtOcDYzUndyR0lnTHRzWXliLVRiN21TWER1M0tTblJDeFlUR1E?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXVJTWtVRUh3eHRJSWYzUGN6SjVOZG5YQ1RoNDJ3WHBTUjV2ZUNtVmltNWRUV1huZW9kZ0hUNXVxVnlxTmpfR1BTbWxvM2ZxclVhMm5PT2xuWHlKNUV0ZWQzYm5qM1lxcllfVW9LM05uZGJrRDJNVU1ZajBJa3JJSFZ1YldMaHlNQmpiVHNfNjlna3NaRXN1c0NOeC0?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 19"
+ "last_post_hour": "2026-12-03 20"
 }
