@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795730563.2134953,
-   "title": "Лука Гуаданьино хочет снять новую историю любви",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/luca-guadagnino-next-movie-love-story-1236959119/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/A9n74Q8UvDZJkGo04KCC0oER6Qx.jpg"
-  },
-  {
    "ts": 1795749313.0854843,
    "title": "Ушел из жизни продюсер «Список Шиндлера» Джеральд Р. Молен",
    "rubric": "Индустрия",
@@ -1451,7 +1441,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
+  },
+  {
+   "ts": 1796338635.7684023,
+   "title": "Пол Дано и Дэвид Джонссон сыграют в хорроре I Am the River",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.kinonews.ru/news_144462/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/j6DR7TnILyykMfwJHBKskBmMlQz.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 00"
+ "last_post_hour": "2026-12-04 01"
 }
