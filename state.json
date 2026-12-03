@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795682217.109801,
-   "title": "Лорен Эш и Мэй Мартин озвучат мультсериал «Грязь»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/11/lauren-ash-mae-martin-dirts-shozer-comedy-1237232683/"
-   ],
-   "image": "article",
-   "image_url": "https://deadline.com/wp-content/uploads/2026/11/Lauren-Ash-Mae-Martin-Mark-McKinney-and-Mark-Little.jpg"
-  },
-  {
    "ts": 1795685448.1504912,
    "title": "Юлия Хлынина в трейлере «Каменская. Перезагрузка»",
    "rubric": "Сериалы",
@@ -1464,7 +1454,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg"
+  },
+  {
+   "ts": 1796290178.7997227,
+   "title": "Артём Стрелецкий вернётся в 4-м сезоне сериала «Триггер»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBldUJtZjhfQUpXTWoxdy1rRmpwV0lKTlhMdXFMWGt2bmY5akZQZFRfMzQ4bmVqWXhVVy1nRzNUdEZwSkc2MXBhZnA3TDhveFpRSDItUlplSDJvTW9kMlViWXl4X2Z3Y0g5X3RPU3VkSlZsdEpVa0JkZGlCTFZyZ9IBgwFBVV95cUxOU2pnMHU4MU1odjdzLVJfUUhHUVFSbW1yRG1haTBVNW5oZ1haTUZFWHlLR0FkUUNIWHlyTmQtMmVTa04ydTU4YkxjYVRGRldJQ1ZhMkhxM2hHZXRIQ01mX3JBeVVkN3VnN2RNeTJQcDFab3pKZVZLTzd0X1JDeUUtaE41NA?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/bXGMo5InhWjFO3qpU1eDgALKfBX.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 11"
+ "last_post_hour": "2026-12-03 12"
 }
