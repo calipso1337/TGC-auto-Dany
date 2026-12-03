@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795694227.2751577,
-   "title": "Седрик Клапиш получит почётный «Сезар»",
-   "rubric": "Премии",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/french-cesar-honor-for-director-cedric-klapisch-1236763946/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/rKyrzbJcOQKMU1TqzUvkt7tghcG.jpg"
-  },
-  {
-   "ts": 1795695070.3902879,
-   "title": "Семья Чебурашки в трейлере фильма «Чебурашка 3»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY1pxTk82VDJOeDhmZEVpaWJaZUR3WkJ4UGhsMkpjaDVsTmU1MEJkU3VXZ3hoY1dDY3ZxS0VOTEQwZDBvYnJEa2dVNVFfM1FjamQxbFh4MF9iMklGVm5pLU9rNEtsZDh2Y0hUc2pYTlBCOFhRQ1UtUFhGT2FFaWV3RE4tcFRRTnl2d3RpQw?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX29tbnY5NlpRREtDZ2Mxc1VPQ2ZzeU5Hak5ZRi1SbC1wbTBVMVJqUUdGZVJ4aEQzVmlLMUNkaHpKbUROTDg0YkZWN2lOdS1EWFhucnlpOUQxWGJma3dZMDZibFgzY1EyNmlzN0NHWENKVHJPeVJMTTFDalROdDNSLVFORmV2aTVUT1FlTTdjSjk0SVUxN05NTnppVQ?oc=5",
-    "https://www.mirf.ru/news/glavnoe-v-jizni-semya-novyi-treiler-cheburashki-3"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/s8tzTPsW0BusS3SCkBmh7yYMy0w.jpg"
-  },
-  {
    "ts": 1795698699.8365386,
    "title": "Олег Басилашвили отказался играть Сталина",
    "rubric": "Индустрия",
@@ -1466,7 +1444,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+  },
+  {
+   "ts": 1796300973.2582471,
+   "title": "Эдвард Блюмел сыграет Эркюля Пуаро в новом сериале",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://collider.com/agatha-christie-hercule-poirot-series-cast/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/iXpgIi2iITdX6nzjhxxvCz20S0r.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 14"
+ "last_post_hour": "2026-12-03 15"
 }
