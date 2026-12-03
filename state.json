@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795725095.4317448,
-   "title": "Ушел из жизни художник-постановщик Марк Тилдсли",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/11/mark-tildesley-dies-no-time-to-die-production-designer-63-1237234068/",
-    "https://variety.com/2026/film/global/mark-tildesley-dead-no-time-to-die-production-designer-1236958968/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/xhO34UiM3TpkxvxaLzaPeTh3twU.jpg"
-  },
-  {
    "ts": 1795730563.2134953,
    "title": "Лука Гуаданьино хочет снять новую историю любви",
    "rubric": "Индустрия",
@@ -1452,7 +1441,17 @@
    ],
    "image": "article",
    "image_url": "https://variety.com/wp-content/uploads/2026/03/Oscars-Statue.jpg"
+  },
+  {
+   "ts": 1796332050.4582372,
+   "title": "Эмма Уотсон поддержала Криса Коламбуса",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 23"
+ "last_post_hour": "2026-12-04 00"
 }
