@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795722640.2452269,
-   "title": "Скотт Каан готов вернуться в «Одиннадцать друзей Оушена 14»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/scott-caan-open-reprising-role-oceans-14-casey-affleck-1236761302/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ncoqdHs1poUaBqyKic9YI8ai7MP.jpg"
-  },
-  {
    "ts": 1795725095.4317448,
    "title": "Ушел из жизни художник-постановщик Марк Тилдсли",
    "rubric": "Индустрия",
@@ -1452,7 +1442,17 @@
    ],
    "image": "article",
    "image_url": "https://variety.com/wp-content/uploads/2026/12/Critical-Role.jpg"
+  },
+  {
+   "ts": 1796329772.3878238,
+   "title": "Оскар переезжает на YouTube с 2029 года",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/tv/news/youtube-oscars-deal-pay-415-million-1236964761/"
+   ],
+   "image": "article",
+   "image_url": "https://variety.com/wp-content/uploads/2026/03/Oscars-Statue.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 21"
+ "last_post_hour": "2026-12-03 23"
 }
