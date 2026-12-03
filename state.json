@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795673289.711293,
-   "title": "«Пространство» вернётся в 2027 году с физическим изданием приквела",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/expanse-franchise-2027-return-telltale-prequel/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/7yKtaRij2giAj0s09F6gmB8XIje.jpg"
-  },
-  {
    "ts": 1795679427.3096607,
    "title": "Мстители: Доктор Дум метит на рекордные сборы в США",
    "rubric": "Касса",
@@ -1455,7 +1445,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
+  },
+  {
+   "ts": 1796279628.3284502,
+   "title": "Создатель «Секретных материалов» пишет пилот возрождения «Тысячелетия»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/millennium-revival-chris-carter-x-files-frank-black/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/7cmCid1B70AwhbdPpKvSVxAyqll.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 08"
+ "last_post_hour": "2026-12-03 09"
 }
