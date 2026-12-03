@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795685448.1504912,
-   "title": "Юлия Хлынина в трейлере «Каменская. Перезагрузка»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.film.ru/news/vyshel-treyler-seriala-kamenskaya-perezagruzka",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1obGlNbTZtYWdIQmNVQWN2amtnQ3NTWVhoZFA3bE14M0tSSVFGR0lRdDVxZlRNaGdUVXhLbkhmY2xaRnFRQTBtUkFvcWphTFptVXRKNGp3azQ0QUhjRlZJWmZR?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/tdKdQNYSSvlZuU52CvH3RDjEHFn.jpg"
-  },
-  {
    "ts": 1795688911.3249795,
    "title": "Лили Джеймс снимется в триллере «Охотничья вечеринка»",
    "rubric": "Кастинг",
@@ -1464,7 +1453,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/bXGMo5InhWjFO3qpU1eDgALKfBX.jpg"
+  },
+  {
+   "ts": 1796293144.5121756,
+   "title": "Первые отзывы и премьера фильма «Дюна 3»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://www.mirf.ru/news/zahyvatyvaet-duh-pervye-vpechatleniya-kritikov-ot-duny-3",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3BqeDBZbWZNRWJWbDNqN093Snh2d0dNUUk1bXFScHIyMTU1bWpCcnlHY0lRUV9QWjdyaVZGRmdzZEptLXctSjdwQ0dUYXVQMXhfYi1Jd1kxMVlpRnd3ZU93RVY1SjdEVEZwaEZ4SHhIYjYzWW1pQU9nSzNQTGFYTXJrVEFfTmpNSGFCeGd4MzNKTWg3RlFGN2t5MUJLQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ244LWppUEJ1ZXlTWUZaLWk1SXJhZTIweVVia3dEYVFPNnoyal9Pa3dlNFM1aUliTzVEa2hMYXFSbkhqTnhlbzVMbkJnUlpLOFd4ci1Xc0Z6YnYxRkNSTG1wSHZQdXdTVElQb2VWT0hsNmFEMEgxQzFzdW1IWTNtTzZfTDZoLWptUGl4TGhvak5UZjdNSTNPMlN3MTZJbTVKRFg2ZnR30gGmAUFVX3lxTE5nbjgtamlQQnVleVNZRlotaTVJcmFlMjB5VWJrd0RhUU82ejJqX09rd2U0UzVpSWJPNURraExhcVJuSGpOeGVvNUxuQmdSWks4V3hyLVdzRnpidjFGQ1JMbXBIdlB1d1NUSVBvZVZPSGw2YUQwSDFDMXN1bUhZM21PNl9MNmgtam1QaXhMaG9qTlRmN01JM08yU3cxNkltNUpEWDZmdHc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 12"
+ "last_post_hour": "2026-12-03 13"
 }
