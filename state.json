@@ -1,31 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795715881.4764066,
-   "title": "Голодные игры лидируют в прокат США",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2tId3Q2WDZjQ0F1YnBkOGZTYVU4UEhMWS1BTmNvV0JEM3hWSkhZMDlBd0VIb0dhNmhvZUJkeDlRS0xEYUNWbU5oeWNuYXYydE5Uc0lDby1jTE1SX19mejcwcE1mcUlLNUE0UzlRWDJoRngtM1pGcy1sYWRDRWtza3J3QkFkZzdUa3VmeF9lZXhaM0Fzb1RLQi1RQzlidU94YUViQ3U2dXhVZ0FkMWFpanR3TF9vRVhkUERseW1B?oc=5",
-    "https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPYlFQM056RTF2OVY2RkFUU0RYZ2RTYmtyRWE4bi0zS3JjV1JySFFjbEhKb3c5Um9LZWZUNDFhN2NvRXRtQXRoZUFYVC1VUmg5XzhySllaNDRSeE9KYTlac09RWnlGUmZ5cmxrMVdoREpTNUJ1d1Q4c3hkUS1iUTFsUnRab2FqX2lZLVVJMlBLM2doN3E2WFFxdXRqNU1jQQ?oc=5",
-    "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-thanksgiving-eve-focker-in-law-1236958999/",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOHFKaHRiclVkeC1jampXWHkxdVJxWkotMms2ay1yS3BzS1pRNGxMNUItMWxkdnVWd2NRbG5LTWpldTVyTDB0QTN0Y3ptclRITXVQX3JZek5xeWVraG9zZEt6dmZ5ck1LRkhFU0pGWlFaZk5WM05vb21FT0Z0NmZKeFhxbzNnNFBZbk9yXy01bFE5eFJqVlllZWFNb3h2TDlzSVlDaGNRZTBCMUdNSmktYm5VbHZRNHRFOWVucGZtdDVtRklrU1NPcy1R?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/Ac56cVxw43dUY7rUIjadk0ro0xt.jpg"
-  },
-  {
-   "ts": 1795718072.754176,
-   "title": "Жерара Депардье обязали предстать перед судом",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144351/",
-    "https://variety.com/2026/film/global/gerard-depardieu-trial-rape-charges-failed-appeal-1236958940/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/pOpHfkYRhFJiKAiIycdguQPYfem.jpg"
-  },
-  {
    "ts": 1795722640.2452269,
    "title": "Скотт Каан готов вернуться в «Одиннадцать друзей Оушена 14»",
    "rubric": "Кастинг",
@@ -1467,7 +1442,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
+  },
+  {
+   "ts": 1796323746.1678138,
+   "title": "Critical Role снимет свой первый игровой фильм по миру Exandria",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504/"
+   ],
+   "image": "article",
+   "image_url": "https://variety.com/wp-content/uploads/2026/12/Critical-Role.jpg"
   }
  ],
- "last_post_hour": "2026-12-03 20"
+ "last_post_hour": "2026-12-03 21"
 }
