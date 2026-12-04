@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795769677.6184995,
-   "title": "Названа дата премьеры военной драмы с Адамом Драйвером и Энн Хэтэуэй",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMTJWaGFmbUlGUEF5YlVIN3JJYklMQXZ0cF9BWERBbmFjTjQ3Rm9fTWxUcVdsNXZhenJVWEpiY19naHZKRThTdGVzWHFsUXBnbGU3RHBTWENMM2w5ZDNfY2ZQUU9OWlZGRi00WmV3LUdRT3dEZWExOVRxbTdUdmViZm5jN2dyR3ZHaTV3NnRvYUdCellYOEhvY0lNcXVodVdaWDByU2hCRFdVaEF2M1N1eXlMVQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/b5w381C8Z33D1iF30KT4k8tJNsk.jpg"
-  },
-  {
    "ts": 1795773530.7199855,
    "title": "«Кольца власти» официально продлили на четвёртый сезон",
    "rubric": "Сериалы",
@@ -1461,7 +1451,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/uMsTtNaUEWOE2q64m8zthBIMgen.jpg"
+  },
+  {
+   "ts": 1796375764.6736612,
+   "title": "Netflix показал трейлер финального сезона «Эмили в Париже»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxONVFwa3pjYjkzclplTFE3YjVPakhmdnJ2bHRGSzBQaVZ2UGNhS0VrVjNMekRrSko2WEVDdnRTNW5aTFB0RER4R0Q3b0ZqUlVmejVLbUhNUVNIMGV5QlhvTnJXVHdZVFFZcWkzbGtkcXl0X0N5MVJ2cmpEV0thdlZweXBaZHE5RUVQMi1NNlVUUzRWWTI4?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 11"
+ "last_post_hour": "2026-12-04 12"
 }
