@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795785012.5939753,
-   "title": "Джоан Роулинг поделилась мнением о сериале «Гарри Поттер»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/hbo-harry-potter-season-1-jk-rowling-verdict/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4737GKC5SaD0L7hbjxBG1DF7c4R.jpg"
-  },
-  {
    "ts": 1795789802.7416387,
    "title": "Себастиан Стэн назвал «Громовержцев» успехом вопреки сборам",
    "rubric": "Индустрия",
@@ -1461,7 +1451,17 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1796390111.8420022,
+   "title": "Квентин Тарантино может снять больше 10 фильмов",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://collider.com/quentin-tarantino-10-movie-retirement-reconsidered/"
+   ],
+   "image": "article",
+   "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/quentin-tarantino1.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 15"
+ "last_post_hour": "2026-12-04 16"
 }
