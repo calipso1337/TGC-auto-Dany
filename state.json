@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795789802.7416387,
-   "title": "Себастиан Стэн назвал «Громовержцев» успехом вопреки сборам",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiowJBVV95cUxQc2Y4UXlWTURtOWgtYTkwWGpaUEljM3d3TFd0Q09wLTl5ZDVnbElIMlRHNDBoV2VIeG5NNXktN2RRWFJoTURJMWJUVERrY2pBekEtZ3RpUnJNYW1GaFF0R2dBcVZsal85WU9qcUVsMVNQMG9EZUlWZTRsc1RRejJxWXQ2dElUYUo0YlNkQWw2WVR5cVlOODdIbVYxdlNOUExiN2t4V21Lcng0U1Q2OHlRV0lxWk44RHZKVGZ1aVBNVm5ZZy1VMnZxa2dNSGdiOFpKeVhYM1ZpU0gyOGVOSFplMjR3MTluMlJ1WnBvYWlCendwN3phUWRKclRNdmdvTHY1U2w5X01uMEVHYWt3aWhpdFNwRy1Ea2x6U3dJOG5udzRFcVk?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRWJBbmo5WWFJVEN3NTc4aXZ2VlpvQkNzRUtMQ2tYR0NvWGRnazNQeGNRd2NiaHRJMnlhcGtBQk8zS0k0MGgxNTE5Y21ReEJObUZJN2ozakFReHdUcG5QNUFoODhJWlhsVnlnYy1teUNJNWQtWWFQcmNlMWdFN0hMNXM4S3MzUTlPNkN2cW5hdjItdw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg"
-  },
-  {
    "ts": 1795793183.2689466,
    "title": "Фильм о Трауне подведёт итоги «Мандоверса»",
    "rubric": "Слухи",
@@ -1461,7 +1450,18 @@
    ],
    "image": "article",
    "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/quentin-tarantino1.jpg"
+  },
+  {
+   "ts": 1796394939.7863004,
+   "title": "На Криса Хемсворта напали на мероприятии «Мстителей»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMGZ2OU1DLTNnYllqaEtVZWxqMHE1cjNiZEQtNUtuWUFqX2hNUTE3a2ZNenoyTXpkWDZ3UUpRSG5fbUVSdHJlV2szOW8xcGNrRlBQblBia1BCMEpYc1JDRVAtWVRSeGdKN25FVHVB?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 16"
+ "last_post_hour": "2026-12-04 17"
 }
