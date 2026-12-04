@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795811760.9783084,
-   "title": "Дэвид Финчер и Брэд Питт обсуждают анимационный фильм",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/david-fincher-first-animated-movie-brad-pitt/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/tpEczFclQZeKAiCeKZZ0adRvtfz.jpg"
-  },
-  {
    "ts": 1795815345.5678244,
    "title": "«Мэр Кингстауна» завершится на пятом сезоне",
    "rubric": "Сериалы",
@@ -1456,7 +1446,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg"
+  },
+  {
+   "ts": 1796417228.8475437,
+   "title": "Элизабет Мосс сыграет главную роль в сериале The Break-In",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/vZDe22EtLtcHvPr28l4ZM0b7qjG.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 22"
+ "last_post_hour": "2026-12-04 23"
 }
