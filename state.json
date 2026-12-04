@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795797708.9763262,
-   "title": "Дени Вильнёв — о столкновении «Дюны 3» и «Мстителей»",
-   "rubric": "Касса",
-   "urls": [
-    "https://variety.com/2026/film/global/denis-villeneuve-disappointed-dune-3-avengers-doomsday-release-same-day-1236959503/",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakpCSzVjSWFleF9NdlNEbzBmOWtUYm1jbUZRaERjeVpLcVpGaGJfYUs1WTNEUWVsSEVKLVlHX2RZbmQ3VjRsM2M4TVZ2ZlN5Tm10b3Z2ME5EZlg5b0ZDZ1hyTTgyc1ZCV09rejVLMDVQQzktTGdnMGMwMk9paDFHOERvcFI0ZXo1dlNuT2lFaUFTcFdtSzVnYnNkc1BWYTVqLWc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
-  },
-  {
    "ts": 1795801035.7463264,
    "title": "Раскрыт звездный каст игры GTA 6",
    "rubric": "Индустрия",
@@ -1461,7 +1450,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg"
+  },
+  {
+   "ts": 1796404086.1979942,
+   "title": "Лили Коллинз сыграет Одри Хепбёрн в фильме о съёмках «Завтрака у Тиффани»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
+    "https://screenrant.com/audrey-hepburn-golightly-biopic-cast-lily-collins-fancast-fulfilled/",
+    "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
+    "https://www.hollywoodreporter.com/movies/movie-news/audrey-hepburn-lily-collins-gia-coppolas-golightly-1236769458/",
+    "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/8Y8ihzpW6XemlK5Z91zppIz8a2E.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 19"
+ "last_post_hour": "2026-12-04 20"
 }
