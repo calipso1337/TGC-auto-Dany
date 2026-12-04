@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795815345.5678244,
-   "title": "«Мэр Кингстауна» завершится на пятом сезоне",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbl9NZE1ja01TQ29ZV0NvdFBVYS1SWVp1Q3ZTOHpEN1hiazFqbE9VSnpSa3FLUEZNZk1FQzRaV3RfUGlVSHlmVFlhU2pGejFoazJhUnlWY0NOQm9CWEpaYmoyT3E2Wm9KbkhUWncwYS1FMHZBU1hxdmVRLWR3ZmJ5NmY1LXhBTnJSQ2t6R0hR?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg"
-  },
-  {
    "ts": 1795818675.1731267,
    "title": "Бен Стиллер оценил игру Арианы Гранде в фильме «Знакомство с Фocker-in-Law»",
    "rubric": "Индустрия",
@@ -1466,7 +1456,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg"
+  },
+  {
+   "ts": 1796422792.7291772,
+   "title": "Сильвестр Сталлоне получит премию имени Сесиля Б. ДеMилля",
+   "rubric": "Премии",
+   "urls": [
+    "https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/",
+    "https://www.hollywoodreporter.com/movies/movie-news/golden-globes-sylvester-stallone-cecil-b-demille-award-1236769700/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/gn3pDWthJqR0VDYGViGD3048og7.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 00"
+ "last_post_hour": "2026-12-05 01"
 }
