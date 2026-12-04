@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795801035.7463264,
-   "title": "Раскрыт звездный каст игры GTA 6",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/gaming/news/gta-6-celebrity-cameos-actors-janelle-james-jeremy-irons-1236958335/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/po0uFYwWNByHQzHLCVJ6FetkN4M.jpg"
-  },
-  {
-   "ts": 1795803453.1048524,
-   "title": "Нэтан Филлион поделился новостями о перезапуске «Светлячка»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/nathan-fillion-firefly-reboot-revival-progress-update/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/te4VJNMipsFQofCkiytuyswGDlV.jpg"
-  },
-  {
    "ts": 1795806554.032224,
    "title": "Киллиан Мерфи тайно сыграл Доктора Дума? Новая фанатская теория Marvel",
    "rubric": "Слухи",
@@ -1464,7 +1444,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/8Y8ihzpW6XemlK5Z91zppIz8a2E.jpg"
+  },
+  {
+   "ts": 1796410428.6470187,
+   "title": "Зак Снайдер снимет сериал-приквел «300 спартанцев» для Netflix",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767/",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2JLc0VkLU4tc21UejIzYXl2bm5taUc5SHhoZFdJYlJWSjlKNTRiVDFvSG5GbFlmbTNaUkk2RUsxMHhKWWM1RVN0ZXRQbkN2UzlVMHZZZEhzTDFvX0EzZ2xXNGNBdjFIQlc3TTduXzl0R2hXRERITUJrRTU1WTlsMXFYTnRKakVfd19LQTZDcWU3TDhrMXRlMmE4Z2dBQkhTT3pjNUJreVo?oc=5",
+    "https://collider.com/zack-snyder-300-prequel-series-confirmed-netflix/",
+    "https://screenrant.com/zack-snyder-300-prequel-series-sparta-netflix-confirmed/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/3xH7xNvVfD57QrIrQYuLspJT0ni.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 20"
+ "last_post_hour": "2026-12-04 21"
 }
