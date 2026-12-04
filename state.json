@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795773530.7199855,
-   "title": "«Кольца власти» официально продлили на четвёртый сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcEJhZlMxS2c0U1JSNlpKUEZucGUzREd3aEt0UUR4X0I5M3NpbHVscHJJRkdPNTdpVk82MHhCNzdRWUxNUzdJcDZqaUFtcGltcEJER1FyLUVMQWtLY2xEcl9BSXg5c2V2U3JzSUE5dmdfd0JvWnBpYnZlaVFYVXQyRk9kTmxJVDloSGtNcV9ycUt5N2UyWjl5aFZzNE9FR1lCU3ViS182SHV3VDV1STZhaWYyWHVIM2dPN3A4cA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
-  },
-  {
    "ts": 1795778645.2462559,
    "title": "Pixar представила трейлер мультфильма «Это твоя последняя жизнь»",
    "rubric": "Трейлер",
@@ -1461,7 +1451,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg"
+  },
+  {
+   "ts": 1796380187.680611,
+   "title": "Джей Джей Абрамс снимет фильм о клубе иллюзионистов Magic Castle",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144470/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/k4IWd2RV5kY1kAL2VgKQwFvnCLP.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 12"
+ "last_post_hour": "2026-12-04 13"
 }
