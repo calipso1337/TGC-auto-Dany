@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795759730.9693532,
-   "title": "«Человек-паук: Новый день» вернётся в прокат с футажем «Мстителей 5»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxON1JRU3RVVGZ1RkFSYTNLSE9SbXIxZzByZHhGTHRHd1ZSMTVaQVM1UlJsLS1uVFBreDMwZ1VpQ1JCU3pXbzdjby1TekJPUW1KNFM5eWhDWGt3LWFSejdYWFcyZGlaQnc0cnltVE5IbVEydDJvakp6VlNxTHExdVBldkpkTmpXTmJLVUZlTVJnX05reXhFSHF2NU9RdF9GVVphMVBv?oc=5",
-    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8xMU8wbi1sMVBTellJRS1EaUhMbmtuZ2FPWmFlUUNhS2hDRHY2V0ROMEY5eVlIRURPQ0VN?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg"
-  },
-  {
    "ts": 1795763441.5964844,
    "title": "Аватар 4 остается в графике релизов Disney",
    "rubric": "Индустрия",
@@ -1450,7 +1439,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ohhQch6G9BKCKS9ZkqoV1XYcOxh.jpg"
+  },
+  {
+   "ts": 1796366063.1568625,
+   "title": "Начались съемки блокбастера «Мстители: Секретные войны»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/blIjWfzWBFfibmqSSdsWzUYgTwm.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 08"
+ "last_post_hour": "2026-12-04 09"
 }
