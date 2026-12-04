@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795778645.2462559,
-   "title": "Pixar представила трейлер мультфильма «Это твоя последняя жизнь»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.mirf.ru/news/eto-tvoya-poslednyaya-jizn-treiler-novogo-multfilma-ot-pixar"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
-   "ts": 1795781568.5630434,
-   "title": "Третий сезон сериала «Золотое дно» выйдет в январе",
-   "rubric": "Россия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdU1iWWhZb1QtODBDVC1hZzRPVFBIcDVlMUpOTW56b0V2SVg4eHdxT3VvSWRvWjBUZnBJeEZLWUw0WmpYbFM3NXpsQ0l0N2lRblQycnlRN3pUSnF2b0g1U3dXLXVxaVJpZFk0Y21JUzNzaEt2QlByamQzUHVFQ3BfUVUtTDctb2FOc19aSjdpckJDZw?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcTl5QV9wMWJjU1k5a2tRRW1vcm5GVENrdEo3bjBnZkdKNW1sdlQ0T2hPVzZnN1hxS0FYcUtzeEozQlk0aVVZVHZYOGwtcERWZERvMWt4UG1qcVpnMVFWSGRkZDZhM1drV004QjNzWlZQcHJFTWVFVWRXVi1ISDd4ZFZ1NTFYN1NLdFJNZzJ1T20ySGNTSFFtdmV3?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNb2w1TGZfczZKNE13TXJWdG1qaDFiV0hQVnp1UWM0TWFJQ2ExdHZwQk5GSkdEMGhKWDdNaWdqZTg3TTVzYjQtRktaRzlROGxET2pwSlZsVGxSOVlYaXF4RS1fSGhoYWdwdl9ueVcxc0pYR29LNl9LaDFfRXluSGphSW41MjFNZm5LSTVsQlhDOEpJamV1Sy1GMzF6Q1Vzdw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/h6dQb9NoR8PkfEGqnwZqu9dllzB.jpg"
-  },
-  {
    "ts": 1795785012.5939753,
    "title": "Джоан Роулинг поделилась мнением о сериале «Гарри Поттер»",
    "rubric": "Сериалы",
@@ -1471,7 +1449,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/2skpocnewERTPODPNvwgL5czLzG.jpg"
+  },
+  {
+   "ts": 1796388208.608793,
+   "title": "Американский институт киноискусства назвал лучшие фильмы и сериалы 2026 года",
+   "rubric": "Премии",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNEZORDN4RTlvejlMUEFBSUdEOUwxN0xNQkNsWXlwUzNENjdOU1hHYVhXVkdnVkhlX2FJT3lJQ3Y1Z2hHaktueFdpMmJhcjN4RVZwMmctM3JvSDdlaXF1UWphSFdxRjlkNmpPYk8yNmN1UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQclNYWEdUSkpXSVZqR0tydnFhci1XT2NwQmd4TU9yUjZFUEF3WkNUa1BOZ18xbEFTeWN5cnRtWnpIRFg5bUF1aU9YSFhjMXlGajV2aHV3c1ZyUlF0RHVobmRoY0JCZGZYZmV2UURzbkhTQWp1X3o4MG41dy15UHc4RWF1d0tJNmdaS2MtZkZCN0RQNUFPQl9fOExFMGtMYTdCeHB6ckkzTE7SAaMBQVVfeXFMTk1KRUVhQlBSUmh5WkZTVnZ6SFVMVldfcEVwUndWUHE0VFpUc2F1empuNlllSFRmYzBacDdFT1NzZlZiUHJqcmtSdkVuVDlhZ0NmZDhlNmQ3YUl6ZE52ZUIwamZRaVJPYnNXSEZxeHJDVFYtZlYzQWNjdHVXMGRVX2hiVHZQSnVjVEJlMEJLc2o0SjRnZ1pNOHdfNEM5S3pfN0o1UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZT01BcFJSeDVKOG5VbEVvaXZEbVY0M2VmQ0ExanU4WlBaeFVaUThraFB3enRLXzg3Ym4tazhzVDdWV2tsaTRPS1VhUGhVc2JIZExwaWJUYzI3bXhoaDlHeE4tMTg2cG56QlHSAW9BVV95cUxNbldLVTJ5YkJ5NmFzWTBWcjM0Vlk3czc5NGVyckFqVHJISGdkeU1jOElFRmFMQThaeXQ4UmhUczJOX2JGV1V1MVM1ZEhENE1VRmljbVJub25xTHZtRkVuUmxvNnNyUVpDeHNYbTl5Vlk?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-04 14"
+ "last_post_hour": "2026-12-04 15"
 }
