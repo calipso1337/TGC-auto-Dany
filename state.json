@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795749313.0854843,
-   "title": "Ушел из жизни продюсер «Список Шиндлера» Джеральд Р. Молен",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/11/gerald-r-molen-dies-schindlers-list-producer-1237234182/",
-    "https://variety.com/2026/film/news/gerald-r-molen-dead-schindlers-list-producer-1236959200/",
-    "https://www.hollywoodreporter.com/movies/movie-news/gerald-molen-dead-schindlers-list-jurassic-park-spielberg-1236764035/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zb6fM1CX41D9rF9hdgclu0peUmy.jpg"
-  },
-  {
    "ts": 1795755080.8843982,
    "title": "Вышел тизер триллера «Солнечная долина» от создателей «Тьмы»",
    "rubric": "Трейлер",
@@ -1451,7 +1439,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/j6DR7TnILyykMfwJHBKskBmMlQz.jpg"
+  },
+  {
+   "ts": 1796356002.6344168,
+   "title": "Фильм «Эбенезер» с Джонни Деппом собрал $100 млн в мировом прокате",
+   "rubric": "Касса",
+   "urls": [
+    "https://collider.com/johnny-depp-ebenezer-removed-from-500-theaters-box-office-100-million/",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOak8zMkVhV1Z3WEttV3NDNDRONl85TE5kMThyR2MxemdySG1oa2JEYXlYd09aRUtsVG5vMXFTaGx1SXk0bHJuYlJ5Ym93ZUIwYjVvYTZ4dldlQy1kdkZKV3NfUTZzb3EyWHBfcEhTNDRBVkVlU2xlS3hKMU9BUmRLandlbkRxZjNDTDg2Tw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 01"
+ "last_post_hour": "2026-12-04 06"
 }
