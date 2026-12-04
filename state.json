@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795793183.2689466,
-   "title": "Фильм о Трауне подведёт итоги «Мандоверса»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQkE5bFoyb2ktOExuazZ0NG1YZ0xmcEdNZkdNWmt4d05YWXFJcG9PX3pENTNESEd0TGQyMXUwQTZMa294VjlOZ1pUTDZ2eVk3cUs1Y1BLMk9GSUFwdk1fMldrcEFWaXF2TExWeVNqVDVtXzN0Y0thb0o4MjNoSXVLVWw1UVpnT0M4aUNHb3NpTU16c1V2?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4qCqAdHcNKeAHcK8tJ8wNJZa9cx.jpg"
-  },
-  {
    "ts": 1795797708.9763262,
    "title": "Дени Вильнёв — о столкновении «Дюны 3» и «Мстителей»",
    "rubric": "Касса",
@@ -1461,7 +1451,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
+  },
+  {
+   "ts": 1796400067.9848213,
+   "title": "Джейсон Стэйтем на первом кадре боевика «Пчеловод 2»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://collider.com/the-beekeeper-2-jason-statham-image/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg"
   }
  ],
- "last_post_hour": "2026-12-04 17"
+ "last_post_hour": "2026-12-04 19"
 }
