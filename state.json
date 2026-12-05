@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795877572.2653558,
-   "title": "«Бегущий по лезвию 2099» столкнулся с бомбардировкой отзывами",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/blade-runner-2099-rotten-tomatoes-audience-score/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/uOlIq21Rx0Sl7y39b1znTfQYGb7.jpg"
-  },
-  {
-   "ts": 1795880449.0700195,
-   "title": "Вышел трейлер второго сезона сериала «Красная Поляна»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNejFDVFBRV25OS2I5SUlrc1lKSmhQcnJiWlFWclk2RVpPYUdsYzJtcVhRY2d1R3NSQnN1UkdCY1h3VUloek5kODRlZWs5ZWI3WVp6Ql9qTTNrdjdVc1FCLTJiTkt5eU1vZzdpSkVLUmpoR2lWSEhQdW9UUWdWTGNoakxjbi1nU0xuQS1BMDIySEEyeHIzNGdDdHlDMWRuejhVQ2MtQ3owM0ppbFZZLVkyYk52Wl9IeXJacE9SdkVSLW9PV2hYdGNnam1iMEpHSFMzUnFfY253?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1795883988.828556,
    "title": "Трейлер «Дюны: Часть 3» удивил фанатов ролью Роберта Паттинсона",
    "rubric": "Трейлер",
@@ -1466,7 +1446,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg"
+  },
+  {
+   "ts": 1796486061.3428798,
+   "title": "Элайджа Вуд раскрыл первые детали сюжета новой части «Властелина колец»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://collider.com/the-lord-of-the-rings-the-hunt-for-gollum-plot-details-elijah-wood/",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaE5sMTA4Y0tJNXhfMjBqNDdsWVR4bGtvTWVRc2tUMjhsZTVuUkllekN3Z093Qjc5a2NQQmFsVzFLSkhQRzBIMlR2N01IMDZyNXgyVDNYaDFlQm92ZXlYWm1aZlNzdVdxT3dEbEVXakxmTlpESU90QUp6VXM4b0UtaWlNTXplUUNKRmJkTzE3ZmRxVlk4WmtjTjdkYw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 17"
+ "last_post_hour": "2026-12-05 18"
 }
