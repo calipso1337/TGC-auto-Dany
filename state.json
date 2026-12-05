@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795818675.1731267,
-   "title": "Бен Стиллер оценил игру Арианы Гранде в фильме «Знакомство с Фocker-in-Law»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/ben-stiller-praises-ariana-grande-focker-in-law-fifth-film-1236763285/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg"
-  },
-  {
-   "ts": 1795835613.256198,
-   "title": "Питер Берг получил от Уилла Смита сценарий «Хэнкока 2»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://www.film.ru/news/potencialnyy-sikvel-henkoka",
-    "https://www.kinonews.ru/news_144368/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/xh0ZRdnL4pSqfW73HBf97xiNEFP.jpg"
-  },
-  {
    "ts": 1795839546.4794543,
    "title": "Дэнни Бойл хочет видеть Джека О’Коннелла злодеем в «Бондиане»",
    "rubric": "Кастинг",
@@ -1467,7 +1446,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/gn3pDWthJqR0VDYGViGD3048og7.jpg"
+  },
+  {
+   "ts": 1796440690.8605816,
+   "title": "Кейн Парсонс может заработать до $60 млн на сделках с A24",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/backrooms-2-kane-parsons-a24-deals-1237241093/",
+    "https://www.film.ru/news/gonorar-za-sikvel-zakulisya-realnosti"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/l4hXiK0NI84l328p6V3DEvDtgFE.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 01"
+ "last_post_hour": "2026-12-05 06"
 }
