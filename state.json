@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795889345.1571546,
-   "title": "Раскрыты секреты гардероба Брэда Питта в сиквеле «Однажды в… Голливуде»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/artisans/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtamtQTE1UQ3hIZHhyTzF3WllXWGVsUmlMNzFQV3kyeE9JT2JNTGpyb25XelkwUFNHbEtMQlFmcTFXM0NWcmpIMkxjRm42QXV1eVltaEhGOTY?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/t6UrE6gNgXjlhlPjksW394jPa8U.jpg"
-  },
-  {
    "ts": 1795894062.170702,
    "title": "Вышел новый тизер мультфильма «Шрек 5»",
    "rubric": "Трейлер",
@@ -1457,7 +1446,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
+  },
+  {
+   "ts": 1796497274.4395835,
+   "title": "Вин Дизель спродюсирует сериал по вселенной «Форсажа»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjFaRll5cmVDakp3OXo3SVRDa29hckVSQjc1TkM4dFJEaHVTYXRWbXVzMXlFZUlZY1gzZDV0RzA5YkVfSEJPek1OYTd2andSQmVxd0tUVXhVeHRkRVgtZl9HekM3bXpXaWwxZmNZY0JOUFBjX1JMejFmVkRzb0JFcGVvdzBTQ196SW9iRzBLOA?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9aWSpBqMrlrr8yaydSEgNJjIruG.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 20"
+ "last_post_hour": "2026-12-05 22"
 }
