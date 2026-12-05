@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795873901.1254117,
-   "title": "Режиссеры «Мстителей: Судный день» намекнули на адаптацию «Династии М»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://screenrant.com/avengers-doomsday-house-of-m-scarlet-witch-russo-brothers/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
-  },
-  {
    "ts": 1795877572.2653558,
    "title": "«Бегущий по лезвию 2099» столкнулся с бомбардировкой отзывами",
    "rubric": "Сериалы",
@@ -1466,7 +1456,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/j4nrXoHEEHnEgMyoFXUSvXYALFh.jpg"
+  },
+  {
+   "ts": 1796479932.578881,
+   "title": "Роберт Паттинсон и Дензел Вашингтон в триллере «Ограбление»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://collider.com/the-take-denzel-washington-robert-pattinson-netflix-image/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 16"
+ "last_post_hour": "2026-12-05 17"
 }
