@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795844848.2934322,
-   "title": "Свежий тизер «Нарнии: Племянник чародея» от Греты Гервиг",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/novyy-tizer-narnii-plemyannik-charodeya"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/gQvnOr5S9isMrrV97RtxXZlresC.jpg"
-  },
-  {
-   "ts": 1795846658.8590188,
-   "title": "Дэвид Финчер намекнул на возможное завершение карьеры",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.film.ru/news/fincher-o-zavershenii-karery"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg"
-  },
-  {
    "ts": 1795852782.9037585,
    "title": "Трейлер комедии «Лунная походка» представил дебют А.Р. Рахмана",
    "rubric": "Трейлер",
@@ -1467,7 +1447,17 @@
    ],
    "image": "article",
    "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/brandon-sanderson.jpg"
+  },
+  {
+   "ts": 1796453839.8368635,
+   "title": "Кейн Парсонс получит $30 млн за сиквел «Закулисья реальности»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144476/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 08"
+ "last_post_hour": "2026-12-05 09"
 }
