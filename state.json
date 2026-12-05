@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795883988.828556,
-   "title": "Трейлер «Дюны: Часть 3» удивил фанатов ролью Роберта Паттинсона",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPV0ZkLUxKczdZeVV3VTJJMGZwOXRWeTAyS1VwOEk1R2szTWZpcFdSWlY1cEtrVVJoT0FEZlpDUzZUSGROM3FjRU5vdzBqRjBlSEgxdE43SEhDODhZMDNCTXJZbUh2eEd2TXI3VEE1YTlXT2U5ZmRsTm5NTGZERnV5YmI2YW82Q2ZEa3RwUGRkcUNfWXJaTkR0RTdXMHlESzJFVUNkdW9oZVBhZ2wxV1ZIWGxHTjM5TmJIS2taOVhQUGJHbm1ZZ0ptYld0MHBoUjRJWFFlT196T3hQc3BDa3lTVEg2MVlQZlFw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg"
-  },
-  {
-   "ts": 1795888117.3264222,
-   "title": "Для сериала о «Гарри Поттере» высадили настоящий Запретный лес",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PX1Juc1Y1X2FvcGx1MGZ6MW14QnBnbGZGVFBpa19KUWhsZkUydno1X2FiR3gzUU5USVgtci1mSEtybW0tTFZXQUJiREI4ZEZON1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXb1hkbVRmdDhvcmc2U3JnRWZyT05wRlotZ2NueFZxOTNJWVJlVE5yUjBWLVFVOGFzN3FBWTVWRnhja1hNLVBmTUpB?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg"
-  },
-  {
    "ts": 1795889345.1571546,
    "title": "Раскрыты секреты гардероба Брэда Питта в сиквеле «Однажды в… Голливуде»",
    "rubric": "Индустрия",
@@ -1468,7 +1447,17 @@
    ],
    "image": "article",
    "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emma-darcy-exclusive.jpg"
+  },
+  {
+   "ts": 1796493139.5132744,
+   "title": "Дени Вильнёв думал перенести «Дюну 3» из-за новых «Мстителей»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 19"
+ "last_post_hour": "2026-12-05 20"
 }
