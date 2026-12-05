@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795859051.767084,
-   "title": "Джессика Лэнг на первых кадрах нового сезона «Американской истории ужасов»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWNrcGJHcnMtT1FRQWhNLU9OY0o0azBWUDlGT1hNcldwMFJXdGVEN0VOejMyLWlNLVRTaC1hS0hFLTllemZvMkRmUXFPTEFMbVZ0NjVlVUJfOVJBVEtvVXh6SVAySWlDYVpGRHlZWnZNa0ZwOG53TW5pNC1FSG1va055QXFQZHlXSWF2RGpHeWkxZmFpNFFjUFJ6WVc1Z3dmSTg3MUcyYVZsdUt5MElCTTZwWXdWY19GQlFTaVVOMA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg"
-  },
-  {
-   "ts": 1795860659.2836077,
-   "title": "«Девятую планету» с Юрой Борисовым посмотрели более миллиона зрителей",
-   "rubric": "Россия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaVVLMUR1V1BlcXR5RVRWR0R5RnVlQU15SE9pLVNyemFsQWQyWFJJdDQtN00zdXRFc2xXeXJiZDNKVmUzcG9kczdqRmdKYWRDZFpYZXFzVGlleU44dlZzTjdNNjYxc0xiZVFjVTJaMFUwQTBJQ0JPUmJuaTgwbHdUd3lkSmJPVE02eUlMY1ZoYmNFTW9EaXc1dEltVDNfSGx0eThuc0FBNmhZOThLaU5TaF9CYVgtMDd6QWxjdGFYMS1kOEpldjZsUWVPcWNraTljSFh4UG9KWQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
-  },
-  {
    "ts": 1795867054.9973793,
    "title": "Флоренс Пью хочет сыграть злодейку в новом «Джеймсе Бонде»",
    "rubric": "Слухи",
@@ -1465,7 +1445,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
+  },
+  {
+   "ts": 1796467761.4521403,
+   "title": "Prime Video выпустит реалити-шоу во вселенной Fallout",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/fallout-shelter-the-experiment-release-date-january-2027/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 12"
+ "last_post_hour": "2026-12-05 13"
 }
