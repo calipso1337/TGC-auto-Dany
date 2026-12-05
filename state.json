@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795894062.170702,
-   "title": "Вышел новый тизер мультфильма «Шрек 5»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDVrcmhGY1ZQWGRLbkI4UkZfZzl0OTJKeXc1UVpEWFFFTF9oRThPVFdpQmo0eHRlXzhlcHZrTkhYNDBuelE5WnlNUWpJQVdwb2QyT2YzLTYxNnlVM2dJaFo1ajZuaEpBM094YV90eE9UNzJueWZhdWhldG42VVRFdER2MWxCbXdTMENDdWJBWjljUQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wHbZr627WHFPMpfskRwX6NBgjxv.jpg"
-  },
-  {
-   "ts": 1795896646.814716,
-   "title": "Скаут Уиллис и Уилл Пельтц снимутся в триллере «Проститутка»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/columns/scout-willis-thriller-the-prostitute-1236960003/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/kM7DZa6GwwjAohqY5CcXgffHHv4.jpg"
-  },
-  {
    "ts": 1795901625.1510806,
    "title": "Скотт Кан и Кейси Аффлек готовы вернуться в «Ocean's 14»",
    "rubric": "Кастинг",
@@ -1456,7 +1436,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9aWSpBqMrlrr8yaydSEgNJjIruG.jpg"
+  },
+  {
+   "ts": 1796502064.7039654,
+   "title": "Кортни Кокс сыграет серийную убийцу Доротею Пуэнте в сериале Netflix",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.kinonews.ru/news_144489/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/z5Be3tfz2ssLKkFLWbwSiRRTKX8.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 22"
+ "last_post_hour": "2026-12-05 23"
 }
