@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795901625.1510806,
-   "title": "Скотт Кан и Кейси Аффлек готовы вернуться в «Ocean's 14»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://screenrant.com/oceans-14-return-scott-caan-casey-affleck-response/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4CHlGJ9lUN97SsdUpMCA8pvvp1F.jpg"
-  },
-  {
    "ts": 1795905560.753337,
    "title": "«Голодные игры: Рассвет на жнитве» лидируют в праздничный уикенд",
    "rubric": "Касса",
@@ -1446,7 +1436,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/z5Be3tfz2ssLKkFLWbwSiRRTKX8.jpg"
+  },
+  {
+   "ts": 1796507069.738973,
+   "title": "«Голодные игры» снова лидируют в прокате, а «Жестокая ночь 2» разочаровывает",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yX3dlUURlTkU1ZU5jcUVkQ2xkNFhQcnozNXVJeURxZnNrbHg3ZGNsYjhPQlZfaEJlNUxXRzY4QXVsd1kyZ3g4N1ZYTHhNMFJhQmtNcnNlZlhyUUVnaG0yeW1FNVlIZVYzVXJ2WXlaVFo2ejVJUFh3SnBR0gF_QVVfeXFMUG9ZRkszb09RUEdPUFRfdkYtVVBKQXhFV2x4Ry1fVEI1SEVhNldoTllBaHZ6eVZJSWhVcVB3U1JaMzgwX3g4RHRzSzd4aExCRnJsUWVHNFNTcVJHZWV3WllXaEhXejk0eUtEQ09Hc3RhclQ5XzJpeEt0N1lXN19zZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXZNa2d4cVlPX0JaS2NWUkJORVFndFYtaFBRdGpOX2pwakpMT01OMVN5azZQc3dvR2hvYWJFM3JYS0lNejI0cHAxWGNSRmhjZlJEdVFTLWNGNlJEajBPUnY0SzVWY2N4cnIxNExlVHUwWXdDVFZub2M4LTcxcktVcHB6WTlmQWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDAwc3ZHV2JlSXZnSml0eUktLW1qZmtFZnpBbDRpYnQ5M2twcWdvc0h0MXMxUUhzY2JERmtnbXVvWHdfbVpfYUVjSWpkUUF5b0o3VUVGWjlXUHYxTFZfSUdkYU16NWphSVhicnNGYWpNQjhWa1BpanQxOXBGdXZTdXJBQ0pUbzF2V2JjNjZ1b0J6ZDlQTWV0QkxrS0tmbzIzNDJxVUwtM3BIcDZ3NVJORmhBS2tXd01kR0NkYlJqQXo?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFFzMktyZGR1RDQ1bzBNY1NfV3NmbkxEZXFIanYyVE9pVE5GVWVoNWlTaGFVeFZnTkZVdk5uZEx1elR6UXcxNzFLQmRFbFlzWmxmbzVTRjl3MnN0b3RVU1M2TjMtWGlPckxMNWhSaF9MYmpnSDRoNlo3b0RLa2VJWWhNY25sbEJuU3FpUjBjVWpvdVpWTUxiSlhlSzVNX1k?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/hYwevWQFTbA7ZNbfTomd6bWpfBh.jpg"
   }
  ],
- "last_post_hour": "2026-12-05 23"
+ "last_post_hour": "2026-12-06 00"
 }
