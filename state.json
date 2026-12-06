@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795984029.7752385,
-   "title": "Леонардо Ди Каприо отказался от роли в сиквеле фильма Тарантино",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/leonardo-dicaprio-cliff-booth-prosethetics-david-fincher-1236960440/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/brgVazfXiyKvcgjpAbscZqoIFQj.jpg"
-  },
-  {
    "ts": 1795989679.1736958,
    "title": "Люк Уилсон поделился деталями сиквела «Привет семье!»",
    "rubric": "Кастинг",
@@ -1461,7 +1451,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
+  },
+  {
+   "ts": 1796594300.3741832,
+   "title": "Дэвид Коренсвет высказался о будущем Супермена после ухода Джеймса Ганна",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/david-corenswet-superman-james-gunns-dc-exit-1236967126/",
+    "https://www.slashfilm.com/2337377/superman-actor-david-corenswet-james-gunn-dc-studios-exit-reaction/",
+    "https://deadline.com/2026/12/david-corenswet-addresses-superman-future-dc-studios-shakeup-1237241958/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/yoQxpUPt3le9zY4Sab3g2ANy4CE.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 23"
+ "last_post_hour": "2026-12-07 00"
 }
