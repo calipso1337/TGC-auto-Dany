@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795977301.8998752,
-   "title": "Как «Блэйда 2» изменил карьеру Гильермо дель Торо",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144381/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/86b0NGY1i0bt3ckhkcHxiCSMxk1.jpg"
-  },
-  {
    "ts": 1795979356.3873556,
    "title": "Дени Вильнёв объяснил название фильма «Дюна: Часть третья»",
    "rubric": "Индустрия",
@@ -1461,7 +1451,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
+  },
+  {
+   "ts": 1796584057.489373,
+   "title": "Том Хиддлстон озвучит «Бесконечную историю»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://collider.com/tom-hiddleston-the-neverending-story-new-adaptation-2027/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/mclHxMm8aPlCPKptP67257F5GPo.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 21"
+ "last_post_hour": "2026-12-06 22"
 }
