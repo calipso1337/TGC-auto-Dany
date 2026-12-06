@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795945783.7538316,
-   "title": "Леос Каракс снимет Адама Драйвера и Дженну Ортегу в постапокалипсисе",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.film.ru/news/adam-drayver-i-dzhenna-ortega-u-leosa-karaksa"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/8WApIf6x6KhAneMhsZOsqYNA0Q7.jpg"
-  },
-  {
    "ts": 1795948819.4426596,
    "title": "Сериал «Джентльмены» Гая Ричи официально продлили на третий сезон",
    "rubric": "Сериалы",
@@ -1448,7 +1438,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
+  },
+  {
+   "ts": 1796551031.1373298,
+   "title": "Появились кадры из второго сезона сериала «Асока»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVW9yQkhWT3Bhc3ZDUjhOai02cDZJWTg5Skljcmg4a3k5YVZyNTcyRlVZRXpHOHI0NElFM3ctUVlVRllxYTFRTWFCdEVONGtKbW4xMjd3X0ZEX242MzFGTFF2NlVQZXBWZTV4dEdLc2VaTFEtNjZtMTRqYmczOWhIWFRETDdGZS1hOWhxdS12WklhblFIZ2EwcXJpZzJsbk9NMXFjNFo1ZlRyb2o0SnRoaDdsTXE0SkNEUDlhVU9ULWt5Ml9YYWE0?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/mvoW41kdSxiobGZ9ONL1Tqrpt3h.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 11"
+ "last_post_hour": "2026-12-06 12"
 }
