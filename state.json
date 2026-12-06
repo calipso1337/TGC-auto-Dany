@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795935492.8271723,
-   "title": "Тизер сериала Солнечная долина от продюсеров Тьмы",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlg1dkJ0WklxMnFJaWJjNmc5S09vQTg4VXZONm1XbFhCRFJaQTAxSm1qVXZuZzg2SjF1aERYTHNoRnZFMnIwbW44VVFXc3M2ZVdHNW5JTnZJQXdYRnppSVVyVXA0VDEydzgzRTFJV2JoQmNlTVRMc0pmTmhUZEdIYUw2RURYTlpIZFVFdnZOSkh2NHA0eFhYZ1F1Q1BKMGxVSXQ2b0kwalpSZw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/75HgaphatW0PDI3XIHQWZUpbhn6.jpg"
-  },
-  {
-   "ts": 1795936190.8539689,
-   "title": "Знакомство с факерами установило рекорд кассы",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpWG1pSHBhVXdUYURZdHNSa0xadHEyWGNNTEt5bzNUempPTEdtdmhNMEFpMi15MmJsckcwUUJyUmZHUVBfZURWNHlKQnBrOGxBVHpySlo1WG1Yc2gzSURxM242NlBRUEk?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vdE05VGU4WUpXWWtrSXIybXMwbHVRaHhhQ1VhZGdXWGhIUDNKY21sbkpERElSbHhDclRFdjdQeXc4bHlKaVpkdk5zU1lQMVVDNHdMTHZxNDIxcV9rYXRCOWYwa181RDZiX1l5ZEFFVmsxN1E?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg"
-  },
-  {
    "ts": 1795940308.507573,
    "title": "Новые кадры фильма Мстители: Доктор Дум",
    "rubric": "Индустрия",
@@ -1459,7 +1438,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/cdYj6HFpKp5NTmLiHHbNEGSmDT4.jpg"
+  },
+  {
+   "ts": 1796542067.8550823,
+   "title": "Сценарист «Оно: Добро пожаловать в Дерри» напишет новых «Трансформеров»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajVEN2F3QWhCYVlvc2tKeUtLZnBkeFJGaDc3eG95NGxYdkpFNlFVQ1ZEMU52aTlhUzBjNVM2aGktUnB3LWpLQmZfYXEzOVZUZURabWxWUDFnSHNpUkFQc1dWNUtBcy1DZ19CTTZBRFlqU214cDFOTm9RYW5fMjhMNGtUUDhzdXMtek9vaXQ4a2N5ejM5T0RkVm83WVgxMGktcUJDX1FSU2Z5aXRuUWlv?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 09"
+ "last_post_hour": "2026-12-06 10"
 }
