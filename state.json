@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795962898.8044443,
-   "title": "Крис Хемсворт рассказал о съёмках с дочерью в новых «Мстителях»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXNTMDlid0dIMkZYNTZMYzllbDdWNHhLUHVuYXBTTkg4clVzYk5acTBnNHZJcXN1VWZTN0c5Um5YUV9aZGVjQWo1SFdMU3Y4SUdrb0JOLVd2MFdZeG9nbl9aY1ZpcExyYjNRaTBDZGNWczkwRGVLblZzcDlhZWhzQ3IxNFA0WWs5SEdCeUw5VGNIMVRzZVJkSdIBngFBVV95cUxPZng1S05RdTBrSmp0bUhmQlhPdno4YnlKc1pIOWw1T0FPT3FNaWpYRXRzX0JQWUhjWGtmNUFpMnN1dzJmU2lJWE1BQUxOMHpIZVpFWjktZG9CVVhRZGtLakNxaHB1Q1cycFlWT05NYlRZMEx0RWgzdE1SYWwzaUpnYzFHVkhmX0FfN3hObGExS2VVSEVrMnVGSzdsLXhBdw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/icix1gjdMwtbRWBrFsv5WcrTTvb.jpg"
-  },
-  {
-   "ts": 1795965125.8835266,
-   "title": "«Жестокая ночь 2» с Дэвидом Харбором выходит в прокат",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/violent-night-2-david-harbour-december-4-release/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/78dChJs7doULSEhIiOvGUcXQRGU.jpg"
-  },
-  {
    "ts": 1795968786.2790334,
    "title": "Новая часть «Дэдпула» находится в разработке",
    "rubric": "Индустрия",
@@ -1460,7 +1440,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg"
+  },
+  {
+   "ts": 1796571280.8522408,
+   "title": "Названа дата выхода финального сезона сериала «Шершни»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWc3RDc2enpDOHRDSHdQM3ZYMWxPZDFaVk5TU296R3VzQmVCZjhTLU5WWWo0bk4yeGZpbmNDN0FtY0hBWUxja1B1akNXY1ZpV0M5ck04T2RlUE1tQjdwN21ubFhQMDRLbXd4TWYxVEJJc3hXeks0Ylh2OUVYcmotTzNPejBqZmFwZFhxQUN1d0g?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OUVhPUk5odTJwQk9UXzdyUGpWOWMyaGhVVmRfNE1VLVZKejg2cmJzcENRZmRNMG1IY0FkUTdVNHFSblZJR0ctbEtJazkzV0RITjFqbXk3ZnJyNWs?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 17"
+ "last_post_hour": "2026-12-06 18"
 }
