@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795940308.507573,
-   "title": "Новые кадры фильма Мстители: Доктор Дум",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc0txd0JfbmpUcmZPWFBzaVJIdFF1aDlVMnhjQklsRzNVdTBVOHNrZVV3VzlQQUZGRXk5T3ltTUZVRGxoMl9raExUeTA0T2lyMjQybW9valVTV1kyLXFNVDhTX1B0bWxwcmRVTmF5eXc3VGp1SnQ2YUhCT3BVcGFTV3FYSGJiT1ZBY3cwVTlZejFmOUpWZHhIRElJRVEyUTg2aGZEd3BtMi1DNDNZUElROXlIUkNBLU12LUE?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/m2tRchG8dof0MFOnFgJ8MAi38wK.jpg"
-  },
-  {
    "ts": 1795945783.7538316,
    "title": "Леос Каракс снимет Адама Драйвера и Дженну Ортегу в постапокалипсисе",
    "rubric": "Кастинг",
@@ -1448,7 +1438,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg"
+  },
+  {
+   "ts": 1796545394.9009864,
+   "title": "Пятый сезон «Ричера» выйдет в 2027 году, а Ричсон уже готовится к шестому",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUNzVXoxSHViVFRXcGZGVk5TZXdXLTc0QjRRWURvbzVXdERVdG15ek1rX2RzS1ZVMnNIaG8teDF2MEl5Y3c5eG1xRElMcDhRNi0xWUJ6WWJlWm9laGtvcS1KTHQzWm13ZjBjZGV5VG1jNEtTZksxQmp0Mk5xMHVzT0liS0ZFZEJrNjFkU01lMGIwM2s1QW5nTWlwY1hVS0pZSERocTAxM20zRXRRcElBWi1wNHNLZTBoMWhn?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 10"
+ "last_post_hour": "2026-12-06 11"
 }
