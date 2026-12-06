@@ -1450,7 +1450,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg"
+  },
+  {
+   "ts": 1796580641.0772364,
+   "title": "Ассоциация кинокритиков Лос-Анджелеса объявила победителей 2026 года",
+   "rubric": "Премии",
+   "urls": [
+    "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/",
+    "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 20"
+ "last_post_hour": "2026-12-06 21"
 }
