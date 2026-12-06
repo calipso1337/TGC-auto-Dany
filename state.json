@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795952985.4863038,
-   "title": "«Рождение империи» заработала миллиард рублей в российском прокате",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE83b05IQlJWT0JlbG5NYU5MbVRCWVMtV055ekNxWnNoUUVZMmFOMWd5LU5GR01ZZmw2MHhqQUZ5ZXFoNk1HX1B4NlF3Ykhnck1LR0tpWUF6WDlFblZ3WlZmcnRBNmFmeWVHWnVTV21CaGdMaEpjX19jcDBnRQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/pp7ZpQ3JNh0RMA38CWbueo0dyAQ.jpg"
-  },
-  {
-   "ts": 1795955451.9251149,
-   "title": "Как правильно смотреть «Одиссею» дома: совет Кристофера Нолана",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.film.ru/news/kak-pravilno-smotret-odisseyu-doma"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg"
-  },
-  {
    "ts": 1795960604.4587657,
    "title": "В Москве состоялась премьера фильма «Мазерати»",
    "rubric": "Россия",
@@ -1458,7 +1438,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/s03CeUeC5yAXyB1acqP0zGNo2SC.jpg"
+  },
+  {
+   "ts": 1796561852.914903,
+   "title": "Ханс Циммер чуть не отказался от третьей «Дюны» из-за нехватки идей",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144496/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 14"
+ "last_post_hour": "2026-12-06 15"
 }
