@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795968786.2790334,
-   "title": "Новая часть «Дэдпула» находится в разработке",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVJGMjF4ZVI1Y1lPQzB5UHlkN1pRQm1kbEpKbWJHUzZpRlNfaVlpTGV6emVjZjNldDF2ejFFVlZyZkMxdEpFRWhHNVNqT0xjcmttZkpIX2N6N2ZJUk5jdzNQeFJhMFFCczd2N2NGSGpVbVQ4akpZMy1ocm5ZT2lyV0dYazRnenBHWmRESGVCaXNaZ1VFaldtT09rcnpkZG4tZ0hJ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rFj9IKlL75B2pXhZA60jkNWvxeW.jpg"
-  },
-  {
    "ts": 1795972995.8821256,
    "title": "Мультфильм «Заклятые» стартовал в прокате со сборами $32 млн",
    "rubric": "Касса",
@@ -1451,7 +1441,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
+  },
+  {
+   "ts": 1796573657.4545865,
+   "title": "Николь Кидман и Сандра Буллок представили «Практическую магию 2»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONWxjenNCeFdEQ25IdWpBM2xNd2ZvdktCS1U4UlZ2clZZbU5qdjNHOGxUNG9DczlsSkVweFNObkhDX2toRUszZmVYTkJ3d0F6U2V1dlNJTVJoM1ZmVnBNbTZjS1RjdTJ1NEhhaFMyMHV0SWwzX3VtWERPWWRXZnZwVmoybkJZUHYyNnMwSFZRZFZjTjBfMTJsbXo4am15RXZpdEdIUFNqOUFFeGdSZFNkMUkyclRrR09VTnJj?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 18"
+ "last_post_hour": "2026-12-06 19"
 }
