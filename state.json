@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795972995.8821256,
-   "title": "Мультфильм «Заклятые» стартовал в прокате со сборами $32 млн",
-   "rubric": "Касса",
-   "urls": [
-    "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/",
-    "https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-  },
-  {
    "ts": 1795977301.8998752,
    "title": "Как «Блэйда 2» изменил карьеру Гильермо дель Торо",
    "rubric": "Индустрия",
@@ -1451,7 +1440,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg"
+  },
+  {
+   "ts": 1796579178.0628033,
+   "title": "Apple TV готовит сериал «Нейромант» по роману Уильяма Гибсона",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/neuromancer-apple-tv-sci-fi-cyberpunk-blade-runner/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 19"
+ "last_post_hour": "2026-12-06 20"
 }
