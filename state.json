@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795989679.1736958,
-   "title": "Люк Уилсон поделился деталями сиквела «Привет семье!»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462/",
-    "https://screenrant.com/family-stones-luke-wilson-november-2027-release/"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/11/MCDFAST_FE027.jpg"
-  },
-  {
    "ts": 1796010625.750167,
    "title": "Саймон Пегг и Эдгар Райт могут воссоединиться",
    "rubric": "Слухи",
@@ -1463,7 +1452,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/yoQxpUPt3le9zY4Sab3g2ANy4CE.jpg"
+  },
+  {
+   "ts": 1796594852.5209107,
+   "title": "Дени Вильнёв думает о роли злодейки для Флоренс Пью",
+   "rubric": "Слухи",
+   "urls": [
+    "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/o6zWOH9tgalkqAx6QS3QmUeaZx1.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 00"
+ "last_post_hour": "2026-12-07 01"
 }
