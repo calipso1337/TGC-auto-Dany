@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795922857.363042,
-   "title": "Капитан Прайс появится в фильме по Call of Duty",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144370/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/egCSujwhXCKYjRo4IAhWFEKXDB.jpg"
-  },
-  {
    "ts": 1795926054.1743236,
    "title": "Дэнни Трехо хотел уйти из фильма «Ломбард», но ему пригрозили судом",
    "rubric": "Слухи",
@@ -1449,7 +1439,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/bebbxas9NmFLnJ16lA7yvxN1dxS.jpg"
+  },
+  {
+   "ts": 1796529293.8309824,
+   "title": "Сиквел «Дома у дороги» с Джейком Джилленхолом выйдет 31 марта 2027 года",
+   "rubric": "Премьера",
+   "urls": [
+    "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
+    "https://www.hollywoodreporter.com/movies/movie-news/road-house-2-jake-gyllenhaal-sequel-release-date-trailer-1236770128/",
+    "https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/62ztGxxh7LPkQqOkMUgHUK4T0k8.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 02"
+ "last_post_hour": "2026-12-06 06"
 }
