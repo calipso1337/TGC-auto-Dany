@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1795960604.4587657,
-   "title": "В Москве состоялась премьера фильма «Мазерати»",
-   "rubric": "Россия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOM1M3ZVlBc1cwVDhDNEpLM042Rko5UHQ1dWMzSkc0R085YWRnMGlPWWN5akhXTy12Qk9LSDJ0cjIyUHltNU15X2VaYU1uRnE3OXVNRl9sSGlZaUl4RzVicFJ3eTFKY1k0TzFDcmFxMTR2YTBjVmMwazN0RE5EMjc4Q0pTMERJSlRKZTNsWjVGLTJBN3Axcmxwci1nN2pmUmNvLUVic2t6TVUzQnhUZEdr?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg"
-  },
-  {
    "ts": 1795962898.8044443,
    "title": "Крис Хемсворт рассказал о съёмках с дочерью в новых «Мстителях»",
    "rubric": "Кастинг",
@@ -1448,7 +1438,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg"
+  },
+  {
+   "ts": 1796565467.2250435,
+   "title": "Звезды на берлинской премьере фильма «Дюна: Часть третья»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU1ctNXo2eldvMnMxYnd0cUpFZDZDY2JPWEN1a0tJZm1Ca3dZYkNFaDhqWUx3UDBOV1QweDEzclFKWUtERDdCWFRmSFVQN1Y0eW1iTTZidUM2NzlJZjlJekFHYUk3akxEN3k0WUo0MXlKT09jbXc4ZzBLSVhkOWdQN0o4QnZkOW9jY0pSXzZ4eGl1Z0tlcDVweHhQSWxDSktDd19XUDdwdU9BcknSAbABQVVfeXFMTklrYWljTWRjWDlYOWdSUTdRRHJEQm5MRGM5cDVlWlczZ05jdmtiUFQzUHo4LVN0dTJjRHhtTFBFMXVWb1pSSU1GU2xKQnRoY2pSRnU0OVM3NUdjXy1pVkxnMHVSSmhQQ05XSFd6dVN2QW5HTVFuX3JDNjh0LV9WaGkzc2lnbHJxcE5xZ3BNWkhjemlwQ0M5UFVpOHZaRHZGUEVWSXItMDdCX0tVTzNQcEI?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOekhzbWZkTUd5NXNHanpMN3UwWW9YY25JMzJHVHdGTE5iVWJlbUxOTWZyTWNRaEJjU1NKRE1fWnpRaHFDam5wNWVNTUExejhvRXJjR0R2UTAyUkF4eVlUYjhPY0FGOEFyb180TGgwM091dlZUbml0NkZZQTJCWmk4UHN2UmlFSXF1SmtRcjI0VXZtMjhXa1VUbkNkSldvUmItNFh3NEhKX3NxT0k0b0xvdURjZ0NJbDlUX0liVjNEZm9kYTNkeUQzeHhKak04YUlhaXdKOFY3TWdhUDB6NTVwUENoNlV2dzJvWWhFMNIB7AFBVV95cUxOekhzbWZkTUd5NXNHanpMN3UwWW9YY25JMzJHVHdGTE5iVWJlbUxOTWZyTWNRaEJjU1NKRE1fWnpRaHFDam5wNWVNTUExejhvRXJjR0R2UTAyUkF4eVlUYjhPY0FGOEFyb180TGgwM091dlZUbml0NkZZQTJCWmk4UHN2UmlFSXF1SmtRcjI0VXZtMjhXa1VUbkNkSldvUmItNFh3NEhKX3NxT0k0b0xvdURjZ0NJbDlUX0liVjNEZm9kYTNkeUQzeHhKak04YUlhaXdKOFY3TWdhUDB6NTVwUENoNlV2dzJvWWhFMA?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN1VtWlQ2aGphVldqazFEajR3UXh1czZ1c09HSWtPbU5BaFJ0WUVRS2Y5VmM0cXQ0czh0c0xhcXJEdHJFbkt2dzlPa00tUnZZYkZROTlnYXVlX1hTRWdYMWYwYVF2R0JfbE1UWjIwYThRdFF5YkpsREFYQlVLOU93bnVkU3BBU3J3ZlZhb3hnX0o2OUda0gGaAUFVX3lxTE1BUXlQS1A5bDZGRmltNENHTUY1YU4tVEtmcUV5N3Z4eWJ6Q2hhMDktT1ZXeWQwaHRwMlpKcEZJc1A5MzlSMThscFlTcXAyMzQyYzlGR3FWS3lSaUtFQmp1MklBWHBOT2pyNUNJWk5kSmZJbjJfZjU4M0FnYy1ScGwxWnFTVDdXV0ZPdVlvRGlJT2FHcTlSUGljMHc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
   }
  ],
- "last_post_hour": "2026-12-06 15"
+ "last_post_hour": "2026-12-06 16"
 }
