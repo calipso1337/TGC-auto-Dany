@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796037020.158684,
-   "title": "Кристофер Нолан назвал фильм «Диггер» с Томом Крузом выдающимся",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSThtbjB1d3ZKeVR5clF4aHFfVDY5OTVlbGtQQ2JMbWFmU1FjVVRCclEtTV9vU0g4VE5oMk5FLVJMaHhuamFZaFF2UVBOazNWaGhYa0RDMHdtYTZ0djIyREtRYmZaUUZCYWtydXdKTnBkM0J2Y2lvNjVlRnZralctVEoyQ2VCU1FRdDBGMEFQNnI0Qk9fdEVrODJzVGpSSHhlNnl6RU9NQUhFZjZVSkpCT01GVEFoRFhocl9VX1lmRmVVbzl3WnhKNi1SNF96anRNUnFGT0ZFNVVXUjZ0VTFqLUJNVWVQczdhUm51VE5FQ3Etb3NYQTZRVDdoekUtZjM2OC1KN28wV1A2bUQzaU84?oc=5",
-    "https://www.kinonews.ru/news_144383/",
-    "https://www.film.ru/news/cifrovoy-reliz-diggera"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/iQNNpcskPAHuD43rT3RImr2lqhm.jpg"
-  },
-  {
    "ts": 1796042986.3970041,
    "title": "Трейлер ромкома «Будь моим парнем» с Бортич и Куликом",
    "rubric": "Трейлер",
@@ -1461,7 +1449,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/2EfbAWLq8s2f1LxTAIuLGYpKETV.jpg"
+  },
+  {
+   "ts": 1796645403.8684182,
+   "title": "Марго Робби может сыграть в экранизации «Моего года отдыха и релакса»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.film.ru/news/margo-robbi-provedet-god-otdyha-i-relaksa"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4BNV6xAkkWwSSiECALdh0BWaWk3.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 14"
+ "last_post_hour": "2026-12-07 15"
 }
