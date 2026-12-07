@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796074181.6393685,
-   "title": "Дэйв Батиста озвучил инопланетянина в «Звездные войны: Истребитель»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/dave-bautista-star-wars-starfighter-role-trailer-1236764995/",
-    "https://www.slashfilm.com/2331320/dave-bautista-star-wars-starfighter-trailer/",
-    "https://www.kinonews.ru/news_144401/",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3JnVUJfSy1yMW01WElqdE1KS1g0emxzTWZnY0JMTTN2d3pZMnhfNVUySWludEVSV3Vod1MtbTUwbjd2Q1ZRU0VRMGYtRXVwOEVneHQ5Nlg3eUlpeGhhWm9zSzVvb2N5amJMR1dCMzVua2M2VjNKdS1HQzFpbHQya3EyTkJwdU1WYjVVMTljNVNWMVc2N3lKc0hady1acldGUXFn?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyOVVHZW9MQm50Y19Ba2tsU2E1aUhBdEswS0lqdFBjU1dFZlo1Y0RtNm0tVzQxZGJaYlhVQWJwa25OY0cybkJuY0JwM1JCZk4tT3fSAVdBVV95cUxPZlN3WU01YWFhWWJRdDRrZ1BGUWZfcFk5dy1BYzhOSjE1V190SS1ZNHJrZVYwRlBMVE5EZ1MxWkhsQUpjTHFOU3I3bjdrYlFnYkZRZ2UxRDA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/fvktGE1jlmG96Lkz3wpcM8aVepr.jpg"
-  },
-  {
    "ts": 1796078601.3903217,
    "title": "Квентин Тарантино готов снять больше 10 фильмов",
    "rubric": "Индустрия",
@@ -1418,7 +1404,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/1L7TfYoMwHofsYv796kiEvh1aHv.jpg"
+  },
+  {
+   "ts": 1796682800.955246,
+   "title": "Дэвид Харбор сыграет в фильме «Всё кроме призраков»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Y21pVTFTNDE4TEJqejNGLThGVVVxRzFaZ0VuMWVkekJ4NXhMSldTdUEwNTk2a25XcXlEQnE0UV9iTVJKdUxjd3BkdHZkLTV2dDZ3dVlER2lEVVhGNkJzbVMyUXVCdw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 00"
+ "last_post_hour": "2026-12-08 01"
 }
