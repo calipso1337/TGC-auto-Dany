@@ -1,39 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796045003.8295243,
-   "title": "В игре Game of Thrones: Winter Is Coming выйдет ивент Battle of the Narrow Sea",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/game-of-thrones-battle-of-the-narrow-sea-winter-is-coming/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg"
-  },
-  {
-   "ts": 1796048227.7422245,
-   "title": "«Этим летом я стала красивой» получит полнометражный фильм",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://screenrant.com/the-summer-i-turned-pretty-movie-release-date/",
-    "https://variety.com/2026/film/news/the-summer-i-turned-pretty-the-movie-release-date-theaters-1236960794/",
-    "https://deadline.com/2026/11/the-summer-i-turned-pretty-the-movie-release-date-1237235061/",
-    "https://www.hollywoodreporter.com/movies/movie-news/the-summer-i-turned-pretty-the-movie-title-release-date-1236764649/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/jCQV3rHNbgHKo3N4G6CARbVEjPV.jpg"
-  },
-  {
-   "ts": 1796052895.2570956,
-   "title": "Новый герой фильма «Властелин колец: Охота на Голлума»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMGZseU8xZzBaTVREWWJqSzZ1eGt6b1BFTm9IMDNsWkJVaWQybjJ5cHl6dW5kNGM1bktrSndmZFJMREF2a3hYc3FxX1F3cTFrRzFzYlY1amg1MjM4SzhTeVdIa1VkN21HRDBEeGFKOG43WUhLQmJUQnBkMVNVYkNyYzlTS2V6SGFYUUs4VUYwbGlfR2tBemRrSjNFMndjSDc0VEF1dnBzNVZ5WWdCeElGNU42UWxwbjhibGh1VkVqSkpVam5OSWlES0pURFMtVFBiY2fSAdcBQVVfeXFMTUVlc19GaV9mUUd2MTdyVEw1SExmSUpmb0lNODRnYzhLVUl2XzIxbW1GeDQwaWt6MUQ2T1UtLS1WSEY5bkRIVk5DeGNXdjU3cFpZZFlRdWpWV1NQTmlwM0dFX0kyX1VxR2hJM1UydnA2VnpTMDVGakhrU3RJaFk0ZG1ieHVRVDNacFhyS0FQako2VlRHV1hEZF95VDlsUl9DQW9ua3haWXpCcW10dnN4RnFOVU4xQ2dHZGw2SHBoMDNQeXEwck1jeVRHX1NrV0hfeUx4WHcyUnM?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg"
-  },
-  {
    "ts": 1796057164.6744077,
    "title": "Дэвид Финчер рассказал об использовании ИИ",
    "rubric": "Индустрия",
@@ -1461,7 +1428,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/qkknq3P4pzOe51IKY8ClgOZE3WA.jpg"
+  },
+  {
+   "ts": 1796657989.33358,
+   "title": "«Оружейный барон 2» с Николасом Кейджем выйдет в РФ 4 февраля 2027 года",
+   "rubric": "Премьера",
+   "urls": [
+    "https://www.film.ru/news/data-reliza-oruzheynogo-barona-v-rf",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUJ2aGp3QnFicEUxS0NZbHBSWWh3T0lMbU1RaXZqSkZyeGdMRUd2Q0JwWFRYNnVKZFY1enIwd3poZ0E2WlQxeUtCbkhLektzTGZnclFBa3NTc3JVMHJUdDhRdkFEVnBidEtRVDhmMFhlbmkxRGl2MFE1WURWUUh4UTZFTUZkV1pCZzBKSVRpMm5iQ2JDTjZIUlFQclRId2ZKcVJkT3Rn?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/3VzDu5gtVMtXLTnpEj6jPn110LV.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 16"
+ "last_post_hour": "2026-12-07 18"
 }
