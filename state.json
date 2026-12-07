@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796019764.5103421,
-   "title": "Сэм Хьюэн сыграет в фильме «Властелин колец: Охота на Голлума»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://screenrant.com/lord-of-the-rings-the-hunt-for-gollum-sam-heughan-cast/",
-    "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/gL7CybVuRKOVNr3UGYqroo4c8i0.jpg"
-  },
-  {
-   "ts": 1796022636.1275988,
-   "title": "Дени Вильнёв разочарован конкуренцией «Дюны 3» и новых «Мстителей»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxObUVlNTAtRG1NeHpjM3c1Ml9IRWRRQ1JyTnJZb0g3VnpWQ3I5d1lZTGJLb2s4a1doRVBRaTduZzRqY3M1b1NNN2VXREdSdThtUWM5OGoyVkw1djNWZG5KUkl4YkZWN2dVNmNkWjYzNmJBVjVtS3A4WXZvQ3VHVHBXTm5aRjZ4cTQyYVp2YllvUFpJZkozMlBPb2pB?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/h46DKNcwyQSA2XcdvWfDFE062ru.jpg"
-  },
-  {
    "ts": 1796028119.107128,
    "title": "Вышел трейлер фильма «Петров и Васечкин. Герои нашего времени»",
    "rubric": "Трейлер",
@@ -1482,7 +1461,18 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1796629601.6582825,
+   "title": "Объявление номинантов на «Золотой глобус» 2027 года",
+   "rubric": "Премии",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/watch-2027-golden-globes-nominations-livestream-online-1236769197/",
+    "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/"
+   ],
+   "image": "article",
+   "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2024/01/GettyImages-84185179-H-2024.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 09"
+ "last_post_hour": "2026-12-07 10"
 }
