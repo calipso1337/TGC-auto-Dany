@@ -1,37 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796057164.6744077,
-   "title": "Дэвид Финчер рассказал об использовании ИИ",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
-    "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ucenozHdONo8WmaxlW6DQT1fDKY.jpg"
-  },
-  {
-   "ts": 1796060103.3581295,
-   "title": "Первый трейлер «Звёздных войн: Звёздный истребитель»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTk1FZTZtMU9LN1B0N0FSTC1iSHZNVGJSSUdwdFFxVVZReUotLXdCX3YzcUNwNTR2ckp4bVBacXMzb3Y2M2tyVTMxTkxuS1U5cGIySXh2SGdkV2Y2MTZIX2NGTVdJMlVHWTRILU4wRUZQN2VHRFV3VG5VUXJqcmJtQ1RpX2dtVUlyMVJpS1E5dVdOWVFzamljTFdidjduQldEQkx1RGVJVmp4SWYwYUNqSFROVzZsTGc3U25Kb1hxWVYzUHNmWTNScw?oc=5",
-    "https://deadline.com/2026/11/star-wars-starfighter-first-trailer-1237235390/",
-    "https://www.mirf.ru/news/zvezdnye-voiny-zvezdnyi-istrebitel-pervyi-rolik-s-raianom-goslingom",
-    "https://www.indiewire.com/news/trailers/star-wars-starfighter-first-trailer-ryan-gosling-1235188796/",
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQWxObExXdWJBMTZpVF9FZDhESU5oZk0yOHFNS3pPWGRxM2dWVlpXclVibmdRRnhVWkc0aUlmQXFXZVNZcDJjVUkteHBRdVJPdVVOc2lSV2w3d0J2QmxvT1JuaHFNQnFPdWNiWDFOYmI3blltSVFBSXBxN3p1dmhpajhFVWNSR09RWFh6bWNXX1A3MUJiZlFkeDU0Q01TemJnU0Jjdi1nRXIyZ2xWaFEzV2Z5M3BJUE14NmwwLUh5Zjk5Nkt4THV0czJ0MnoxNU9JeF9rMzFYOVIxZXNJclE?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVnRRN2FsQUVlMkxqZ0FKMHF0aFN0N0Etd2NCbVVIYkZ2eHFXUXRXZkdaeW5GbnRQRzIxcFo4bVlDNFB6QzZsYzJxRDZmYUdTWFdDRVl5VDEyOERYSnE1ZXhSMGlUUGVwUERZNHZRc3JFazhvLXVrbERmcUZYREpWb2lWQWdianJxZkxWcVU5eURnanI2cGRqTDlYNE9pbTVHbVFYT2lndXJkUUFNOUNfanlGajJrWWh6WGFSZjE1RkRJQnlQM2NhcjI1T1RnWHRPcmhB?oc=5",
-    "https://collider.com/star-wars-starfighter-trailer/",
-    "https://variety.com/2026/film/news/star-wars-starfighter-trailer-ryan-gosling-2-1236855139/",
-    "https://www.slashfilm.com/2331041/star-wars-starfighter-ryan-gosling-trailer/",
-    "https://screenrant.com/star-wars-starfighter-trailer-ryan-gosling-official/",
-    "https://www.hollywoodreporter.com/movies/movie-news/starfighter-trailer-star-wars-1236761374/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg"
-  },
-  {
    "ts": 1796062945.0058658,
    "title": "Генри Кавилл на первых кадрах фильма «Вольтрон» от Prime Video",
    "rubric": "Кастинг",
@@ -1439,7 +1408,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/3VzDu5gtVMtXLTnpEj6jPn110LV.jpg"
+  },
+  {
+   "ts": 1796667438.2522395,
+   "title": "У нового фильма про Симпсонов появились название и дата",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOV1hVS2ctWkJvZE9FVUNZLTQyc0VySklpSG51aEwxZ2Z2aEE2SXBtQjNBSTYyOERYQ0VFZ0s2RER0Qm5ZbFFYQWEwR21VSUhXa2RLRE85QU9RdzdZaXdha3RIVTVoakY1STl5SzNyWEx2VlJyNmNFemczcjdVNk5ZVkhlMTZQd3B1bmkxNTk0azlGa1k?oc=5",
+    "https://www.slashfilm.com/2338117/the-simpsons-vs-the-future-the-movie-trailer-mcu/",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSzFIX1lEdGFQdXlZbHRFYktqVXlPRGs1Z0pPMTljZk9FbVdXQnE4bm1CUVV4dTJmWE9YZHFDOWZ3SlpnYXljMU00RWgzdXIxc0VYYkVMY3dXUHhlTHMyTDFVR0JoV3VESWxKTEV3SFo1N19lMkdqcFZJcGR0c3oxT1l3TUtKR1pnZVlKSWdBOGl4U2JOYzVFdks0amhlLTBsX2xRWFVRSjN1TVVtdEgw?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVmZBeW4ySjRzNlN1NjlfQ1VhWHQxekFTLXV5OWJ3Zlc2S3R6Ylk0a1FySjBiZ1dtRGJzLU9OZXJOZy05SFhUQlM3RHFWdHZ3SFVlajJidjZvTWJRSW9Od0p2OUlYVi1UWERwbmlhVVE0cmpoOWJpN0ZUNFFuNks2TWZrYXBDaVNrX0tDcFh3VDZ2NjFpZTdNQmUwSlBXNl9xak1WbzdxNjFPX1BuR3d4VEZPTDE?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWVd6dkwyS2hKOUxmLU5MQWZ0WHlicEliTEdya2VaSFM0LVQ3SUk2SWhHcFR1SVdPUGNWRTl4Rl9MdGlGYjIxeWE5d3FZRHJJVkxKTGFtU1U1aWd5QjllektjYVdxa0lOQ3pYQ2pvZXJ2eHFwTFRQdnRENHZhZFFJUklZNjN4SU96c21uWi1pV20?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 18"
+ "last_post_hour": "2026-12-07 21"
 }
