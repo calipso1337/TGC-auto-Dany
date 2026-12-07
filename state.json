@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796062945.0058658,
-   "title": "Генри Кавилл на первых кадрах фильма «Вольтрон» от Prime Video",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/henry-cavill-voltron-movie-first-look-prime-video/",
-    "https://screenrant.com/voltron-movie-henry-cavill-images/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/gJGCnUTL5hzmZqEGsj7SIfQjFB2.jpg"
-  },
-  {
-   "ts": 1796065937.3657706,
-   "title": "Майкл Де Лука и Памела Абди возглавят новое подразделение Netflix",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/netflix-michael-de-luca-pamela-abdy-production-company-1236915813/",
-    "https://www.indiewire.com/news/breaking-news/michael-de-luca-pamela-abdy-land-at-netflix-rocky-warner-bros-run-1235231585/",
-    "https://deadline.com/2026/11/michael-de-luca-pam-abdy-netflix-1237235396/",
-    "https://www.hollywoodreporter.com/movies/movie-news/mike-de-luca-pam-abdy-netflix-movies-1236736254/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/i87R2uZafgOmFdbT7PgCBXjsL5s.jpg"
-  },
-  {
    "ts": 1796072257.6372237,
    "title": "Педро Паскаль рассказал, почему сменил имя в начале карьеры",
    "rubric": "Индустрия",
@@ -1422,7 +1398,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/8ln5VUVk7gnNGIb2VNgw8nICDVt.jpg"
+  },
+  {
+   "ts": 1796672637.9539313,
+   "title": "Зак Эфрон и Мишель Рэндольф сыграют в ромкоме «Зимние игры»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/12HFh8uAeE59l3N1Ms2RDVnu0kc.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 21"
+ "last_post_hour": "2026-12-07 22"
 }
