@@ -1,37 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796028119.107128,
-   "title": "Вышел трейлер фильма «Петров и Васечкин. Герои нашего времени»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-novyh-petrova-i-vasechkina"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lCOoDn76JcWDDVfiTMSa7Z7Bgzv.jpg"
-  },
-  {
-   "ts": 1796031387.0715106,
-   "title": "Четвёртый сезон «Триггера» выйдет 2 января",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUWxZeGx5MGJGbWJGU3M5NkRURi1DUFVIMTRRb2hFcEs3VkdxYVltdWtldjVKUzJSYmJPNWw4TlIyZGFlY1BFUFFNSkxtUHB1bF9XMHFvNXFPQmQ4WjBIZWNON3l0Rm1xOW9tZkxMQjBvTGkwUzdOTmV2blFoZmFxajVTTV9nUFYwSGdfV1pkWkxUd1A4VmFRaTJtUXdWeV8yWlFWcDdJZDduWklUeXBOT21aQ2wtTGdLNFktdzVsdkYydW9jblRCTnRQZUE?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhalhIUmM3OWZLTkx6RmlFXzBEUkZ2d0hTQTdVR25vM1c2b1g0MFlMcVJkdk83ZHlUc1FRYjBUVTF1bllPd1NfTmxHRlhoZDljTXFMeGhHSVdlTEFIdm1VMUNWZ21vZkxZb2prR2tYTWZZTFladS1jS3RXMENER1k?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/vG3U8t5OKHO2xHap9QqclincYl5.jpg"
-  },
-  {
-   "ts": 1796036328.64919,
-   "title": "Кейт Бланшетт, Кейт Уинслет и Оливия Колман требуют защиты от дипфейков",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
-  },
-  {
    "ts": 1796037020.158684,
    "title": "Кристофер Нолан назвал фильм «Диггер» с Томом Крузом выдающимся",
    "rubric": "Касса",
@@ -1482,7 +1451,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/7tT2w75p69nll5PvALpWFCYx5dU.jpg"
+  },
+  {
+   "ts": 1796641727.5086844,
+   "title": "«Горец» с Генри Кавиллом выйдет не раньше 2028 года",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144512/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/2EfbAWLq8s2f1LxTAIuLGYpKETV.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 11"
+ "last_post_hour": "2026-12-07 14"
 }
