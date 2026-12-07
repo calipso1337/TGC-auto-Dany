@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796012596.482728,
-   "title": "Лили Джеймс снимется в детективе «Охотничий дом»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.film.ru/news/lili-dzheyms-v-detektive-universal"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/k1dXZF6vyVgtmppyXWLZd9FmqmY.jpg"
-  },
-  {
-   "ts": 1796015762.599809,
-   "title": "Аманда Сайфред осталась без номинации на BAFTA",
-   "rubric": "Премии",
-   "urls": [
-    "https://www.film.ru/news/amanda-sayfred-bez-bafta"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/gtBUIpZ3dvLpOMIVORxE6sHSyZj.jpg"
-  },
-  {
    "ts": 1796019764.5103421,
    "title": "Сэм Хьюэн сыграет в фильме «Властелин колец: Охота на Голлума»",
    "rubric": "Кастинг",
@@ -1473,7 +1453,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/1SEgvMfBoPt4opOYstMlw7d6E7j.jpg"
+  },
+  {
+   "ts": 1796620994.8912358,
+   "title": "Новый фильм Мартина Макдоны «Дикая лошадь» выходит в цифре",
+   "rubric": "Премьера",
+   "urls": [
+    "https://www.film.ru/news/dikaya-loshad-makdony-v-seti",
+    "https://collider.com/sam-rockwell-john-malkovich-wild-horse-nine-removed-from-1500-theaters-box-office/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 07"
+ "last_post_hour": "2026-12-07 08"
 }
