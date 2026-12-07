@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796042986.3970041,
-   "title": "Трейлер ромкома «Будь моим парнем» с Бортич и Куликом",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-romkoma-bud-moim-parnem"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/hwyuaaYkLVmXVzgb8A5nsQB2ynD.jpg"
-  },
-  {
    "ts": 1796045003.8295243,
    "title": "В игре Game of Thrones: Winter Is Coming выйдет ивент Battle of the Narrow Sea",
    "rubric": "Сериалы",
@@ -1459,7 +1449,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/4BNV6xAkkWwSSiECALdh0BWaWk3.jpg"
+  },
+  {
+   "ts": 1796649500.182001,
+   "title": "Первый трейлер «Человек-паук: За пределами Вселенных»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/",
+    "https://collider.com/spider-man-beyond-the-spider-verse-trailer/",
+    "https://www.slashfilm.com/2337550/spider-man-beyond-the-spider-verse-trailer/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/qkknq3P4pzOe51IKY8ClgOZE3WA.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 15"
+ "last_post_hour": "2026-12-07 16"
 }
