@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796072257.6372237,
-   "title": "Педро Паскаль рассказал, почему сменил имя в начале карьеры",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/pedro-pascal-changed-name-alex-roles-limited-latino-1236961155/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg"
-  },
-  {
    "ts": 1796074181.6393685,
    "title": "Дэйв Батиста озвучил инопланетянина в «Звездные войны: Истребитель»",
    "rubric": "Трейлер",
@@ -1418,7 +1408,17 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1796678078.457202,
+   "title": "В тизере «Годзилла и Конг: Супернова» показали Космического Годзиллу",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/1L7TfYoMwHofsYv796kiEvh1aHv.jpg"
   }
  ],
- "last_post_hour": "2026-12-07 23"
+ "last_post_hour": "2026-12-08 00"
 }
