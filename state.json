@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796117997.729398,
-   "title": "Трейлер фильма «Искусственный интеллект» с Юрой Борисовым",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWkllZUhCUkI3bHN6UHQ0OFdoNkhDeHgxajZldUNveWtzczJ0cFNJLVp6Q2drUURFN0lYT3R2Y0ItMjI2OXBmcDNtVmh0WWlQRUc5Qkt5Vm5aYmU4YjRSNnNjT082LUR3ekVET0E5bXhFQ2t0RnFzbnJzckluV09FXzZsQnpZRnVoTnl3SzNreFFSTzJaRGVPQTQ1dTlGakR5NmxHVDJxMzRLVVVqSVVuOE5teWRzZ0V6c09yQ0NRcktpOGQz?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
-   "ts": 1796119679.3499413,
-   "title": "Звезды сериала «Клиника» воссоединятся в новом эпизоде",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbXlmQWg3bjdsdnR5ZXlGd284SGxGSkh2Q1FYTm1KUEZ1RVNVY2g2MjJUd3BQdDA3b0xhbWYydTYzLXNReGlnTkRlbVBmdFlCMVBLMkZhVWNvZjIwMUJOVENmTlJGdjJNMGJiZ3J3ZjBuekhiQnNBVjg5LU1Ca2hsNUdDcExoUEh6Nkd3MFl1SjRlZ0ROZVBQQtIBngFBVV95cUxNUW0tblJNRWptdklSSnZ2dXV0V2hxZTBPc1VCeFVuNEVIaTBYZUtLTXNlMnJ6QktzRS1UYmlLam1DUzRyTkVUZm9LNmp6dXBsWVZYZnNyUGlHRTZwQUh3MU02SjhhR1U2bHVXcVltZm1zMmVuM1ZFbjRuMjJQRmlWYVcwWlZrcEJMNlRsWEtsYmdwc3NKT3UtX3dQVDBzUQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg"
-  },
-  {
    "ts": 1796123272.2715082,
    "title": "Disney работает над новой частью «Один дома»",
    "rubric": "Индустрия",
@@ -1409,7 +1389,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg"
+  },
+  {
+   "ts": 1796724521.6169238,
+   "title": "Первый трейлер «Симпсонов в кино 2» спародировал Marvel",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcUNnM0pWVy11Z01kdUFrSl9ySmhkMzB6NVRJUHdPTUpJZ3dJTGpsdGI5RGVSajZnekNtbE9SemRZSHI3UU5KeHRrNzdRZG0yY09YREZ4S213c1Vlend5a3NValBmdWlURzdOOFNod0VtMHlOc3V2TlF3ekc5b0NqTmFFSnNuT2NVcTlqbW5FQWs5OWtZaFE1dkdxY1JVd0VV?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjZDRjVOVmNIVm9RbllfZUR1U0hTaDRoTTdqR0NtMUcxbHp6WnJiQVFSNjJvR2xRWVZsRVl0TUxiMlliV3Y3ZDI3aXdSejUwZFBOZmJYbXRFODdDZWhaRnpkMEZPV2pqMzRhSlhSVlpuRk9tM1c2eUx1Z3RuY3h1RkdFNFY1YmdZRUxGV2JXUXRmeGR0TnVoQU1MbkRlYTNVWm1DdHlDbWJVT1lIYlc0SVZZRGRfd3fSAbwBQVVfeXFMUGo2ZzNpTW1IYmJqSzh1SlFuZDhZTm5TaHJLSUhzTWM1SUxCV3E0a2t3YTdvU3lvQk8wN0hSX3RocVhuNV9MemNwOW1RUnZSdHRCV0tRU3MxTDZQYnFZYzNqbl9VQmo1SVAzTjVvUGEzUDJqRWNuWk94Z3RSQ1NmUlFjekF0ZF80NUZsQVhtZ2FBbEFFdVRjb2VFanduZFRHTlFGMlV4X2lTb3pVQUpiRnlXc2p1bGozWlo1VDY?oc=5",
+    "https://www.kinonews.ru/news_144547/",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZZmJiQy1GQlBUVkVheFdzT3l3UDA3cHBtZlhESVRFcmhScTFTWWFDSWpkLW5xNHhwdHNkdm5tc2hobHc4S3VRdzFiNUxCbGsxSEYxR3p4akdYRTcxTHdDcmNac1BLOTloVEJGSVp5TzVpQ184ekNyX2VIUkxud9IBfkFVX3lxTFBZZmJiQy1GQlBUVkVheFdzT3l3UDA3cHBtZlhESVRFcmhScTFTWWFDSWpkLW5xNHhwdHNkdm5tc2hobHc4S3VRdzFiNUxCbGsxSEYxR3p4akdYRTcxTHdDcmNac1BLOTloVEJGSVp5TzVpQ184ekNyX2VIUkxudw?oc=5",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWXBVZ1RyUlN5WE41ckxNcWZkZjRkYlBxU3M3VXdUb21pSEx4UEVKQnRuUVZZc19wQmdEdFptTkFhU1FibU1mZktGeGNRYUs1V1lDS2dhYkZ6LW85MVczUWI0U0cxcVN6OHU3d20xXzFfSFc3WGoxaVp6YWVJUjJwblAxdEJEVFlWWEoyRWoyNENHWVBYNzdWYXY1S3B3OW9wdy1PWHR0Q0ZmZDVneHBydFFPQTEtWEZSNEhNMWpvZWptai05Vi1iZ1JkY0tQRzhDNjdnQWJ3QVNEQy0zNldWazBtZDJYQzV4VjRJ0gHwAUFVX3lxTE5nUHF4VF9wMUFRaE1vUGE4Q1gzTk5yLThSWGE4MnhyVDZtWHNkSHowdDlwOXYydl9KQVZBQ2lCd1dvQU1ZekUzVW9Jd1RYbEZXS01SNlBlM1gyX3ZiQVlYalNvT21TQnNyWERxZ2ZwUTNYY0x5Qm5xWU9rN2FOUTlNOC1ac2ZNdUwtWmFZZ1FacWI4S0tIMXFxZEFZMWdPWE9pQjBCMGlJUVpxZGxuTWRXb09IRm9rbFhTdzhuc3BnNkpxVVhHQ2VqOWxjRWMwYnB0M0RNblhPa2lFbEl5VHhHNGk0MXVGLUExcF9lblRfcg?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/pmwImNPFtRlXAkovmJ2MCX6f7KY.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 12"
+ "last_post_hour": "2026-12-08 13"
 }
