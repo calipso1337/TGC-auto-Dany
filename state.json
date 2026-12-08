@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796100493.8027778,
-   "title": "«Приглашение» и Звягинцев победили на премии «Готэм»-2026",
-   "rubric": "Премии",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/2026-gotham-film-awards-winners-list-1236765145/",
-    "https://www.film.ru/news/pobediteli-gotema-2026",
-    "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/",
-    "https://www.indiewire.com/awards/results/gotham-film-awards-2026-winners-list-1235231748/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg"
-  },
-  {
-   "ts": 1796103042.6413074,
-   "title": "Трейлер игрового фильма «Магия и мускулы»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVBcERqSVZncWZHS1gyOUlKck5FeHJSa2dCTXEtRXNaWUdQb2xRb1hWb09lenFlR2l5dXdaNHo3TXJPSFZYTVZRdnFOMm9jejZmeE93Rnp0c0lHSndOa3E2ZEpnanU1dUljZFVSWUJFbER6dHJwakkybEtpMEJIM0ZyQ3JoakhKSlFmYmd5czVZcElWdUxZd2FTV3dkTXNQZFAzOWRxOHF3R3VoenhBYnMzU29DcVNGWXMzNWlDaG9udw?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1796108297.6760392,
    "title": "«Голодные игры: Рассвет на жнецах» удержали лидерство в прокате",
    "rubric": "Касса",
@@ -1412,7 +1389,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
+  },
+  {
+   "ts": 1796708555.2516096,
+   "title": "New York Times купит Letterboxd за $330 млн",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.film.ru/news/kto-kupil-letterboxd"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-08 07"
+ "last_post_hour": "2026-12-08 08"
 }
