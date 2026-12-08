@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796111798.726867,
-   "title": "Николь Кидман и Сандра Буллок воссоединились",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHJHVnlZeTB6QnFlejBnclpyd0JCUk1rWHd4aWpCVjdiRVZuZU1WSjJMd1BBcU1ZaEVHOEM0Z3h5Y1hSQXFkMW9fbWVXejE5dzJCVGMtMkdmOGZLaXl0aE1IRzhTdVJWZDloNTR2RDhwbnRSbE14Vy1TaTFhcjB1U2t4d1FtbzRpTTZVOVpSTk8xblp4SC14LXlGeDJxbERZV3FUdU13NVU3ZGNKRWc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg"
-  },
-  {
-   "ts": 1796112517.620154,
-   "title": "Сериал «Плохая обезьяна» с Винсом Воном продлили на третий сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.kinonews.ru/news_144406/",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lRXo5VF9BNll4OGtmczZ4dTJwUWNVQ0tCNkJISGV5UzJXenVBNGx5c3JjZWx3czJSX2NOUDFhNW9GazJrTGRkQ0I0VmE3YkNqRVNCRXh1WjBrVFNsTTFlY1hKQjVxSkNHaWdveS16WmVWeDBuZURpNVcxM3A4QQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg"
-  },
-  {
    "ts": 1796117997.729398,
    "title": "Трейлер фильма «Искусственный интеллект» с Юрой Борисовым",
    "rubric": "Трейлер",
@@ -1408,7 +1387,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
+  },
+  {
+   "ts": 1796717599.7708838,
+   "title": "Голливуд отказался от сериала про Джеффри Эпштейна",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/vOyZXNJq7Oo01LPtSD5AZHjctgH.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 10"
+ "last_post_hour": "2026-12-08 11"
 }
