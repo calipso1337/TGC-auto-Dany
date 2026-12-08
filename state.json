@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796163073.584196,
-   "title": "Дэвид Харбор вернется в сиквеле фильма «Ночь жестокого»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg"
-  },
-  {
    "ts": 1796182929.3623235,
    "title": "Глеб Калюжный сыграет в экранизации «Игрока»",
    "rubric": "Россия",
@@ -1397,7 +1387,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/kFUKn5g3ebpyZ3CSZZZo2HFWRNQ.jpg"
+  },
+  {
+   "ts": 1796770475.6384597,
+   "title": "Сарик Андреасян пообещал снимать в кино девочку, которую отчитал Охлобыстин",
+   "rubric": "Россия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd3p0Yk5HZTRlQTBnalpZbzdBNlVUZEFxLUpOa0FvMnM5VktHZVRqWnZVeGg1VG54ekl5RkxkNE83Y2trT3N3MURZRWNQUGhoZXBvUmpaMGJOMlp1XzUtajhPTktFTFVJNTR5MW9oS1FTdW1wc21YSnFPQ1hlVzZDYkpqN0VNbzB6RWY5cDZQYWN1VmNTQWlhSTdtaUF1YnNSZXJhcXNJMEZMVHhNTGlaYkI3WTNvejc3c1NSZ25fNWw1OWsyLWVoNFBFdThoM0I2cUdnUXJ6elZ5MVJPRDByWnBXeVlabVhEV0QwclBEREo1OHNo?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd0pqWW9wTWlEOEs5b09ST054UDQ2V2NXc0xOb1VMU21fQUNJMi1YWlUzUWtrTUZkN2NxYXdBS1Y4YXRHejBfRDhkdHpUT3h5NnNWaE1KdUlkZnYwRmFUSVBOeWVQeXd6NVBCc3UtQmhWTTVrWlJnd2ZyTXFILVRLVVpTT2FZNVZDbGZFMk91SVZnRzZ0QUJhODljU2Y0eFpmOThRWkEtLTFFcV8tRHJVRXBpSjlzdldUdUlyM1VnVGprVWlranJVeA?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkZ1NEN3d3JkcGxlRm95Q1JqUzFrRUZqVXFrMld5UTJTa09PQVlOUWhNQThDYUp1TXU0RDBiX2d0SW5hVVE3VHNYUURpZ2pjejd3c1hZNlhrQkVGV05EZG1DVWZ2cTNqZTFkYi1TMU1yOEIwMnE5X3lnLTJpZ1JFRjIwOTJvUEVtWE1xc2szSVNNNHBXTVY5TmQzTVppT3llVUVaaDFLc3pjYk5hMkNj0gG0AUFVX3lxTE5RMEhuYjloWENVMU1nVHpfb2JkN3RQTEtnY3I5MG1hN1NKTS1MdVBmUDlvc0MyZEhsWl9Td0lPZlY2b2ZmWVA2Y1ZOcjNnNFMzSGJycnhoXzVFVnFyaVp0QmczVXpzUUtWb09KcGpSYjNYMUR2YkEtZTlEd2RUT0FRdHpIZTd4VXZVdUxtcVRkY0N2eXk3dWIzTXRKT3F5QkFtSkpUYjdZSGVqQmFKbWdKLU1Eag?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFRGa0xncC1CZ19ndUtRVGJyTWZFV0t0V0tPNC1hMlZramlGTzJRY2R3bHNyRDA4a3k4enFDRmN2NUdzemZBZExETGllY0twSEE2TkI0ZUlpRjhsaDdDMlhEaVc0eExnZlhkSlZvM1NNTzJjWUEyUmYzTy1Wa24wSFJKaGVQSk5QbXlzWm5BNkVfOVRGenlhNG4wV3pHUkZZcU5mYmFzdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNE5RckN1UG9PbjNwU2dpNnJWZ3pWYk5tZlM1M0l1V3JwWGdtclFvdjR3SUljbzNJUnBsaUtHYmU4blExYV9oRDZsRDEzcnlRVnQ5STlmWHpRSmYxOWJxWVpSTldJek9kQnZ1V3I4bkZLam1PdGtrUjdtbWh0b0ozc3pXSlowU1hMVm4wRHFpN2UwaGVYRHVQVDZxbUNBQ1VuQkY2TW40ZG55U1VKcWtvYTNWVFhWcGY3cFkzc2NZVkd5SFdCaGRRTDhhNWJUbjkxRWg3SGZiZUtOVkxoTE9QZVlPUDBHMVE?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/7k5J0ftnelsaAz4Trx4GKGV10ri.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 00"
+ "last_post_hour": "2026-12-09 01"
 }
