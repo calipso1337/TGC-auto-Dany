@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796108297.6760392,
-   "title": "«Голодные игры: Рассвет на жнецах» удержали лидерство в прокате",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tQXpLZzEwbktKUHBoeGZQT3ZjTGZnMmZYWXhVYUVlX0MyLUFnNzBJVWYwNkpFQzM0SkRTNDBWZzB1TnZicjkzVHFaeTdGWUptM0xNVFBjc2FvX1psR1V5dHBySk9zZlU?oc=5",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkxiMXBuejFZNktiMVotYnNDLUhRbU1jM0lLSHIwS3hhTUJxVGJZQS1wOTZQblItNXg1QkRNRU9UZlo5OVR4UVg1d3dGWDdFTzNlQm4xXzhlZjgtQWp1by1fZjBFeE1oX0ZxQWZCczIyRm1mdHVDSTZUbENXWmxKbU9Sb203ekl4eDd0QVpxVWh6LVJTNVFZZjI1dmFQTDNaZDlXWE1GNzhlQ1dmTlhaVV8zTVFsLTQzZjEtWUNvM0I4ZjZfMnBfOGdxR1JqYzJCTlJtNXJ5REhpQWs?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg"
-  },
-  {
    "ts": 1796111798.726867,
    "title": "Николь Кидман и Сандра Буллок воссоединились",
    "rubric": "Премьера",
@@ -1409,7 +1398,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg"
+  },
+  {
+   "ts": 1796713667.1006248,
+   "title": "У сериала «Гарри Поттер» уже идет препродакшн 3-го сезона",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xzd1EwdXlxUG55OVAtZXUyQWx3X0Vnc2JuaGg2SDZ1bnNjNWtKd01FVzY3eUgwWGN5TkhfNE4wdzdRQzBqbG9fdHNHZXp2dWxfR2ZTamdCRVhhX2o1V0s4bE02bXJpb2gzZnZOeGFXWXFST2o3RlVVZ29jTEl6UVVhNEh2QmFWc3ktRW8tU3FJM29OVW1QVjBWT3BhSWhYdDE0aVo1VVhpZkg5ejdOM0ItaGsxQzhHX3ZRNUZfVUs0VzNMNVhZ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 09"
+ "last_post_hour": "2026-12-08 10"
 }
