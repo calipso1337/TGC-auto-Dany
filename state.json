@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796144882.9367013,
-   "title": "Ушел из жизни легендарный актер Майкл Кейн",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/michael-caine-dead-93-obituary/",
-    "https://www.indiewire.com/news/obituary/michael-caine-two-time-oscar-winner-dead-93-1235231965/",
-    "https://www.slashfilm.com/2332361/michael-caine-actor-dead-obituary/",
-    "https://screenrant.com/michael-caine-death-obituary/",
-    "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
-  },
-  {
    "ts": 1796154546.354531,
    "title": "Премьера сериала о Гарри Поттере состоится 25 декабря",
    "rubric": "Сериалы",
@@ -1395,7 +1381,24 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg"
+  },
+  {
+   "ts": 1796755200.5509543,
+   "title": "Новый трейлер сериала «Гарри Поттер» от HBO",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.slashfilm.com/2339363/harry-potter-hbo-tv-series-full-trailer/",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTGFQS1lHeV9kdVBNQmx5aUVlMlU5QzNLUVdNOUNoNV9zZGNfSHJwbmpjZlc2Z284V3cxS0NWWFRCZnIzVlFnMkJLMXpXVzd2QXphVDJYUTlxXzQ2Y3VqcnB3cThCd1luLThOMmRYV1VoaXpPZE56NWZXeDBzSUlzSktRVjZHWF9kSC1pTjNwY1ZpMkg4Z3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOckJ3TXotREpZekNnNEs5Ymg0Nno1MFV1V1Zsc2MzQWpfYmFqbWJwX05GdVY5SjVZSDMwM1NtTHcxdEtPTG40NHdoTnRVTkh5N1JiN2tNeTJXVmw1ZFU1WHZ1dy1neUpPN1pxVzFHVHJnRFIxR2RsNFE0ZXFQSFBPb3Bxa0pNTmptNFN3c1BZR1ViTjJ0ejA3c0FfQk9mMEdEdjBkNGFXNUbSAbABQVVfeXFMTnZNVng2V25qOVN3UkZldlB6NmdKNFd4NHo0U1pTYWxoMGVoeWY2TnV2ZDRTRlFpcW5QLUlmMEhwSy02R1habjR5eGd6SmZKZkJiajloZkhDMW9RWXlycG51Z2hEcXhLV3hwN0NUYnAyeXZMR1ZKWVM5cXZULUsxR2h2Zkw3NERyLW5XSVRNSjh5UlpkRnVfcW1DYm41WjVYNGlFbzJYQXByUTh5X0JjYS0?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbk40d05taVMwMXhaR0wwODd1ZEhJTGhZS1J2TE1LbHNRMW5tTnp4YUZvVjVOZmdtUG4wOVFTX3pRX1lFNXdNZXJOS1pNN2t1UEQ2X3ctclBJMnhqeEhUSWk2NlNrOWxEZ1RIbXI2YUt4LVlKY3RvdHJCU1NyYjRYd2duLUl5bFNsRTh0Tk84TklXZDVNQW1EddIBngFBVV95cUxQQlNKM04xTUJncjVHemJuWVY3Y3hxU2pUMEJLVDlHSU94RmRjZ3hnd25jOFl1UF9sRVh5SWFwTmlRVWlsYjdOd1FuWm5HUUlZYjdJeF9RU0NCbldBVTR0RlI5SEk1UXVZV1BNMzZfb3VQdmNLR3E1ZGE3bTdtb1dzRUdBSy1Tckw4VDNSQ1RpOUw3UGE1SU16Zm9rcnNKQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ1ZlNkdQZE9sQmlaOFYzTXk5TnZuNDZxUC10RWJfN2xOYlFvZ3kxV0JNb2NxQ25oTjk1dG82NmlsandiYXdlQUoxYXdyTGFvNkhxTVZzSEJVMnBnaFZVQmZuUmtkTHZyUUZ1RnRMNDlybmdmci1tVlY0dGVmVHNkZEUwRGVWbG9ZM0ljYnZrTUNZelR1c3I0Rjl4Y3pEM3ZmOXc?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlAxVFljckJSeTRxaUFmdTdscEQwUXBTeS1EM1BOd0NWSFN1alBQWmpDM0VwaTFyU3lkbVFWVEQzcmV3NGkxTEhuVjB0WnBWOHRqT2plUl9zSTRyaHlQeC1HZlU3YVpxLWt4UGdxQlN1Y0RoOThTQzdOUHVNeUZPSXRQN3Q3RVpxSmxscTE3WERnYkpTM2dWanZ1RUpQOWvSAaQBQVVfeXFMTm8xQ2hYTTREcGgyTnNKQVhkbk9WWGxtSHBhT1ZqRGlFVW80cEhHY3pwWjlCVjdlM1g5LVBIVWRycnBTZDQxcmprb2hkM212UDNveGluZnBhQ3loZlJDZS1uQklLTXVRdmszaG1qZzhBRS0tTGhmSXlzZTB3SmdQUEU0bjNuYW84RkJuRVpfZy1uZFJGSHRjbDJZSFBaZ2oyOVdJamk?oc=5",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ud2RNUTNYblFxY081aHh2TmNmODRKT2JZcVJ5NWV4UXNxMS1BUWptVlRVNThueUtOT3QydlJNNU92QzUxdm0wVkk3aFlFemkySWl1TU5QZ2lGMElBbGRaVURVeHloVGItRnpvNzZsZ2xfR1VGcF9EUUEtTjJzU2M?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzBuMzN6eTdnalFYN1JrREc5OExMQ3NVMjJyUFdtczZHQmU4c3RoeHI4eHRBdEZpMnVNaUVsaE1WbFFSV01lY3d1N25aMG9EdG11Z0VxTmlWU0NxSVJ3SzBybF9NTTJmNnZWM3FtSUhXRm15a2M4ekFuWEdMdC12TXJaZ3FZYld1eGZScnBLNHRkSlY3anNEVXpydHBpV1NrS1dnRER4T0phS0Y1Q1k1V0NGanZ4VEU?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 19"
+ "last_post_hour": "2026-12-08 21"
 }
