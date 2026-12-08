@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796078601.3903217,
-   "title": "Квентин Тарантино готов снять больше 10 фильмов",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://screenrant.com/quentin-tarantino-10-movie-rule-response/",
-    "https://www.slashfilm.com/2331517/quentin-tarantino-10-movie-rule-end/",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CcWxWSW5qQUtrTDY1VjM4Q05sd0wwTE04MTktWGVka1ZMSlI2QWVwN3FReGpnQ1Z2OFF2LUVBOENrREoxdnNOWDVDRlp6ajBVUll2WUNKMTV3MXhlLTJ4LXNpbHRGMzA?oc=5",
-    "https://www.kinonews.ru/news_144402/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
-  },
-  {
    "ts": 1796095462.02519,
    "title": "Райан Гослинг попал в тизер фильма «Звёздные войны: Звездный истребитель»",
    "rubric": "Трейлер",
@@ -1415,7 +1402,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg"
+  },
+  {
+   "ts": 1796700198.8765986,
+   "title": "Речь Тора в фильме «Мстители: Судный день» написали за день до съемок",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450/",
+    "https://deadline.com/2026/12/chris-hemsworth-pivotal-speech-avengers-doomsday-1237243797/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 01"
+ "last_post_hour": "2026-12-08 06"
 }
