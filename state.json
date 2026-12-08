@@ -1,35 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796139147.722903,
-   "title": "Второй сезон «Студии» с Сетом Рогеном выйдет в марте 2027 года",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/the-studio-season-2-release-date-seth-rogen-apple-tv-teaser/",
-    "https://www.indiewire.com/news/trailers/the-studio-season-2-trailer-seth-rogen-apple-1235231772/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg"
-  },
-  {
-   "ts": 1796141562.1029925,
-   "title": "Первый трейлер «Вольтрона» с Генри Кавиллом",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://deadline.com/2026/12/voltron-henry-cavill-first-trailer-release-date-may-5-1237236923/",
-    "https://www.kinonews.ru/news_144413/",
-    "https://www.hollywoodreporter.com/movies/movie-news/voltron-movie-trailer-1236765666/",
-    "https://www.film.ru/news/treyler-voltrona-s-genri-kavillom",
-    "https://www.mirf.ru/news/pervye-treiler-i-kadry-voltrona-s-genri-kavillom",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanBGT3pKcktMMU5sa3hWa29ERkZrNS1HblktRFo5MzNla1VxUnBjSTNITnFmQmFMWlVpcG1ITjRCRWFMSFhuMzFvbnlyOHA0NTdoV2dXbXp3QkwybGh2LVM1Q0l2VFlRVVdKajhPU2xVVnN0aXN6N3VhcFBJcFBsRWNyZ3NyR3oyM0xJd0hmT3VCSEFOMzdISEFoUXpudUJRUFc4UWxCRy1Gdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zMklGV1pjcXQxV0lYVXZuazAzd1BteF80MVdCSUJYV2p5aktvcWVBaUo4U1ZmcTFZMzg2S3BhVHpuaWo1SmNUUS1FVTBoZGdFaFo4QktRSFnSAV5BVV95cUxQZ2NLMElYVGlQN2NlZGdJZnBFb1Y3WndaMXJBMTVWeVdqVjdoMGdpdWROR0I5SWFKU1Yyd045em1tZGxKamVfelpZOEdQcjlWbVpNLW9jUVVCLTJ3c2Jn?oc=5",
-    "https://variety.com/2026/film/news/voltron-trailer-henry-cavill-live-action-movie-1236961211/",
-    "https://www.slashfilm.com/2331992/henry-cavill-voltron-prime-video-movie-trailer/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lg9XqnSwODD4VbsQaNXV5vvWsVr.jpg"
-  },
-  {
    "ts": 1796144882.9367013,
    "title": "Ушел из жизни легендарный актер Майкл Кейн",
    "rubric": "Индустрия",
@@ -1414,7 +1385,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/90sDsHugeRU5dtTG3zEVIOXXl4L.jpg"
+  },
+  {
+   "ts": 1796747828.6459053,
+   "title": "Эндрю Гарфилд и Джесси Айзенберг воссоединились спустя 16 лет",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/features/andrew-garfield-jesse-eisenberg-socal-network-ai-sam-altman-1236966509/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 18"
+ "last_post_hour": "2026-12-08 19"
 }
