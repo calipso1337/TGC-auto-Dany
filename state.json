@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796156808.106793,
-   "title": "Авторы «Уикера» снимут хоррор-комедию «Одержимость»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://variety.com/2026/film/news/black-bear-wicker-directors-the-repossession-1236962332/",
-    "https://deadline.com/2026/12/wicker-directors-new-movie-repossession-black-bear-1237237477/",
-    "https://www.hollywoodreporter.com/movies/movie-news/wicker-black-bear-horror-comedy-repossession-1236766199/",
-    "https://www.indiewire.com/news/breaking-news/wicker-filmmakers-making-horror-comedy-the-repossession-1235232081/",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLUFCbjYwOWpOTGZWcnpZSktGTXdBUmlBV2d3RWkxOWJYY1JhUUo0OEtSSnZZYXNPcHJHbmZKeWpkRDk0Qzk2TXlMNjl2aFprM25uXzhORUVINmZNUUxCNG9KRUVMTEs3YTIwVjFWcV95cWl3dGhiVlRQTkhqMkJtYkR1cWFxTDRoQVJhX3c3SThsZ19ZZ3c?oc=5"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/12/wicker-filmmakers.jpg"
-  },
-  {
-   "ts": 1796159256.6354032,
-   "title": "Marvel готовит комикс о Магнето в стиле «Оппенгеймера»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://screenrant.com/magneto-end-of-days-preview/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg"
-  },
-  {
    "ts": 1796163073.584196,
    "title": "Дэвид Харбор вернется в сиквеле фильма «Ночь жестокого»",
    "rubric": "Сериалы",
@@ -1407,7 +1383,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
+  },
+  {
+   "ts": 1796766145.8806252,
+   "title": "Новый фильм Джордана Пила запустили в производство",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUZwS3dzVTFwck5lMVBkQmd4RzNRT3FNcmFQX0FYVHR2cEFiTUlHZk5nMEk5aXJYVVFOSG4wOUg0RHpBTVFBclhrakhsaTRIanhiZXNBRU5aQ1dSMWFTYV9uU3hiRUdUemtpR0lUeDJFYURHWUhsUGNIWFNzbzlkeUZfQklxeHZ2UkRtVHk2N0NtczVPRFRqRWdqbFRZT0JOZ1o0UQ?oc=5",
+    "https://variety.com/2026/film/news/jordan-peele-new-movie-summer-2027-filming-female-leads-1236969187/",
+    "https://screenrant.com/jordan-peele-next-directing-movie-confirmed-filming-start-window/",
+    "https://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/kFUKn5g3ebpyZ3CSZZZo2HFWRNQ.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 23"
+ "last_post_hour": "2026-12-09 00"
 }
