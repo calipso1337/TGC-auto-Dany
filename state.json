@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796132643.9602985,
-   "title": "Оливия Колман хочет сыграть М в новом «Бонде»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMF9Vazk5YTdibjRBNERZVEEtS1l0bUdjSTRkcEdlQ21Ib3Q0dW94Yng2SzdhSjJtSEtpZlpuRkdjZTRTUkUybWdNelZvVnUyam5KQ09qUWlZUkU0eWZ0eHhYb1g2ZTZFbExYWmt4R29kY0gwRVlFem1ZUGN6VUhyLXlPX0d2UDNaWVJxZlNoSmlNdVBMQnVNYnlMYkp0ZUpWZUt3akZ0M1NMTTVGWGlQUnJyVQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-  },
-  {
-   "ts": 1796134905.2929668,
-   "title": "Трейлер «Захвата»: Роберт Паттинсон и Дензел Вашингтон в триллере Netflix",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://variety.com/2026/film/news/the-take-trailer-robert-pattinson-daisy-edgar-jones-netflix-1236961682/",
-    "https://screenrant.com/the-take-trailer-netflix-denzel-washington/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1AE43XqJ6Mn3nggeH8uteB2bcFv.jpg"
-  },
-  {
    "ts": 1796139147.722903,
    "title": "Второй сезон «Студии» с Сетом Рогеном выйдет в марте 2027 года",
    "rubric": "Сериалы",
@@ -1415,7 +1394,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/9xi92hUmfHGjSSaVdtjtF4i2RvW.jpg"
+  },
+  {
+   "ts": 1796741701.4116957,
+   "title": "Новый сезон «Голубого самурая» обзавелся трейлером и кастом",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://collider.com/blue-eye-samurai-season-2-trailer-charlie-cox-jason-isaacs-simu-liu-cast/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 16"
+ "last_post_hour": "2026-12-08 17"
 }
