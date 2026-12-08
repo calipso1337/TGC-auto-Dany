@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796123272.2715082,
-   "title": "Disney работает над новой частью «Один дома»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX243TmZvWURURGJuYlZPX3FxbEI5ek5nWFZUN1dPMmN6X2Rkd0FMWHhReDFfbWZwVU1acVRUY2VsS0RmcTFoYnlRUHU5YTBQT3g3Wnd6U0pWMF8zRXo2ajVSSVhWMU91ZVR3R3lnWTkwVmctSGlCdG9XdEduSEdRRDBST0RpTUN1b0NQVzlBdmNRdC1keXlYVVlndDJra3PSAZABQVVfeXFMTjF5LU52SXgxQk5DbDNTUUFpYi1ZVGZGak4tc1pCZ1VLX3hmdzd6T2Y3THJPZjJDbkxRTkNNM1BsRUdEMmFRY2ZBYk5ic0sxVTUwX0Rkcm42WVNWdl9xMGFNTGRxTEotTG4tbXhLbGJmd3UzeU1sQzRsdWszWE9xRk4wVDRSV3FBVWVWT3diaWNW?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg"
-  },
-  {
    "ts": 1796129300.4912941,
    "title": "Уиллем Дефо возглавит жюри Берлинале-2027",
    "rubric": "Фестивали",
@@ -1403,7 +1393,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/pmwImNPFtRlXAkovmJ2MCX6f7KY.jpg"
+  },
+  {
+   "ts": 1796730950.8556306,
+   "title": "Джордж Миллер ушёл из киноинститута Австралии и создаёт свою премию",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/george-miller-steps-down-afi-creating-new-awards-body-1237244002/",
+    "https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
   }
  ],
- "last_post_hour": "2026-12-08 13"
+ "last_post_hour": "2026-12-08 14"
 }
