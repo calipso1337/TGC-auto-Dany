@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796239173.349069,
-   "title": "Оуэн Уилсон вернётся к роли Мобиуса в «Мстителях: Судный день»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://deadline.com/2026/12/owen-wilson-mobius-loki-avengers-doomsday-1237238669/",
-    "https://screenrant.com/avengers-doomsday-owen-wilson-mobius-return-tease/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
-  },
-  {
    "ts": 1796244617.3762827,
    "title": "Эмма Д’Арси снимется в новом фантастическом фильме Алекса Гарленда",
    "rubric": "Кастинг",
@@ -1411,7 +1400,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/6dOmk6RoedeTSelTj2b473xThZH.jpg"
+  },
+  {
+   "ts": 1796845117.378499,
+   "title": "Даниэль Дедуайлер и Химеш Патель возглавят перезапуск «Секретных материалов»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://screenrant.com/the-x-files-reboot-replace-mulder-scully/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/w00lfexrsOeR25dO4hsWhbcUnmD.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 21"
+ "last_post_hour": "2026-12-09 22"
 }
