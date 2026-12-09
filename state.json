@@ -1,36 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796187277.710808,
-   "title": "Charli XCX снимется в новом фильме Мартина Скорсезе",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdF9sdThpLTJMdVdKVEpRLTBOSDFFNmFvNjU2N3Z4ZlRBWUNfZnhLX1JkcU9wRUtSX2RFUVQteTRxUTRCWXZVZkNaVkozZ2xJSm9rNjE1bjVhNmhLODBhNklJT0lFM0Z2Qy1WZ0hjVTM5U0RzSVYwZzlyYTdVay1OaWFoOTY2VU5oQ3hVRkp4dFlHX3hZRDAzMDFUT2k5dl9iMkNBZGtVOEhNeWtSSF9HbzRNNA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg"
-  },
-  {
-   "ts": 1796189139.9988632,
-   "title": "Трейлер фильма «Звездные войны: Старфайтер» побил рекорд",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/rekordnyy-treyler-zvezdnogo-istrebitelya"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wXz3fy3xa1hl63rC9m78jr1Wuwx.jpg"
-  },
-  {
-   "ts": 1796192007.686586,
-   "title": "Второй трейлер «Гордости и предубеждения» от Netflix",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/vtoroy-treyler-gordosti-i-predubezhdeniya"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/6d1yCaiI7AexmtGX2vORqEbZ0oV.jpg"
-  },
-  {
    "ts": 1796196555.187744,
    "title": "Шахрукх Кхан возглавил рейтинг IMDb и открыл продажи билетов на «King»",
    "rubric": "Касса",
@@ -1417,7 +1387,23 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/5rA459xpMt6IeJG7ZqvhLbSozEH.jpg"
+  },
+  {
+   "ts": 1796797748.8064911,
+   "title": "Мэгги Джилленхол прокомментировала провал «Невесты!» в прокате",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEpzR05oQTlxZU1EWi1hSEhqel9iNHR5WnpCVFU3YzVacXFpRWxBbGpiQ1VYdVotWldkcXhyTmtZRjR3c0tPNFUwT3NlMTVERXN2NWFubWdodlVQYVZQTXlqdGZMa3M3OU1Wc1hQUmlTYnZqcjFIdTNyNnVCN29UX1oyVlNlTXBsOUV6TzJFTU5SUVhXaXo5TUlwSC1VNkZJTkFaZURVa0JIUDFJUEN2RTlaM1o?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsLWo2elFNVGQwS2hPRmRXcnV6b2s1V0FhdllGTDVTSjNSbTJwYzNPdHlEWjZFZi1oRGY3MFI5cWVUcC1wQ2dEd0FvajRxYXZVM2RjYkVTTElzelJsTVpJOFdqM280cm8?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ISjRReHNaSUFkNV92T2hDbllvVlhjYXZFS2k2Z2o1TUh2aER4aDlDZmRGaFBWU2FfSC1aaktYYjZVRFNYV04wMnkxTUZXRmg2?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQYmhkUXBiRDlEUmhKejh1YUFFMEZLT19BS3h0cFNzYkx5UlFWT21mYndVanNZZzdDRFY0SjBEVXVsakFZbTRBcUNMdnFLdks0cW1n?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaXNQNVJibTNfUG9aSnJWZWdteGZ0ZTlESUNNbHZ1c3AtNkVxUTBaUGR6RTh0aXFyS3U1T3BDZU9mRmtDbWpNSl9QazFac292SWZCbEZ2ck1uZGhQS0t6Z2FOaUVnLU1hbXNHMENtTGFSTGhHQzM2N2ZPYWdIZk1KaEs3S3FvZ3prczVkZ0pEYUZEWjR1b0lCOXVLcG9aUHl6VHhkUnRxT1VjYUhxdmVSQl9YRGhhSWxEbFIwYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWEY3SmxEaS1BeENTYlBwWXdKa25WLVl4M0pQdWczUWp3WWdQZF9TTVFsdEM0RG4zYXBoUE9vQ3YtUkYxc0NTQzd0UUZDb1VLc3VoMjhaN3lDN3NlbzFDa3pyRGRmOTVKT0lGcFNtYlRvSldXcTdsdU4wNi1RNE44VGMyLUExX25BUS1uOVFqMWV4aU1ENS15d1RMN2JYMWI5cnFYS3MyQ1JSanJGQ3BiUzRseS1FWll2bEE?oc=5",
+    "https://variety.com/2026/film/news/maggie-gyllenhaal-the-bride-flop-1236969509/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/uXgWbwxmCW6XZ3ylRThk9Sqhwwq.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 07"
+ "last_post_hour": "2026-12-09 09"
 }
