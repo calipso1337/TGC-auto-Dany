@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796203893.6741047,
-   "title": "Премьера фильма «Дива» Анны Меликян в Москве",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEcG5GTWxpRW5DSk9aYWoxUkJvdXY5US1jQ3ZYQjFiUHdpY3F1MEF4V21EeEdSNXlUTkNtd2R0eWlTZHR6cXpMT3Y1cEhodGxpRkdDeld2NmhqVFlsYVNubkZ4NnNBQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzl6SGRwaVlYa05NQ0F3ajU1V1c4M0w1Nmwza1NlLW1JN19TREFEbFVPcHo4RndhRkFpa0R3alpORjhJaWRyRjQzX1VhUUVMRDk0dGIyOHFYV0VuNDIyc191bG5SUXFabEhKdHk1UjZHbTg2NHlMNnc5ZUlSMlRmVUNWQktQbVlkMm9sXzVzdEE?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYlNFWEJqLVljM3hhVEt3dG1kWGYzXzlXV1pLb3hrU25sLVd0bkVuTU91R2poTHV4NzBlLWFRVW1STVdkRUVTWEtyekpVcmhNbnVEQXRwS2RhNkcwaG5qeFRCQl9Tekx5NTEzVDFBWURIWTlDWmNJQzFPYWNra0ZzajE5UHd0TTA?oc=5",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSUtieFB0VFdvNVFUMTc0eE5wN1JJdTdXakxlT2RTbVc0T3ZiNUYzS3VrQ3VLRGFzT2dCN0pPVi0xYW9NazM5MGgzckMwS0hlTnRHaC15WWJpMkRXWURuM2dRU1VWZlF0S3VwenVwS3JWOWpXOWVwNzlWYjB1OGx2dFUyMEFvZnF6dG5qblBZcjJpNmNsZ3lEYWp3VlVRblVNVjhvbFZ1T2pwbnhSVWQtYjZhR2FKNzVLWTZpZkFhcmZ1d1ZtV0s3YlZBUG1oVXQzVXRGRkJoX1M2cXg5dUV4SFJ0QU8yMVRvSWVn?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWJxYmxNb0poTEpkS3VuSTREVTluTF9MNlE0Z09UdFhFSU5JbHJncWRySmtqRmJkNHpJa0oybGxBX3BJUldvcHhYTEV4S1pzQnFjU2VvMXRlNGFTbi1EVTdnSEpJNGM5dUpHeXlueV9EXzJQakpuSzRkcXNpUDI0ZGRTTmlFMEw3OE5waWxUZEpHOWU3d29FUTJFekZGSkRf?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTndYU2dOcVdMMVRhTG5QUlJtMzdkcE9HWmJCZmlERlcxbFJBbzlQcF9mTWdWNFFfMjFpVFgwYUMyMWxEaEIwRmhfdnUwMml3LXljUHhCZnFjVmdpekxDX1pYaXk2WDBqRUNJR21JZEpmSElmb2FYMUtoM1pIRWdNVHRRemFNUVhKc2NOZHgxMmdfSndPU2VyZkpFV05WV25Hbl90SA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/elG982NKWQDhAdJ7KO5i3mBsbtW.jpg"
-  },
-  {
    "ts": 1796208947.73082,
    "title": "Фильм «Зома» откроет Берлинский кинофестиваль 2027 года",
    "rubric": "Фестивали",
@@ -1404,7 +1389,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/uMbk9WztEwV3E4reQvH7BE7SfrI.jpg"
+  },
+  {
+   "ts": 1796811540.5259354,
+   "title": "«Мстители» и «Нефть» вошли в Национальный реестр фильмов США",
+   "rubric": "Премии",
+   "urls": [
+    "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
+    "https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
+    "https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 12"
+ "last_post_hour": "2026-12-09 13"
 }
