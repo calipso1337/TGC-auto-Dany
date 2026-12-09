@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796248717.7828171,
-   "title": "«Проект „Конец света“» триумфует у кинокритиков США",
-   "rubric": "Премии",
-   "urls": [
-    "https://www.kinonews.ru/news_144437/",
-    "https://www.hollywoodreporter.com/movies/movie-news/project-hail-mary-best-film-national-board-of-review-1236767757/",
-    "https://variety.com/2026/film/awards/national-board-of-review-winners-2026-project-hail-mary-1236962977/",
-    "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/",
-    "https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg"
-  },
-  {
    "ts": 1796251101.3575428,
    "title": "Грант Гастин сыграет главную роль в сериале «Дипломатический иммунитет»",
    "rubric": "Сериалы",
@@ -1422,7 +1408,25 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/xKFFd5sbfDtfP3BP7TsGEoz3XEG.jpg"
+  },
+  {
+   "ts": 1796854118.1979346,
+   "title": "Что важно знать о «Дюне: Часть третья»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://screenrant.com/dune-3-movie-review/",
+    "https://www.slashfilm.com/2333629/dune-part-three-post-credits-scene-guide/",
+    "https://collider.com/dune-part-three-review-zendaya-timothee-chalamet-anya-taylor-joy/",
+    "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/",
+    "https://variety.com/2026/film/reviews/dune-part-three-review-1236969859/",
+    "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/",
+    "https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/",
+    "https://www.slashfilm.com/2341120/dune-part-three-review/",
+    "https://www.hollywoodreporter.com/movies/movie-news/dune-3-robert-pattinson-zendaya-timothee-chalamet-in-london-1236772800/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 00"
+ "last_post_hour": "2026-12-10 01"
 }
