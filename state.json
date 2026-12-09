@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796244617.3762827,
-   "title": "Эмма Д’Арси снимется в новом фантастическом фильме Алекса Гарленда",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
-    "https://screenrant.com/alex-garland-untitled-a24-movie-sci-fi-emma-darcy-casting/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/9Zlmb7VmtVCxkLq5yqFFRRxCaED.jpg"
-  },
-  {
    "ts": 1796248717.7828171,
    "title": "«Проект „Конец света“» триумфует у кинокритиков США",
    "rubric": "Премии",
@@ -1421,7 +1410,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+  },
+  {
+   "ts": 1796852828.0021582,
+   "title": "Юра Борисов сыграет в фильме Эмили Мортимер «Деннис»",
+   "rubric": "Фестивали",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTUVkbEpuYVprUFRvZGhVQ081QVBzekVLanZBVWdWaTY5WVRYYm1NZHN6UTJwSTlmNURIWFloZVhVOFk1Q2tWcUNja01aSlJqNkFMb3VJU1J3OXd0dU1IQnZPTWtIS0RFZ3NhQ3ZPWjVtdmpIbEtxd0hiZGtna1M3c0lDZGx5anRNbmxZMmpmWE5TazZDcmtjbWlGSUsyZlVQNGZZaUNaeGY4QmFvNm5kNUg1a1k4YkpUaDB0OXNB?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Yb3FoUTVNNk15akctM3c4b2FUdEtQLTNSRURiT0FNc1lYVko3bUUwS3J3N1ZtVzF2TWtkWkdibGdSb1dtamhvUF93?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEdrYkdWS1BZYVZ2V0JtbmMxdUZmWklYb25HazdwYjlFOERKT3c5Zkl6TFo5UHAtdzhxMmI1d3V3SjB2NC00OU1fTEtWM2JBVTRtc1psaGJfZjlnSHAxd3JxdFR6eDdIb1Y4LTBONUdvbGVQRzVGMWNDcENNWktuUmRQdzlwRUVCeTZFRms0NVljTDBlZlZDdlZqNTdaMnh2d0R1VzQzSUFzY0FTMkppUjFCdWUyb1Ft?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/xKFFd5sbfDtfP3BP7TsGEoz3XEG.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 23"
+ "last_post_hour": "2026-12-10 00"
 }
