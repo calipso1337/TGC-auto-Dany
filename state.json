@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796182929.3623235,
-   "title": "Глеб Калюжный сыграет в экранизации «Игрока»",
-   "rubric": "Россия",
-   "urls": [
-    "https://www.film.ru/news/gleb-kalyuzhnyy-v-igroke-dostoevskogo"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/8J15lGlzadaCJVTwr8nQvN3QDGx.jpg"
-  },
-  {
    "ts": 1796187277.710808,
    "title": "Charli XCX снимется в новом фильме Мартина Скорсезе",
    "rubric": "Кастинг",
@@ -1414,7 +1404,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/hGF6V5wah3cd9HHKJNOt4fCjxeR.jpg"
+  },
+  {
+   "ts": 1796790032.543923,
+   "title": "Мэтт Ривз подписал новый трёхлетний контракт с Warner Bros.",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
+    "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/",
+    "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
+    "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/5rA459xpMt6IeJG7ZqvhLbSozEH.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 06"
+ "last_post_hour": "2026-12-09 07"
 }
