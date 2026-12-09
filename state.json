@@ -1,32 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796226878.953087,
-   "title": "Первый трейлер «Жены и пса» Гая Ричи",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://deadline.com/2026/12/wife-dog-trailer-guy-ritchies-benedict-cumberbatch-1237238326/",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdDdF9OZzNUR3V0VzVxNThPVFpDOFVxeEVkMmlRcWp2S3RPdl9jLUFGWjVLQUwxRE40dkQxa1hRT1JYVWNiV2RCMTZUU3p6X19Ua0tnRzY3bVhwM2FYVWZ5UXhsQW4weFh5eUdiR3J2N2ozVWNTN1NXVWJOVG5mdlRZNHZTSU03MC1XZ3g5ODRsY2hFTDJTSXU5WTh4anpCeDZRMg?oc=5",
-    "https://www.film.ru/news/treyler-zhena-i-pes-gaya-richi",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZjQ5ZzNUR2NjSlF1UzF5RzBnaUphclJNX0JLYlZmX092WXpQbmJ4U1ZzTlQ2TXdOZGpSSWNWR0sxclg0Vm96ZjZ3NWxfaktRTU9zNy1wOV9RZDEzUXNGRzVrSW4wVWVkZm5iMUJtcWd4bWRIdVI0cERKOU4zUzk1OG14WWJPaUNDSE1yQnBubjcyNTE4YVFaTjF1c1lneUpQVzY3ZTZhNXFoM01lUGxuN05FMUxJbGNXeTREdzUyZ2E?oc=5",
-    "https://collider.com/guy-ritchie-wife-and-dog-trailer/",
-    "https://collider.com/guy-ritchie-wife-and-dog-new-images/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/fOdKHbtVZm9t2mMPpIraWgc1kle.jpg"
-  },
-  {
-   "ts": 1796227668.806211,
-   "title": "Ремейк аниме «Ван-Пис» обзавелся датой релиза",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://deadline.com/2026/12/one-piece-anime-remake-netflix-release-date-1236881460/",
-    "https://www.mirf.ru/news/pervyi-treiler-remeika-anime-van-pis"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3sE6bs8YsxJEtwVFokAt5TezPl7.jpg"
-  },
-  {
    "ts": 1796232855.367929,
    "title": "Актёры на актёрах: 25-й сезон шоу Variety и CNN",
    "rubric": "Индустрия",
@@ -1423,7 +1397,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/hLhdSCB7UUllV6LRkGpwTu8mKgj.jpg"
+  },
+  {
+   "ts": 1796833710.7842345,
+   "title": "Вышел трейлер триллера «Криминал» с Чарли Ханнэмом и Эмилией Кларк",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/criminal-trailer-release-date-prime-video/",
+    "https://screenrant.com/criminal-trailer-prime-video-show-charlie-hunnam/",
+    "https://deadline.com/2026/12/charlie-hunnam-series-criminal-trailer-1237245307/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/cRrkgywOQU3q09ONVq8BkHHqeuu.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 18"
+ "last_post_hour": "2026-12-09 19"
 }
