@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796232855.367929,
-   "title": "Актёры на актёрах: 25-й сезон шоу Variety и CNN",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/actors-on-actors-lineup-matt-damon-inde-navarrette-amanda-seyfried-1236961909/"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/12/The-Odyssey-New-York-Premiere-Paramount-Pictures-Jackass-Best-And-Last-Los-Angeles-Premiere-Celebrity-Sightings-Day-6-The-82nd-Venice-International-Film-Festival-Tulsa-King-Season-3-New-York-Screening-1000.jpg"
-  },
-  {
-   "ts": 1796237388.2101057,
-   "title": "Второй сезон сериала «Я люблю Лос-Анджелес» получил дату премьеры",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/i-love-la-season-2-release-date-hbo-rachel-sennott-1237238541/",
-    "https://screenrant.com/i-love-la-season-2-release-date-confirmed/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/52h1FHwHLVG7oafzHTAJkmUKNMu.jpg"
-  },
-  {
    "ts": 1796239173.349069,
    "title": "Оуэн Уилсон вернётся к роли Мобиуса в «Мстителях: Судный день»",
    "rubric": "Кастинг",
@@ -1420,7 +1399,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
+  },
+  {
+   "ts": 1796842762.2685795,
+   "title": "Первый трейлер сиквела «Космических яиц» спародировал «Дюну» и «Аватар»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://variety.com/2026/film/news/spaceballs-2-trailer-dune-3-star-wars-avatar-1236799582/",
+    "https://screenrant.com/spaceballs-the-new-one-movie-official-trailer/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdzZOcml6UG9xMGtiTUcyaEk3SXdGMm12eXh4eHEyNFVRUDFiaTJLS245RlMxWHgtNHdYZ1dKeEtQdEJ0TC0zdTB4SDVqdW1uZ0M1X3lwX09ibTJYRllMYW0tejk0SWNsZVQ3UHo5dFlCTnpJZnNiUjdoX3NacUNGc3hSbjJ5cDA1LUhOMXFhUGNFanBOWnZxUzRBMDItYzM4TE45c1VPX0xHWWhWZVE?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/6dOmk6RoedeTSelTj2b473xThZH.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 20"
+ "last_post_hour": "2026-12-09 21"
 }
