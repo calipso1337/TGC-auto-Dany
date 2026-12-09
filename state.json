@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796201237.3934338,
-   "title": "Паулина Андреева и Иван Янковский в сериале «Тяжелый люкс»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMm1SWlprU0dtNjNadDBncjZ4YWdwbDVFYTdRY1B6eWlKeWZJUDRVM1h5bHVtd1FxWjhiMXkyRW9hOVJJSFdna1BwR0JRZG5jNDJQaVRueVhNMXFfaHRKWWdDSzFueHVWUkIzNmZoWXZkd0ZGQnpkcVl6UnV4ankzTVYyTGNWRm1ndktBZmw4QzkxRmRLMlZqb0hsWEZjckpHdi1XcG1qVUltejgxal9jNnpn?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/9K7xQD7qROxqtQPXvlF21C1ZU4L.jpg"
-  },
-  {
    "ts": 1796203893.6741047,
    "title": "Премьера фильма «Дива» Анны Меликян в Москве",
    "rubric": "Премьера",
@@ -1403,7 +1393,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg"
+  },
+  {
+   "ts": 1796806992.6338422,
+   "title": "Умер Джереми Левен — сценарист «Дневника памяти»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/",
+    "https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/uMbk9WztEwV3E4reQvH7BE7SfrI.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 10"
+ "last_post_hour": "2026-12-09 12"
 }
