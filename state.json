@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796216483.7921138,
-   "title": "Заголовок: Во втором сезоне «Асоки» будет первая ч/б сцена в «Звездных войнах»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.kinonews.ru/news_144424/",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSzFBWTNrZTdPS2ZuNkRNQlhmTjZMSGNIdEZxNzN3bUtuUl9ZUlROcmZPOU96azZLRnJHNlVPSnJ3SENVbzFMRXlUcGNyU19PLVR4X0JpRjVoLVBGQzJSUDZmOUl1UzRJUE1kLXFQVUxEcDZRSDlZRTBMcTBLY0tFMVducjZyRWtxZjVzSUxVRjNCR1EyUXpkdTctSi1icllEZGFpb1BhQ3ktRHp0VkdDNXRTMFBwM0xWdU94N1J4NlhvSlZZMkZzUlF5WFZQSFNINzJz?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg"
-  },
-  {
    "ts": 1796226878.953087,
    "title": "Первый трейлер «Жены и пса» Гая Ричи",
    "rubric": "Трейлер",
@@ -1409,7 +1398,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/g0AGroyAzln5F4cP1OSxY6HxcJ9.jpg"
+  },
+  {
+   "ts": 1796823710.5320487,
+   "title": "Юру Борисова вновь номинировали на «Золотой глобус»",
+   "rubric": "Премии",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XaDNPR0NvOW0tRTRxVnFzN05Od1dmdElReWNPSGozQ1hlMi1SbXpnZmpwa28wbWFYamU1OG93aTBhUzBEb3FyR3V3?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-09 15"
+ "last_post_hour": "2026-12-09 16"
 }
