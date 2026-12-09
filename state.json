@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796196555.187744,
-   "title": "Шахрукх Кхан возглавил рейтинг IMDb и открыл продажи билетов на «King»",
-   "rubric": "Касса",
-   "urls": [
-    "https://variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949/",
-    "https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ctiw6FZK4N36LmkjSklWEbuvlq9.jpg"
-  },
-  {
    "ts": 1796201237.3934338,
    "title": "Паулина Андреева и Иван Янковский в сериале «Тяжелый люкс»",
    "rubric": "Сериалы",
@@ -1403,7 +1392,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/uXgWbwxmCW6XZ3ylRThk9Sqhwwq.jpg"
+  },
+  {
+   "ts": 1796802195.930547,
+   "title": "Восьмая часть «Крика» обрела режиссеров и дату начала съемок",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.kinonews.ru/news_144557/",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnpWRE1sOUo2aDU4cWZVdFByRkhtNDhhYzlQbjZhMTZRZ3JVTmZBNUtaSUVGaGt3U3BScXNUdmZCQ0VMbEZuYWFEelEtbnI2TFlHQmYyUjR4X2t3dXk3b1BXVlUyZGZESWlxVXBxakZINDd0bmsyTkZPeTRkR1F4RUJfam5ZMTdBZzkwcXV6N29CTG05RHdmYkhLejF4NHZzcVQwU0ZFcVRFN0xVcWtZM0lLQjE?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg"
   }
  ],
- "last_post_hour": "2026-12-09 09"
+ "last_post_hour": "2026-12-09 10"
 }
