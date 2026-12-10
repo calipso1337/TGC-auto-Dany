@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796272167.7791212,
-   "title": "Как Эмили Блант заставила Кристофера Нолана замолчать на съемках",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/7xy74GTKm9JTVf3fErsNluQ1mrF.jpg"
-  },
-  {
    "ts": 1796276956.5222278,
    "title": "Первые реакции на фильм «Дюна: Часть третья»",
    "rubric": "Премьера",
@@ -1426,7 +1416,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/lE9pX6hPaiwsKgomIHn4gFU150o.jpg"
+  },
+  {
+   "ts": 1796880620.3356006,
+   "title": "Появились первые отзывы на «Вервульф» Роберта Эггерса",
+   "rubric": "Премьера",
+   "urls": [
+    "https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 07"
+ "last_post_hour": "2026-12-10 08"
 }
