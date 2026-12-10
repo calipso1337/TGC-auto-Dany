@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796297543.8685448,
-   "title": "Зендая и Эмма Д’Арси сыграют в фильме Алекса Гарленда",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVo0OVBEQjJMMUtRLVA3cGNIUE1aUG84OVVRV0ZjVFRhQU1hd2M5S01QYXp6cWFBZHlqdzJhaFlDTXR0ZXlHMkQtUHlPV0ZtVTBwb1JGQjFZNXZTSEVVeGdCN0RBRl9uUVR0TW1IUGE1MHhlQTVWajVTNmVfYTJuaDVUX2VBQ1d1aHFpZzlHb3ZpU0ZRTm1Pb0xLaVpxRk93MlZKNXU1di0?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdk8xYkJKZzB2cnFRWWdtMllUcTVmR3RSMjFxWnRWNG40cTNqd0lfTHFMOHg4clpFV1NSb3BMdTg2MzNtRFRjQlJmVWEwZGlyY29mSF9oTzd0dng5X2liWkRlUzhWR252S2ZzSl96VG4xXzFPQ2haVVpnaE5pVTBiSExvM3N1UGktRHctOFc3UVQzWGt2MllvRkk0SHQ4S3UxWGVYcw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
-  },
-  {
-   "ts": 1796300973.2582471,
-   "title": "Эдвард Блюмел сыграет Эркюля Пуаро в новом сериале",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/agatha-christie-hercule-poirot-series-cast/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/iXpgIi2iITdX6nzjhxxvCz20S0r.jpg"
-  },
-  {
    "ts": 1796305634.0487695,
    "title": "Стэнли Туччи сыграет злодея в третьем сезоне «Гангстерленда»",
    "rubric": "Сериалы",
@@ -1422,7 +1401,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg"
+  },
+  {
+   "ts": 1796907442.1067703,
+   "title": "Премьеры Берлинале 2027: Энтони Хопкинс в фильме The Housekeeper",
+   "rubric": "Фестивали",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE41X1dOcGZBYnRXQWVQUjRyN1ZuM0dwZ1lkSmhCWXY1VDlTRnZGQnBncmtyV001cDJUTU9OeWVrUkNNakhRTTU1aDAzRUwyQjI0WVVkV2tJOEVpTVd4QTQ5SHVGZGdEUl8yZEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTklKWm4wSVlEeERIdVFXcU5JeDk3aklzNllhM2xYRUdNT21uYVRndTFQQ21kSEdsQzVZUVpLcF9zUlhTbEZ3VWZ5X25uNFVJbHNNV0t2bjM1Z1BGMHFRUUZyS1pnZzJVbk5WbG1ObGpEemRHN1ByZU1xbGgyUmpZSG9pOWY4VWkteHdtOTFyeHczNTJvUmw1VnNkQUNjTmhHV0c3UzFyTlR1TXNyTXVNTFRvRUpIbWxGbXc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 14"
+ "last_post_hour": "2026-12-10 15"
 }
