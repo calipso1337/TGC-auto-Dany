@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796305634.0487695,
-   "title": "Стэнли Туччи сыграет злодея в третьем сезоне «Гангстерленда»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMVNqRHgta2NXcGUybTJPQlF5VXlFQUNLWlloZ29QTFhtUjVUVWR6ZHp1aDYtNlBEUV9pWU5iUFJnV3ZrazY0MktlNVliSFFWcWVHVGc5RzFfQWVnNWwwUEpxblVkRzF3Zmt2cVpnNEhwXzJhQW1uNHhYZnNHM1RCb05iajBwdkZVbUY0SGp1ZGMxUkw0WnljZldVclJ2QVAzb3dETnJXRkl3TWYwRTgxdVJpTHZ4YjBTUG1veUpzZ3ZxcjBfSlJiV3hyMVY?oc=5",
-    "https://screenrant.com/mobland-season-3-stanley-tucci-casting-report/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/h0OC7ouop8YLwbAVfS3UUE2Lw4T.jpg"
-  },
-  {
-   "ts": 1796307155.500659,
-   "title": "Вэл Килмер появится в кино с помощью ИИ",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/ai-val-kilmer-filmmakers-release-clip-as-deep-as-the-grave-1237239398/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rZKpZdLNO7W0Ps9GjlJGZM27pDZ.jpg"
-  },
-  {
    "ts": 1796312381.7870414,
    "title": "Майкл Фассбендер в сериале «Кеннеди» выйдет 25 марта",
    "rubric": "Премьера",
@@ -1422,7 +1401,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg"
+  },
+  {
+   "ts": 1796914640.88114,
+   "title": "Марго Робби и Джейкоб Элорди станут сопредседателями Met Gala 2027",
+   "rubric": "Премии",
+   "urls": [
+    "https://deadline.com/2026/12/2027-met-gala-audra-mcdonald-jacob-elordi-margot-robbie-1237246571/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/jWzN6U6gHkOSkuXfzS3P8dteJDo.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 16"
+ "last_post_hour": "2026-12-10 17"
 }
