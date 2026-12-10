@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796319637.3565543,
-   "title": "Сборы фильма Мстители: Судный день превысят $300 млн",
-   "rubric": "Касса",
-   "urls": [
-    "https://screenrant.com/avengers-doomsday-box-office-opening-weekend-projections-update/",
-    "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1J5Zlo0RVg2QmNJZGY5anFQSVBkcW80TldoV0JTTUZfSExYaWZudHo3NTNUOGVDaURkOS13YXo1YlZMTWZVRE13RW9FamxNR3JRRmVCZnI5MURTT0ZlYWxiOUM3MVN0a2szX2RXVUM3ZUtOcDYzUndyR0lnTHRzWXliLVRiN21TWER1M0tTblJDeFlUR1E?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXVJTWtVRUh3eHRJSWYzUGN6SjVOZG5YQ1RoNDJ3WHBTUjV2ZUNtVmltNWRUV1huZW9kZ0hUNXVxVnlxTmpfR1BTbWxvM2ZxclVhMm5PT2xuWHlKNUV0ZWQzYm5qM1lxcllfVW9LM05uZGJrRDJNVU1ZajBJa3JJSFZ1YldMaHlNQmpiVHNfNjlna3NaRXN1c0NOeC0?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
-  },
-  {
-   "ts": 1796323746.1678138,
-   "title": "Critical Role снимет свой первый игровой фильм по миру Exandria",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504/"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/12/Critical-Role.jpg"
-  },
-  {
    "ts": 1796329772.3878238,
    "title": "Оскар переезжает на YouTube с 2029 года",
    "rubric": "Индустрия",
@@ -1423,7 +1400,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/aEk9boVHUed1tnewX2LL2TRXI01.jpg"
+  },
+  {
+   "ts": 1796928595.297374,
+   "title": "Джеймс Кэмерон снимет два новых блокбастера для Skydance",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
+    "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/",
+    "https://screenrant.com/james-cameron-movie-tv-deal-skydance/",
+    "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
+    "https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 20"
+ "last_post_hour": "2026-12-10 21"
 }
