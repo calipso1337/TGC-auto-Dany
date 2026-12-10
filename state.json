@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796279628.3284502,
-   "title": "Создатель «Секретных материалов» пишет пилот возрождения «Тысячелетия»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/millennium-revival-chris-carter-x-files-frank-black/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/7cmCid1B70AwhbdPpKvSVxAyqll.jpg"
-  },
-  {
    "ts": 1796283224.8989875,
    "title": "Вышел трейлер «Вольтрона» с Генри Кавиллом",
    "rubric": "Трейлер",
@@ -1419,7 +1409,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/j5w04XEuFv85N3RIovXBJIHxjSb.jpg"
+  },
+  {
+   "ts": 1796887301.7470915,
+   "title": "Новый фильм «Обитель зла» стал самой кассовой экранизацией Resident Evil",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSkZGOE5mdlN0NzdMWE1BbTlhbFlRbWVtYlNzYlpBUkdWR0RXS2JsdldQaXJNaXNBMDYzRG5ORTltOXl0eG1FcEVKMDFsbTJ6Smh3cnRFTG0wVlpJRGtnc0Z4TjNrdVdROTN4a09UdWlJQUhvYUJTczY0cnFxUWItMU1sOHJoTHFZUlJXb1FLbjBReXY3NlJkZkFUbDFMVUI0OUNocQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 09"
+ "last_post_hour": "2026-12-10 10"
 }
