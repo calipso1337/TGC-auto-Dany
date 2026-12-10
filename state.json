@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796283224.8989875,
-   "title": "Вышел трейлер «Вольтрона» с Генри Кавиллом",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMXFKRDA1ZDRYbXBINENtXzJZdElxNFo1MWpMOFNxY1hsLWpsMGRoTlBJZ1VIaHFmUDJsM3RVMnBvMGR6WmhQeDNZbXVvR2h3ZzR2RnFWcGVFZFE5b05vMVBsdzBpM3JGeHcybHVKQ3Z4bnFfX3Q3Sk16TmRMZ0V4Y0dTcDZucDNoNUtXcV9XbEHSAZYBQVVfeXFMTTF0cC1UOVM5TE9SWEdINEt0NmxNaXNiUEtORTdNMzhITklYaThKczFaSXlfalNXbTJEVjd3VEt1SjRacmZvQmh3ckI4dGd0NjVkSExtUmtzN0tycWVuMGJDTzJQMFRYd29FOTlLalZ4OW1RX212OVlER00teEdKNUdGUV9mdEhuVTVRQWhwdzUzRHJFeGlR?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/pWpmvDKqNbc98U3sb1dGwekwb6G.jpg"
-  },
-  {
-   "ts": 1796285250.8773406,
-   "title": "Netflix продлил сериал «Тело» на второй сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbG5MelRCYnlJZUlfY2FzYzBzcktUQ2xraFNFMWN5VXNqQ3VwZjZqZ2xCNkFmNndySUNZMmotQTJiLUZOSE9BTVVZY3EzSi1DWXdkOEJ6T2ROamk5NVc4cmpqR2ZSMVE2NW9XSGU5S0ZqUWtrUE1ncFlFa3VUenNjSTVuRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaVFyeUljdi1Idi1kOV9md090aVlLRVMteE5tVFRPUExDQzdCbkdDSUJfTUFMUVRtWXR6bS1ySDhKNkZQSHVYT05zajk4aldhVWluLWtvdkJDQXlIYTE5aV9YMVY5c0xaNHctNm5aVFBoQnVzQ2tVWm1WdUNpRjV0T3BRRi0tZw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg"
-  },
-  {
    "ts": 1796290178.7997227,
    "title": "Артём Стрелецкий вернётся в 4-м сезоне сериала «Триггер»",
    "rubric": "Сериалы",
@@ -1419,7 +1398,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/tPawm1uKbzaRaOTOVkarY2sZxsz.jpg"
+  },
+  {
+   "ts": 1796890938.715598,
+   "title": "Российские кинотеатры могут лишиться 70–80% зарубежных фильмов",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94LVBZTFNYcTZHeU5WclFXWFg1RDJPcVJrYUstNzI3alZFaXpjbmZqSFY3Q1NXbDNYYU5RcW9fYnJvcmpKOFZhVU5uQVdzeE9Xc2tLcNIBU0FVX3lxTE9aQlpuOUhlMDlaQzhZMHd1alpVZmhPclUyMlRuUkJ0eWw5cEZRdll6aEZCNDR0ZVJ6ZGR1WXdTaG5EVHhjaXpkd25QaEY0bUZaMnpJ?oc=5",
+    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT0ZWQnFGZHVHaG55bXpKQ3FpYjRVZFU5WHRMV3NFSE8yY0R5X0RCZnB3WWN0cVBmZEVBcFBkcFdyUTh1U3BwXzlScXVZZnMtWDJTTEhQYUpnYUpXU0pZSU4tUEJZajZmbVkzN21FakFJN0VabEhXODJtSEt4N1MxLXBGUmxCdXRobVlDemJleFBxdkg5Mnc5cW5peDFLMGplanFfOTVHbmJsUGFGUWNNaFROTnJ1VnRtamZzU3d3VGlxbEJCRVgzTk9vWnYwYVFnbzliX0dOMjhZN0hhdXdyd1pOb1dqUC1FTHZkLVJUdThQUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjBDWkgydEhNOW0wTEdRa2xGUFJJU29UN1JaLW5UREc0TWRPeE1aY3JxQXlzcDM1enB2QW83aUFhdk9PSkh3LUg5dllyR2F0b1ZPOHJKaHQxZGRadEZJZUdtbGk3aG42d1ZVYjE5bjBnOW1JOGJ6TWUwazhfU0o3OUNEX015T21TX0ZXVGlzY1lHZHVDYVp1U1Y1MXlQZlZFSXgzUGtn?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-10 10"
+ "last_post_hour": "2026-12-10 11"
 }
