@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796312381.7870414,
-   "title": "Майкл Фассбендер в сериале «Кеннеди» выйдет 25 марта",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeFFRWGNpaGhtcnA2djBPRHZhV1dreGpBY3l1dTZpa0ZRbDdvVjFMekJZNmdFVFFhRDRaUXRsTDgyTzF1U0tMQlpjS0lKaU1yQjVYX1BQLTZnY015aFFHXzUtQXBKaFNpdEN2bTFveTduUFlsbmtDWXRFdVJRRDNEUTlERHE0Y1hpal9nUzNFYmRxQWJJYktPRWhCSTF1ZmJLcU1IdUxWZ1hJdm5lcGd2OVNPZW5MenQtb0g5dnJjTjNLY3BsWVZ5Wmxoakc1Mm1qbFZvMmp4U2JaR1Vzd1B2MmVUU0Y?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/nosqAS5dUBwYvZasgDBcAxwZjBm.jpg"
-  },
-  {
    "ts": 1796315553.2474184,
    "title": "Electronic Arts и Marvel показали первый трейлер игры про Железного Человека",
    "rubric": "Трейлер",
@@ -1411,7 +1401,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/jWzN6U6gHkOSkuXfzS3P8dteJDo.jpg"
+  },
+  {
+   "ts": 1796918177.6111665,
+   "title": "Тизер хоррора «Земля Нод» от студии A24",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.mirf.ru/news/a24-vypustila-tizer-zemli-nod-misticheskogo-horrora-o-koshmarah-v-kanadskoi-glushi",
+    "https://www.indiewire.com/news/trailers/the-land-of-nod-a24-teaser-skinamarink-director-1235235093/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4EPTx4H2NAd0a2OmhqHpsyNFOpU.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 17"
+ "last_post_hour": "2026-12-10 18"
 }
