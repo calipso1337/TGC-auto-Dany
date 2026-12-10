@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796315553.2474184,
-   "title": "Electronic Arts и Marvel показали первый трейлер игры про Железного Человека",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://variety.com/2026/gaming/news/iron-man-game-trailer-release-date-1236963431/",
-    "https://www.mirf.ru/news/treiler-marvel-s-iron-man-ot-avtorov-remeika-dead-space"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg"
-  },
-  {
    "ts": 1796319637.3565543,
    "title": "Сборы фильма Мстители: Судный день превысят $300 млн",
    "rubric": "Касса",
@@ -1422,7 +1411,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
+  },
+  {
+   "ts": 1796923366.0786564,
+   "title": "Трейлер игрового фильма «Как приручить дракона 2»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://collider.com/cate-blanchett-officially-returns-to-berk-in-new-how-to-train-your-dragon-2-trailer/",
+    "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
+    "https://www.slashfilm.com/2342151/how-to-train-your-dragon-2-trailer/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/aEk9boVHUed1tnewX2LL2TRXI01.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 19"
+ "last_post_hour": "2026-12-10 20"
 }
