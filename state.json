@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796290178.7997227,
-   "title": "Артём Стрелецкий вернётся в 4-м сезоне сериала «Триггер»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBldUJtZjhfQUpXTWoxdy1rRmpwV0lKTlhMdXFMWGt2bmY5akZQZFRfMzQ4bmVqWXhVVy1nRzNUdEZwSkc2MXBhZnA3TDhveFpRSDItUlplSDJvTW9kMlViWXl4X2Z3Y0g5X3RPU3VkSlZsdEpVa0JkZGlCTFZyZ9IBgwFBVV95cUxOU2pnMHU4MU1odjdzLVJfUUhHUVFSbW1yRG1haTBVNW5oZ1haTUZFWHlLR0FkUUNIWHlyTmQtMmVTa04ydTU4YkxjYVRGRldJQ1ZhMkhxM2hHZXRIQ01mX3JBeVVkN3VnN2RNeTJQcDFab3pKZVZLTzd0X1JDeUUtaE41NA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/bXGMo5InhWjFO3qpU1eDgALKfBX.jpg"
-  },
-  {
-   "ts": 1796293144.5121756,
-   "title": "Первые отзывы и премьера фильма «Дюна 3»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.mirf.ru/news/zahyvatyvaet-duh-pervye-vpechatleniya-kritikov-ot-duny-3",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPY3BqeDBZbWZNRWJWbDNqN093Snh2d0dNUUk1bXFScHIyMTU1bWpCcnlHY0lRUV9QWjdyaVZGRmdzZEptLXctSjdwQ0dUYXVQMXhfYi1Jd1kxMVlpRnd3ZU93RVY1SjdEVEZwaEZ4SHhIYjYzWW1pQU9nSzNQTGFYTXJrVEFfTmpNSGFCeGd4MzNKTWg3RlFGN2t5MUJLQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ244LWppUEJ1ZXlTWUZaLWk1SXJhZTIweVVia3dEYVFPNnoyal9Pa3dlNFM1aUliTzVEa2hMYXFSbkhqTnhlbzVMbkJnUlpLOFd4ci1Xc0Z6YnYxRkNSTG1wSHZQdXdTVElQb2VWT0hsNmFEMEgxQzFzdW1IWTNtTzZfTDZoLWptUGl4TGhvak5UZjdNSTNPMlN3MTZJbTVKRFg2ZnR30gGmAUFVX3lxTE5nbjgtamlQQnVleVNZRlotaTVJcmFlMjB5VWJrd0RhUU82ejJqX09rd2U0UzVpSWJPNURraExhcVJuSGpOeGVvNUxuQmdSWks4V3hyLVdzRnpidjFGQ1JMbXBIdlB1d1NUSVBvZVZPSGw2YUQwSDFDMXN1bUhZM21PNl9MNmgtam1QaXhMaG9qTlRmN01JM08yU3cxNkltNUpEWDZmdHc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/bU206dN0ucfOFRK17OXabkdHKFC.jpg"
-  },
-  {
    "ts": 1796297543.8685448,
    "title": "Зендая и Эмма Д’Арси сыграют в фильме Алекса Гарленда",
    "rubric": "Кастинг",
@@ -1420,7 +1398,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/wmNfm44JqL2PDLwrseijwjEBHWH.jpg"
+  },
+  {
+   "ts": 1796898159.9121203,
+   "title": "Второй сезон «Рыцаря Семи Королевств» получил дату премьеры",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY3Ntcl9lS1ZnbmhCeUY5bHZBMWhhYVRKX0E5cDZJMU5GTy1wRG1MX0JiRThWZXY4UlR4by1ZVWd3SFJYa1U3cDFKYUtUQkRCZGRVUFVISGlmN0NRUll0LS1vUHpSV3RaN2JWckxLUDE2d1hlLU5jWkdURVR2S3o3Zk1JbFdpZnFCaFRnRGQ2N05Hdkx5X09Z0gGcAUFVX3lxTE9oVEhnbmx6WmtST1lZci1VNEM2cGxzaXoyeGloV09YMUFRZlhKZGNEeVYwaFBjODV6SktOa21weFJ2VlVwZ0pOdV9fQmEydDlnNkxFZmpGejhOdVBUVktDUS1JTmk4NWNPMl8xVzh0c1lad25yQTdkTjNGdW5hc0JpbFc1WmYxZHlrdDB6N0cwSWlpVWQtR3M3dnAwRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxONjVROE9XMm1WbGVjYmUyaWhHM00wSnczZnFYTkNHT21WOEhRMDVCQnY0WWtPZUpjOVBaeXByNlNyQ3dOb29yblFTOW5oRzIzMVQzU2MyaFJjNURldXBHVDl3RlRVaDlvdV94cjgzd3cwbDFIYUdVOW1GWWtubk91NUdYUWZpN3FGaFdfeVdCeHpSeDVlYzUzcF9CT0hmSnpTaFZSLUZhd1ZBTTE4Q0lfMzQzMEU?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 12"
+ "last_post_hour": "2026-12-10 13"
 }
