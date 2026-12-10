@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796329772.3878238,
-   "title": "Оскар переезжает на YouTube с 2029 года",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/tv/news/youtube-oscars-deal-pay-415-million-1236964761/"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/03/Oscars-Statue.jpg"
-  },
-  {
-   "ts": 1796332050.4582372,
-   "title": "Эмма Уотсон поддержала Криса Коламбуса",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/emma-watson-harry-potter-director-walk-of-fame-ceremony-1236964369/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
-  },
-  {
    "ts": 1796338635.7684023,
    "title": "Пол Дано и Дэвид Джонссон сыграют в хорроре I Am the River",
    "rubric": "Кастинг",
@@ -1434,7 +1414,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/3qOsGD4kswJTNIyOwYgsfV20YYd.jpg"
+  },
+  {
+   "ts": 1796936872.2288523,
+   "title": "Борьба за залы: Мстители оттесняют Дюну",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://collider.com/dune-part-three-removed-theaters-avengers-doomsday/",
+    "https://www.kinonews.ru/news_144596/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
   }
  ],
- "last_post_hour": "2026-12-10 23"
+ "last_post_hour": "2026-12-11 00"
 }
