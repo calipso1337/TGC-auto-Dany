@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796338635.7684023,
-   "title": "Пол Дано и Дэвид Джонссон сыграют в хорроре I Am the River",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.kinonews.ru/news_144462/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/j6DR7TnILyykMfwJHBKskBmMlQz.jpg"
-  },
-  {
    "ts": 1796356002.6344168,
    "title": "Фильм «Эбенезер» с Джонни Деппом собрал $100 млн в мировом прокате",
    "rubric": "Касса",
@@ -1437,7 +1427,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/l59zpc1DUkzCuBsjKBnEbFLBzRC.jpg"
+  },
+  {
+   "ts": 1796960427.2113943,
+   "title": "Третий сезон сериала «Фоллаут» выйдет летом 2027 года",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://www.film.ru/news/tizer-tretego-follauta",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2F6VHh4MDdsX2ZZMUwzb2JHalhmS3FfVGJZRjNrMzcwcTNBX3Bfa1o5RE9qeTcxZlhMcGpNbllGR1FjYVFHVzJFNDlKQWhqRlRzMTNMQUV3U0FZY2Zwcklody1SWjVxRG1NOVRTc1h1SGJrUktlbnZfcko1WFJQckRyVktrc0hwOXhDNERCalg2M2o0aGdjdXRpOA?oc=5",
+    "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaUk4RTFXc0E5dkRiRFNCQUo5eUIxM3AzTUF5RFRGNnZOMGVUTVdBaXVSQXNMaTFQY1QtLWZFUVhBQXpIeUN6TFpIYzVLMjIzX0RfeWJaZk1FUm5ueGU0UC1JZXo1MUdwVWliaTJOMHBQeW9hM2poM0Zpbll4aEUzSlhOeS1BakVpSm4wT0VTR3Z3UF9yUG0xZkFQUzFuS2M?oc=5",
+    "https://collider.com/fallout-season-3-trailer-release-window-summer-2027/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/cIgHBLTMbcIkS0yvIrUUVVKLdOz.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 01"
+ "last_post_hour": "2026-12-11 06"
 }
