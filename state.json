@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796404086.1979942,
-   "title": "Лили Коллинз сыграет Одри Хепбёрн в фильме о съёмках «Завтрака у Тиффани»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
-    "https://screenrant.com/audrey-hepburn-golightly-biopic-cast-lily-collins-fancast-fulfilled/",
-    "https://deadline.com/2026/12/gia-coppola-directing-audrey-hepburn-movie-golightly-1237240627/",
-    "https://www.hollywoodreporter.com/movies/movie-news/audrey-hepburn-lily-collins-gia-coppolas-golightly-1236769458/",
-    "https://www.indiewire.com/news/breaking-news/gia-coppola-lily-collins-film-making-breakfast-at-tiffanys-1235233070/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/8Y8ihzpW6XemlK5Z91zppIz8a2E.jpg"
-  },
-  {
    "ts": 1796410428.6470187,
    "title": "Зак Снайдер снимет сериал-приквел «300 спартанцев» для Netflix",
    "rubric": "Сериалы",
@@ -1445,7 +1431,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/2My6vTecuabZhyIQh9VFBvpz97x.jpg"
+  },
+  {
+   "ts": 1797011683.861285,
+   "title": "Съёмки финального сезона хоррора «Извне» официально завершены",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/from-season-5-filming-wrap/",
+    "https://screenrant.com/from-season-5-release-window-filming-milestone-wrapped/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 19"
+ "last_post_hour": "2026-12-11 20"
 }
