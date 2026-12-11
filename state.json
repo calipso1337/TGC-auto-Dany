@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796394939.7863004,
-   "title": "На Криса Хемсворта напали на мероприятии «Мстителей»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/film/global/chris-hemsworth-charged-at-avengers-doomsday-event-australia-1236965567/",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GMGZ2OU1DLTNnYllqaEtVZWxqMHE1cjNiZEQtNUtuWUFqX2hNUTE3a2ZNenoyTXpkWDZ3UUpRSG5fbUVSdHJlV2szOW8xcGNrRlBQblBia1BCMEpYc1JDRVAtWVRSeGdKN25FVHVB?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg"
-  },
-  {
    "ts": 1796400067.9848213,
    "title": "Джейсон Стэйтем на первом кадре боевика «Пчеловод 2»",
    "rubric": "Кастинг",
@@ -1434,7 +1423,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/8cKFMD8yfLoJ3JahS4g5qXqUIoB.jpg"
+  },
+  {
+   "ts": 1796999925.5045524,
+   "title": "Грета Гервиг раскрыла детали фэнтези «Нарния: Племянник чародея»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://collider.com/narnia-the-magicians-nephew-greta-gerwig-netflix-featurette/",
+    "https://screenrant.com/narnia-the-magicians-nephew-netflix-greta-gerwig-preview/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/gQvnOr5S9isMrrV97RtxXZlresC.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 16"
+ "last_post_hour": "2026-12-11 17"
 }
