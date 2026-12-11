@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796370879.498828,
-   "title": "Lucasfilm ищет главных актёров для новой трилогии «Звёздных войн»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144469/",
-    "https://www.mirf.ru/news/nachalis-kinoproby-v-10-epizod-zvezdnyh-voin"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg"
-  },
-  {
    "ts": 1796374358.0284665,
    "title": "Пятый сезон «Утреннего шоу» с Энистон и Уизерспун получил дату премьеры",
    "rubric": "Сериалы",
@@ -1431,7 +1420,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/x1iOj7itb8vu0eAmVw05zaiPY1H.jpg"
+  },
+  {
+   "ts": 1796975926.7888694,
+   "title": "Роберт Паттинсон узнал о роли Джеймса Бонда за 20 минут до новости",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
+    "https://variety.com/2026/film/news/robert-pattinson-james-bond-news-20-minutes-before-announcement-1236971673/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 09"
+ "last_post_hour": "2026-12-11 10"
 }
