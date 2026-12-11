@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796388208.608793,
-   "title": "Американский институт киноискусства назвал лучшие фильмы и сериалы 2026 года",
-   "rubric": "Премии",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMickFVX3lxTE5rNEZORDN4RTlvejlMUEFBSUdEOUwxN0xNQkNsWXlwUzNENjdOU1hHYVhXVkdnVkhlX2FJT3lJQ3Y1Z2hHaktueFdpMmJhcjN4RVZwMmctM3JvSDdlaXF1UWphSFdxRjlkNmpPYk8yNmN1UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQclNYWEdUSkpXSVZqR0tydnFhci1XT2NwQmd4TU9yUjZFUEF3WkNUa1BOZ18xbEFTeWN5cnRtWnpIRFg5bUF1aU9YSFhjMXlGajV2aHV3c1ZyUlF0RHVobmRoY0JCZGZYZmV2UURzbkhTQWp1X3o4MG41dy15UHc4RWF1d0tJNmdaS2MtZkZCN0RQNUFPQl9fOExFMGtMYTdCeHB6ckkzTE7SAaMBQVVfeXFMTk1KRUVhQlBSUmh5WkZTVnZ6SFVMVldfcEVwUndWUHE0VFpUc2F1empuNlllSFRmYzBacDdFT1NzZlZiUHJqcmtSdkVuVDlhZ0NmZDhlNmQ3YUl6ZE52ZUIwamZRaVJPYnNXSEZxeHJDVFYtZlYzQWNjdHVXMGRVX2hiVHZQSnVjVEJlMEJLc2o0SjRnZ1pNOHdfNEM5S3pfN0o1UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZT01BcFJSeDVKOG5VbEVvaXZEbVY0M2VmQ0ExanU4WlBaeFVaUThraFB3enRLXzg3Ym4tazhzVDdWV2tsaTRPS1VhUGhVc2JIZExwaWJUYzI3bXhoaDlHeE4tMTg2cG56QlHSAW9BVV95cUxNbldLVTJ5YkJ5NmFzWTBWcjM0Vlk3czc5NGVyckFqVHJISGdkeU1jOElFRmFMQThaeXQ4UmhUczJOX2JGV1V1MVM1ZEhENE1VRmljbVJub25xTHZtRkVuUmxvNnNyUVpDeHNYbTl5Vlk?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
-   "ts": 1796390111.8420022,
-   "title": "Квентин Тарантино может снять больше 10 фильмов",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/quentin-tarantino-10-movie-retirement-reconsidered/"
-   ],
-   "image": "article",
-   "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/quentin-tarantino1.jpg"
-  },
-  {
    "ts": 1796394939.7863004,
    "title": "На Криса Хемсворта напали на мероприятии «Мстителей»",
    "rubric": "Премьера",
@@ -1446,7 +1424,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/mGFRWVfH0HTTVighIXjtO2Vkz4z.jpg"
+  },
+  {
+   "ts": 1796996423.8488164,
+   "title": "Паоло Соррентино снимет сериал для Netflix по собственному роману",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/netflix-paolo-sorrentino-everybodys-right-tv-series-1237248040/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/8cKFMD8yfLoJ3JahS4g5qXqUIoB.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 15"
+ "last_post_hour": "2026-12-11 16"
 }
