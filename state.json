@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796400067.9848213,
-   "title": "Джейсон Стэйтем на первом кадре боевика «Пчеловод 2»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/the-beekeeper-2-jason-statham-image/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wkyJuKCmJwApsZbBfPG0K7sIyTz.jpg"
-  },
-  {
    "ts": 1796404086.1979942,
    "title": "Лили Коллинз сыграет Одри Хепбёрн в фильме о съёмках «Завтрака у Тиффани»",
    "rubric": "Кастинг",
@@ -1444,7 +1434,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/my1WeGIy3QLhUkJivoTat9WvM0t.jpg"
+  },
+  {
+   "ts": 1797006640.02611,
+   "title": "Трейлер «Соника 4 в кино» установил рекорд среди экранизаций видеоигр",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
+    "https://screenrant.com/sonic-the-hedgehog-4-record-video-game-movie-trailer-break/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/2My6vTecuabZhyIQh9VFBvpz97x.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 18"
+ "last_post_hour": "2026-12-11 19"
 }
