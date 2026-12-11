@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796374358.0284665,
-   "title": "Пятый сезон «Утреннего шоу» с Энистон и Уизерспун получил дату премьеры",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN0JvUnZzZ1pvM1VEZ2lIY0VIUzRpUGhhcUVmNUF5SzNfV3BBOTRRU0lhRmNpM3MwT0RoTzU0RzRweGlmZXJoNnM3Um9naWxjRl9LVm1CbVQxTHdFTWtqQ0czOW1pSGZmaVF6amNxZEFtZ2ltMEptdFBJWEhodk9rdk1OUk96VDFXZlRWQjFaaUVRanFRQmJ0VER2eEdaeFRrOVQ5NFczZS15OF9aSGc0aXh3?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjJnNzhnOHY4dktIbm5BbFVPZmZ1S3g1dWU1M3dUMWZzRGNXMzVfYjZDdFdyNWNrdTNXbUJvTEZvMkVCeUlvUVBkRGc3anBqNTFtcF91WExaRk05MGk0em9aV1JXQU1CQmpXNzJVZWV6YU9hS3l2QjFuVDhCNXlzVmNSeFJ3SVdMOHl2dzFVdDBGM3pob1ZsenBQMA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/uMsTtNaUEWOE2q64m8zthBIMgen.jpg"
-  },
-  {
    "ts": 1796375764.6736612,
    "title": "Netflix показал трейлер финального сезона «Эмили в Париже»",
    "rubric": "Трейлер",
@@ -1441,7 +1430,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/z7q6mZZw7pt0nylQtSOXCK6fHCR.jpg"
+  },
+  {
+   "ts": 1796980086.7052767,
+   "title": "«Человек завтрашнего дня»: сиквел «Супермена» отправили на досъёмки",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144599/",
+    "https://www.film.ru/news/sikvel-supermena-otpravlyayut-na-dosemki"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 11"
+ "last_post_hour": "2026-12-11 12"
 }
