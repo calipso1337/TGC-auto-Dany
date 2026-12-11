@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796363990.613547,
-   "title": "Дебора Энн Уолл сыграет Фэй в сериале God of War от Prime Video",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/god-of-war-tv-show-prime-video-deborah-ann-woll-perfect-casting/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ohhQch6G9BKCKS9ZkqoV1XYcOxh.jpg"
-  },
-  {
-   "ts": 1796366063.1568625,
-   "title": "Начались съемки блокбастера «Мстители: Секретные войны»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.film.ru/news/start-semok-mstiteli-sekretnye-voyny"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/blIjWfzWBFfibmqSSdsWzUYgTwm.jpg"
-  },
-  {
    "ts": 1796370879.498828,
    "title": "Lucasfilm ищет главных актёров для новой трилогии «Звёздных войн»",
    "rubric": "Индустрия",
@@ -1441,7 +1421,17 @@
    ],
    "image": "article",
    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.png"
+  },
+  {
+   "ts": 1796971277.2128725,
+   "title": "Анонсирована игра «Властелин колец: Леголас»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/x1iOj7itb8vu0eAmVw05zaiPY1H.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 08"
+ "last_post_hour": "2026-12-11 09"
 }
