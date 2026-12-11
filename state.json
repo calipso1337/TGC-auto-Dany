@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796411586.952182,
-   "title": "«Одиссея» Кристофера Нолана побила рекорд премии Critics Choice Awards",
-   "rubric": "Премии",
-   "urls": [
-    "https://www.indiewire.com/awards/results/2027-critics-choice-awards-nominations-1235233131/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg"
-  },
-  {
-   "ts": 1796417228.8475437,
-   "title": "Элизабет Мосс сыграет главную роль в сериале The Break-In",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/elisabeth-moss-joins-the-break-in-peacock-1237240853/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/vZDe22EtLtcHvPr28l4ZM0b7qjG.jpg"
-  },
-  {
    "ts": 1796419494.1438022,
    "title": "«Человек-паук: За пределами Вселенных» получил первый трейлер",
    "rubric": "Трейлер",
@@ -1442,7 +1422,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+  },
+  {
+   "ts": 1797022343.6511931,
+   "title": "Вышел тизер мультфильма «Симпсоны в кино 2»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CQzdEbUhkX3FLME1faFVaVmJzRHo3eDZGaEZaam1hY1YtUmdveTZMNmtaZDVsdVBPd1hqZjNhZUxXeUQ2SmdsNThRanhBWnpCT3ozZTNuY212ZDF2TkR5NFVRN2UtalZ1SFpIejNR?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/2nBQVbEOV6hNmFAF5CqfDLGYpEY.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 22"
+ "last_post_hour": "2026-12-11 23"
 }
