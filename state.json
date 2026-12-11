@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796419494.1438022,
-   "title": "«Человек-паук: За пределами Вселенных» получил первый трейлер",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/spider-man-beyond-the-spider-verse-first-trailer-1236769770/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/fUcT8bcJD3SZsy84Z9QRP6kOS7v.jpg"
-  },
-  {
    "ts": 1796422792.7291772,
    "title": "Сильвестр Сталлоне получит премию имени Сесиля Б. ДеMилля",
    "rubric": "Премии",
@@ -1443,7 +1433,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/3buRSGVnutw8x4Lww0t70k5dG6R.jpg"
+  },
+  {
+   "ts": 1797027320.524333,
+   "title": "Патрик Уилсон сыграет с Киану Ривзом в ремейке «Гангстер, коп, дьявол»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-keanu-reeves-james-wan-1236775024/"
+   ],
+   "image": "article",
+   "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Patrick-Wilson-and-James-Wan-Split-Getty-H-2026.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 00"
+ "last_post_hour": "2026-12-12 01"
 }
