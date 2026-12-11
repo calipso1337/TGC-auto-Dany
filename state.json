@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796382716.3690267,
-   "title": "Гарет Эванс снимет криминальную драму Furnace Town для BBC",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/tom-cullen-christopher-eccleston-bbc-drama-furnace-town-1237240130/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/2skpocnewERTPODPNvwgL5czLzG.jpg"
-  },
-  {
    "ts": 1796388208.608793,
    "title": "Американский институт киноискусства назвал лучшие фильмы и сериалы 2026 года",
    "rubric": "Премии",
@@ -1432,7 +1422,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ig8RyPKbHsueuFDIFVXIlqNCcCq.jpg"
+  },
+  {
+   "ts": 1796990145.3119824,
+   "title": "Моника Беллуччи и Венсан Кассель воссоединились на премьере фильма дочери",
+   "rubric": "Премьера",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcWYyLWtLaHN2SWRkVzhzeVl3ZHpGVXF4UVl0MEYxUU5DN1RVdXlQVjVSTnJDSXl1YzBvSE9tU2tNNXBxMlRhaFhEVnhLTzBUWTlrWl9qdWJyTU5pWUMyTU9tZXo4UEgySXEwb0xxSTdfWEhfZU43NlJVWHlzTzV2TTIxTEt1S2dtOGZTb2lPRHlmM2VrbDFiTlA3MGVjQ001Y3poNVdJanNpX2hxOXlDUWJB?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUU5HdFlnLVpoUjg1bHlTNXQ3NHQ3TFBOMlkwd09KUlV0d2UwQXZNTlF1clhmTFdyWlJXRWROM0JuUE9fOFE3cjJPWmxVUC00ZTNjRTJZYm5HYlJJUE53VVF1eE1kYjk2MFZXTzUwaTh6N3poTk5fb0FJRlpuUmRRd2F3SUdjbWg0dUZpM2h4cTlHeE9zQ2c5d2V2dnlJaHFxNDhMZm9fQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0x6dG1fREZBOV9laXN3UnhXNDVKcWNDZjFvM3F4dThXU2VUeWZ5aXZpOGtFZnBqN2QtcXYzdFVLXzl6V0RuSHBkYkxDa3J2bGE3VUdQYjU4YlVTWWpRRlY4RVlFczNWNnRXYWtVZXhsTUVySzZjaU90S0RBTjl4b3pFSVg1My02cFBEZWI5anU5QTR5eWfSAZsBQVVfeXFMTlp5UFJSN0k4VjJ2RE85NE1WYzlOUWp6UnB0c1dLV1Uzdk5tN3RYZ255MTJqUFNacEdIVW5tSWxvN1NhYkctNS1wZ05TaDZUUV9VYk5WYnRXY3hfX0R1MnUwRDdpQmF2ODkzaHd4YUVJekJ1N0ctVjlPazRHQkVvNmRyc3BoVWgxb0lYeUlpZmhpbVgydkZud0pQMVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX3g4OTRTY3hiLXZYdDB6RFhRRkJ3ZmF1YjR6dlZmbnlaSkY4RGN3c1BXLTduX1N3Uk1jSnhzank0X2kyV3lVSTI4WGtrY0NaWTFDckZfUFFlVW9JWkpfOU5vZ3hDcE5Nc3paeGxYZ0tZRG9ScnpNb01ic2Y5SlFuSlZtb3pBZ21vM1FtU1NXWGJMQjltLWVYSTVSc0h3bHY1VlJrZ1k0Ukd2ZFFEdk8xTkc2MTF2SzRjeWdZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRG52WVRsOGdLVEtHVll5XzBETGYtaVdmSW9qb0h4ZXFhb2ZjTXNsQWhqUEFYZ2VOd0RpSGs3VW1zN0NKSC13Q0VqeXhZZi1XeVNhUFJvX25pZXFPNFZ2d0N5V0FYelpYbjMtX2NUSG5WM1phSnUyYmVVd1h6NUtnc2g0amhWUkR4akhnZGZvQWVOQXozY040YWc2R19EaWlGbnJMdk1BSTJhcXhaOWJRdnBzREY2RTVuM2Rj0gHHAUFVX3lxTE5OV3FwbTZWUWVLd2lDN2EzZmdDVU9CU3gwV3VlWjdOOUlDYkJaYTd5RlBBRXVsU212RmlBUzJkeWlWRF8zWnFzbC15b0xYZUFJZkN6S09COUI2cHhWMzVkVW8wZXg5WWxYdzR5NEthS2NWSUdELUo5Wkh6c1VmbEdQajgwWmh1RGNFbGFmYVZPVWpwSjlkVU5JS2pZUW1kckVRMm5GWWowV0U0OXFIUkc2QkRQbWVyYXRzQl9BQzkwaENOVTV6V2s?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/h7ZrTLkgZKbo4bHqtTWEE0vvFmR.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 13"
+ "last_post_hour": "2026-12-11 14"
 }
