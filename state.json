@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796410428.6470187,
-   "title": "Зак Снайдер снимет сериал-приквел «300 спартанцев» для Netflix",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767/",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ2JLc0VkLU4tc21UejIzYXl2bm5taUc5SHhoZFdJYlJWSjlKNTRiVDFvSG5GbFlmbTNaUkk2RUsxMHhKWWM1RVN0ZXRQbkN2UzlVMHZZZEhzTDFvX0EzZ2xXNGNBdjFIQlc3TTduXzl0R2hXRERITUJrRTU1WTlsMXFYTnRKakVfd19LQTZDcWU3TDhrMXRlMmE4Z2dBQkhTT3pjNUJreVo?oc=5",
-    "https://collider.com/zack-snyder-300-prequel-series-confirmed-netflix/",
-    "https://screenrant.com/zack-snyder-300-prequel-series-sparta-netflix-confirmed/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3xH7xNvVfD57QrIrQYuLspJT0ni.jpg"
-  },
-  {
    "ts": 1796411586.952182,
    "title": "«Одиссея» Кристофера Нолана побила рекорд премии Critics Choice Awards",
    "rubric": "Премии",
@@ -1442,7 +1429,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
+  },
+  {
+   "ts": 1797015633.9093118,
+   "title": "Тимоти Шаламе сыграет в детективе «Пять декабрей» Луки Гуаданьино",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
+    "https://screenrant.com/five-decembers-timothee-chalamet-luca-guadagnino-adaptation/",
+    "https://www.hollywoodreporter.com/movies/movie-news/timothee-chalamet-luca-guadagnino-five-decembers-1236773257/",
+    "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
   }
  ],
- "last_post_hour": "2026-12-11 20"
+ "last_post_hour": "2026-12-11 22"
 }
