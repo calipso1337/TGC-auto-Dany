@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796463843.105451,
-   "title": "«Жестокая ночь 2» стартовала в прокате с $950 тыс. на предпоказах",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZW5zOTBhcGd0aEJoazJFc1h0QTI4RkdFX3ZFOXgtRUl3NHpCa2E0Q3pSb2lOclBMd2JHTHJNd0xvNzkyTXFMWGhlWEM1ZEV5Vjd6eUctMHlrSk5SdmNLV0ZoX2pXUW9ydDVPbUFuNk5aVW1zc0FSaHd6YTBQU0V1V3NqZjBQakNGU2Y1c2xNRXF6RExWb20tbTRKZWNsNW52eUJwUkRXcnFrb3REX01wNDN4UXJac3p6Yi1pUDNfQmJHTG8zNzd6Mkk0cGZUZ3A1blAxUjFvQQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg"
-  },
-  {
    "ts": 1796467761.4521403,
    "title": "Prime Video выпустит реалити-шоу во вселенной Fallout",
    "rubric": "Сериалы",
@@ -1442,7 +1432,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
+  },
+  {
+   "ts": 1797070343.227016,
+   "title": "Надежда Михалкова снимет новую экранизацию «Анны Карениной»",
+   "rubric": "Россия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXg4LWVsRzQ4LVlzeVZzWUlWTGQwdThuRjVGRjBvb3RaZ0QyUnJYVFF4M0lYNndfUTlyOW1iMktBeVdGak1KZVRiTEFHMTNWSk5zdldiUDN5MnMtU3JLREhkbVdaRTlwN3NYa09YTTA4LVhqbGc1dzVwb2t6QXQzLTZqMElwWFJkOWNIVjRfYVNFNnYwM1lLV2JKQzQ5djhxLV80d3lORnBPdmxnaU51Zw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/iIZZAmgw3VnhpnB76ANi4K4H4Ak.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 12"
+ "last_post_hour": "2026-12-12 13"
 }
