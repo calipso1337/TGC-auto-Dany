@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796460187.4145694,
-   "title": "Warner Bros. отказалась от производства нового «Безумного Макса»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZVdCbW5sMnpOQVdYbFdkenZpYm1ZMXFQQk5sN3ZvSVpuQzk5eWJJZDNwLWM0ZGR0X01jQlNmXzh6a21iWGc1N2VWMERWSDdsOXJxMTUwMnpndWktWm9SWjhDdXdNMXg0ZzhvV005OFFteFJQVFNoMW9wOGNfQndEVmUzQ2xqN09nU1k1MTk3aVY?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/mWQg2INejtX1PCWRAN4vseadA6H.jpg"
-  },
-  {
    "ts": 1796463843.105451,
    "title": "«Жестокая ночь 2» стартовала в прокате с $950 тыс. на предпоказах",
    "rubric": "Касса",
@@ -1441,7 +1431,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg"
+  },
+  {
+   "ts": 1797066508.6918445,
+   "title": "«Мстители: Судный день» идут на рекорд предпродаж в Китае",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQ1pVSmhZRlB5Yk1yOHdtWFdHdUlvTm5Wb2lwTTlOMFE3ZGlFdGxmYnZzM2dHY29lc1lTRVVFMkJ2M3RlLXdHbEVlcnhNWHpaSXg2OXFqNE0zNHFaSzMwN29PdFVZM2s?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZWFVHODRXMGkwb00yYUc3VDJhaGNwRHg5RHRfcVNpX0JIQnVfMExTS01aUnF4V1BTZk5lUGtCVl9DRmYzdndvZ3RWVGNkS3VUNV8w?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 11"
+ "last_post_hour": "2026-12-12 12"
 }
