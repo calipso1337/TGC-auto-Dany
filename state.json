@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796445699.6141791,
-   "title": "Оливия Кук в трейлере религиозного хоррора «Визит»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-horrora-vizit-s-oliviey-kuk"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/wf71ctooNlVmiT8dxx0QmRAzyiX.jpg"
-  },
-  {
-   "ts": 1796449523.2854233,
-   "title": "Книгу Брэндона Сандерсона «Небесная» экранизируют",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/brandon-sanderson-skyward-sci-fi-adaptation-one-piece-tomorrow-studios/"
-   ],
-   "image": "article",
-   "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/brandon-sanderson.jpg"
-  },
-  {
    "ts": 1796453839.8368635,
    "title": "Кейн Парсонс получит $30 млн за сиквел «Закулисья реальности»",
    "rubric": "Индустрия",
@@ -1441,7 +1421,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg"
+  },
+  {
+   "ts": 1797055123.3050184,
+   "title": "Колин Фаррелл сыграет шефа полиции в сериале A24 и Prime Video",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.film.ru/news/kolin-farrell-v-novom-seriale"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 07"
+ "last_post_hour": "2026-12-12 08"
 }
