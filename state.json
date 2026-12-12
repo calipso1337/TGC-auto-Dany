@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796479932.578881,
-   "title": "Роберт Паттинсон и Дензел Вашингтон в триллере «Ограбление»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/the-take-denzel-washington-robert-pattinson-netflix-image/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9kBIW4o8xE137IE6XbLdnxXlgTn.jpg"
-  },
-  {
    "ts": 1796486061.3428798,
    "title": "Элайджа Вуд раскрыл первые детали сюжета новой части «Властелина колец»",
    "rubric": "Индустрия",
@@ -1431,7 +1421,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/1ziVavsdH03MHK3o1arOYXwsk9E.jpg"
+  },
+  {
+   "ts": 1797086635.9478824,
+   "title": "Сериал «Чёрные голуби» с Кирой Найтли продлили на третий сезон",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlV2YlhtWFFwRi1SZWxqTTdpOGRTbm55SzV2TFp2YjZMX3Y5U09mMHltOWFMMnBGRU5vdTR5c2lBcXJQaU1fdTNjdXlqdnI5Z09DZTkyNDFVc3BJcWVIYzBvMG5VdjRwdldSQmhvNmN5Zkh5ZFRDU1dUNEJ4MFhGeVlvenM4SnR5MV9mWERIWS1ic3Jlb05sMGVPTUpfMktvaGZvWDIzRURtTGRpdXZmUThacjdYSHBw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 16"
+ "last_post_hour": "2026-12-12 17"
 }
