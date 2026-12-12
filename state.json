@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796502064.7039654,
-   "title": "Кортни Кокс сыграет серийную убийцу Доротею Пуэнте в сериале Netflix",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.kinonews.ru/news_144489/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/z5Be3tfz2ssLKkFLWbwSiRRTKX8.jpg"
-  },
-  {
    "ts": 1796507069.738973,
    "title": "«Голодные игры» снова лидируют в прокате, а «Жестокая ночь 2» разочаровывает",
    "rubric": "Касса",
@@ -1455,7 +1445,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/qM3hkhRmqKVRVi1M9jd8sSEMjXf.jpg"
+  },
+  {
+   "ts": 1797109778.5374994,
+   "title": "Netflix запустит в разработку спин-офф сериала «Манифест»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/manifest-netflix-lost-meets-the-4400-sci-fi-spin-off/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/1SUorxlUuFx2kLP3NcLsyKHCtbP.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 23"
+ "last_post_hour": "2026-12-13 00"
 }
