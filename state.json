@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796476743.4003725,
-   "title": "Мадонна и Майкл Китон появятся во 2-м сезоне сериала «Киностудия»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNb05sWkE1WGM5ME9vY3J4RFZWRFBzNE9GTXJwY2JpZ1NqdlJLNzhxT3RITVZ6dGtNd2EyQXVGOGdPSXd1bmtXS1VxVEtzd2VoZkZxLXQtZlplMDlOUnVxcFpYX2NmeFY4ZGE3ZVRLaXlkdE91Tkp3dG9UN3QyWlBoc0VvekFWWk5TMUxjbG5Xbk5BVlktT3JsTURNeWE4UGRjMXFacGxranByQ09XZ1pzMTVsTENwLW1mWHpaOWFUTWVRQWwyNFh2WDlRRjBGRE1CMWlEX3VuZ3BBaDd6UlNhQTBBTmF0VXhyS2Q5dWlR?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/j4nrXoHEEHnEgMyoFXUSvXYALFh.jpg"
-  },
-  {
    "ts": 1796479932.578881,
    "title": "Роберт Паттинсон и Дензел Вашингтон в триллере «Ограбление»",
    "rubric": "Премьера",
@@ -1431,7 +1421,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
+  },
+  {
+   "ts": 1797082683.2325993,
+   "title": "Приквел «Пацанов» с Дженсеном Эклсом выйдет 3 марта 2027 года",
+   "rubric": "Премьера",
+   "urls": [
+    "https://collider.com/vought-rising-the-boys-spin-off-prime-video-release-date-march-2027/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/1ziVavsdH03MHK3o1arOYXwsk9E.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 15"
+ "last_post_hour": "2026-12-12 16"
 }
