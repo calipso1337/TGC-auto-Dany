@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796493139.5132744,
-   "title": "Дени Вильнёв думал перенести «Дюну 3» из-за новых «Мстителей»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/film/news/denis-villeneuve-dune-3-release-date-avengers-doomsday-1236966578/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/8SyOIiJhIzqX5frbD7m3i5K6a7U.jpg"
-  },
-  {
    "ts": 1796497274.4395835,
    "title": "Вин Дизель спродюсирует сериал по вселенной «Форсажа»",
    "rubric": "Сериалы",
@@ -1444,7 +1434,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg"
+  },
+  {
+   "ts": 1797101707.3938274,
+   "title": "Умер Эл Леонг — звезда «Крепкого орешка» и «Смертельного оружия»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/al-leong-dead-1237248926/",
+    "https://www.hollywoodreporter.com/movies/movie-news/al-leong-dead-die-hard-lethal-weapon-martial-artist-1236775363/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/zC01uEOvbdTQIg19LKVu5r2QKan.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 20"
+ "last_post_hour": "2026-12-12 21"
 }
