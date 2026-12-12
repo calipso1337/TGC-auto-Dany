@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796507069.738973,
-   "title": "«Голодные игры» снова лидируют в прокате, а «Жестокая ночь 2» разочаровывает",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yX3dlUURlTkU1ZU5jcUVkQ2xkNFhQcnozNXVJeURxZnNrbHg3ZGNsYjhPQlZfaEJlNUxXRzY4QXVsd1kyZ3g4N1ZYTHhNMFJhQmtNcnNlZlhyUUVnaG0yeW1FNVlIZVYzVXJ2WXlaVFo2ejVJUFh3SnBR0gF_QVVfeXFMUG9ZRkszb09RUEdPUFRfdkYtVVBKQXhFV2x4Ry1fVEI1SEVhNldoTllBaHZ6eVZJSWhVcVB3U1JaMzgwX3g4RHRzSzd4aExCRnJsUWVHNFNTcVJHZWV3WllXaEhXejk0eUtEQ09Hc3RhclQ5XzJpeEt0N1lXN19zZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXZNa2d4cVlPX0JaS2NWUkJORVFndFYtaFBRdGpOX2pwakpMT01OMVN5azZQc3dvR2hvYWJFM3JYS0lNejI0cHAxWGNSRmhjZlJEdVFTLWNGNlJEajBPUnY0SzVWY2N4cnIxNExlVHUwWXdDVFZub2M4LTcxcktVcHB6WTlmQWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVDAwc3ZHV2JlSXZnSml0eUktLW1qZmtFZnpBbDRpYnQ5M2twcWdvc0h0MXMxUUhzY2JERmtnbXVvWHdfbVpfYUVjSWpkUUF5b0o3VUVGWjlXUHYxTFZfSUdkYU16NWphSVhicnNGYWpNQjhWa1BpanQxOXBGdXZTdXJBQ0pUbzF2V2JjNjZ1b0J6ZDlQTWV0QkxrS0tmbzIzNDJxVUwtM3BIcDZ3NVJORmhBS2tXd01kR0NkYlJqQXo?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFFzMktyZGR1RDQ1bzBNY1NfV3NmbkxEZXFIanYyVE9pVE5GVWVoNWlTaGFVeFZnTkZVdk5uZEx1elR6UXcxNzFLQmRFbFlzWmxmbzVTRjl3MnN0b3RVU1M2TjMtWGlPckxMNWhSaF9MYmpnSDRoNlo3b0RLa2VJWWhNY25sbEJuU3FpUjBjVWpvdVpWTUxiSlhlSzVNX1k?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/hYwevWQFTbA7ZNbfTomd6bWpfBh.jpg"
-  },
-  {
    "ts": 1796511665.3502812,
    "title": "Вышел первый трейлер «Восхождения Воут» — приквела «Пацанов»",
    "rubric": "Трейлер",
@@ -1455,7 +1442,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/1SUorxlUuFx2kLP3NcLsyKHCtbP.jpg"
+  },
+  {
+   "ts": 1797115984.2693293,
+   "title": "Джо Карнахан написал сценарий «Плохих парней 5» с помощью ИИ",
+   "rubric": "Премьера",
+   "urls": [
+    "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
+    "https://screenrant.com/bad-boys-5-script-update-ai-joe-carnahan-explained/"
+   ],
+   "image": "article",
+   "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 00"
+ "last_post_hour": "2026-12-13 01"
 }
