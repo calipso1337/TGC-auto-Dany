@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796453839.8368635,
-   "title": "Кейн Парсонс получит $30 млн за сиквел «Закулисья реальности»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144476/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg"
-  },
-  {
-   "ts": 1796455128.3471365,
-   "title": "Сериал «Миллениум» экранизировал всю трилогию Стига Ларссона",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/prime-video-millennium-girl-with-the-dragon-tattoo-david-fincher-trilogy/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wXISN2mib6cG8KMUEc6BspgJN0o.jpg"
-  },
-  {
    "ts": 1796460187.4145694,
    "title": "Warner Bros. отказалась от производства нового «Безумного Макса»",
    "rubric": "Индустрия",
@@ -1441,7 +1421,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
+  },
+  {
+   "ts": 1797061982.4930885,
+   "title": "Трейлер ромкома «Не одни» с Тимоти Шаламе и Селеной Гомес",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/7JEzDw5ZLDW5kADISVae0D57Xau.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 09"
+ "last_post_hour": "2026-12-12 10"
 }
