@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796471454.2092211,
-   "title": "Четвертый сезон «Дома Дракона» обойдется HBO дороже предыдущих",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPXzZJaEtGaVFIWk8zQlBQdFVvNFk5enFBbjE4OG1RWEtyRmUyQk11MGxNM2piZHBmYkdJSEsySE1pYjFldnhkcGJSSDhVUWN5aGdJMl9EazZaMUtKNV9VRGRVREpsZW5acFZFSXJFbnRaNnpOeDRRZ2tNa3VPMHNJVW93Rmk3c3V5Y1JBMmFSTDloeHc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/577eXC8wFQT0eUrJcgznSiFPRmk.jpg"
-  },
-  {
-   "ts": 1796474324.6575274,
-   "title": "По визуальной новелле «Зайчик» снимут хоррор-аниме для «Иви»",
-   "rubric": "Россия",
-   "urls": [
-    "https://www.mirf.ru/news/po-zaichiku-snimut-horror-anime",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQzdGdTVCWkg2b0RKRlFwcHNyTG1aSXF4d2NlcENfX2hRdDVjLUR0LUdfYjQ2aWMwVXBDakMyOVZlblZYa1k2cDF4TXlvYjBBYjFhNFdHUDNCdVJxWThZLUMtQ2Fmc1QzbnhGUzBkNGl2TEp5RFlPckw5UlVGVFJSUnhDNlhoQ0RScDdscW9wOFM3THpBc1RXTFhMSVMtTHRDbjhQT0E2RDBrTGcxLVlrTkZEQUlOYjFfRFNtazlkS3EtN3E5d0RR?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1796476743.4003725,
    "title": "Мадонна и Майкл Китон появятся во 2-м сезоне сериала «Киностудия»",
    "rubric": "Кастинг",
@@ -1442,7 +1421,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/8ETWSVaRiNGst4LUNZHiQ9J2bJV.jpg"
+  },
+  {
+   "ts": 1797079628.9090579,
+   "title": "«Рассвет на жатве» готов обойти вторую «Сойку-пересмешницу» в США",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cjdkaGg0bTFRbzVUellzVGlmZktHVHpvel9ka2pHZHhpNkIzU3d0THY5dUktaVBtdGdISFdNTlVVUnhuWDhDU1JCbU1QS0dYc25kemFlekxVT3YwV0RfV2daZGRqNVU?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 14"
+ "last_post_hour": "2026-12-12 15"
 }
