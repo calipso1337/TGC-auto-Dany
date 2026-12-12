@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796497274.4395835,
-   "title": "Вин Дизель спродюсирует сериал по вселенной «Форсажа»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVjFaRll5cmVDakp3OXo3SVRDa29hckVSQjc1TkM4dFJEaHVTYXRWbXVzMXlFZUlZY1gzZDV0RzA5YkVfSEJPek1OYTd2andSQmVxd0tUVXhVeHRkRVgtZl9HekM3bXpXaWwxZmNZY0JOUFBjX1JMejFmVkRzb0JFcGVvdzBTQ196SW9iRzBLOA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9aWSpBqMrlrr8yaydSEgNJjIruG.jpg"
-  },
-  {
    "ts": 1796502064.7039654,
    "title": "Кортни Кокс сыграет серийную убийцу Доротею Пуэнте в сериале Netflix",
    "rubric": "Кастинг",
@@ -1445,7 +1435,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/zC01uEOvbdTQIg19LKVu5r2QKan.jpg"
+  },
+  {
+   "ts": 1797104130.8299115,
+   "title": "Новый «Терминатор» может завершить оригинальную трилогию",
+   "rubric": "Слухи",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWZKTTRJQlF5T0tOY0VyOXZ5cUd0X1UwTUlmWlYySWtTNHNxZ2poR0g4aThFTTNlZlBzRnlDWjlOTFpJYkllWThvY0dmTzRZb2ZObFFud296LVBSeU9OZFZDWV9FWjNOeHRpZW9qYXVxdXFpRzJLYnZPVjZUdjg1d0c5TE5WVUcxc1VRMEtob0ZwTWFsUHlHdE5hUDQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/6nbPNXe6bQ77sYoFAPGDDTwtcGd.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 21"
+ "last_post_hour": "2026-12-12 22"
 }
