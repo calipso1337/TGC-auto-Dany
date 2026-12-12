@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796422792.7291772,
-   "title": "Сильвестр Сталлоне получит премию имени Сесиля Б. ДеMилля",
-   "rubric": "Премии",
-   "urls": [
-    "https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/",
-    "https://www.hollywoodreporter.com/movies/movie-news/golden-globes-sylvester-stallone-cecil-b-demille-award-1236769700/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/gn3pDWthJqR0VDYGViGD3048og7.jpg"
-  },
-  {
-   "ts": 1796440690.8605816,
-   "title": "Кейн Парсонс может заработать до $60 млн на сделках с A24",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/backrooms-2-kane-parsons-a24-deals-1237241093/",
-    "https://www.film.ru/news/gonorar-za-sikvel-zakulisya-realnosti"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/l4hXiK0NI84l328p6V3DEvDtgFE.jpg"
-  },
-  {
    "ts": 1796445699.6141791,
    "title": "Оливия Кук в трейлере религиозного хоррора «Визит»",
    "rubric": "Трейлер",
@@ -1443,7 +1421,17 @@
    ],
    "image": "article",
    "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Patrick-Wilson-and-James-Wan-Split-Getty-H-2026.jpg"
+  },
+  {
+   "ts": 1797047175.5425828,
+   "title": "Голливудская мелодрама «Деннис» с Юрой Борисовым вошла в программу «Сандэнса»",
+   "rubric": "Фестивали",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC03T0hKLTNBb1BLZHhOT2tKejNNc0ZtOVN5T2NqaFlzUGRsMGJmSXZ0RzR0U3BVYUNOanRqYXhHN1ltZ2UyXy1CYVpIWFhUNWgxSXh6UHNxNS1tSHRGeUpVYk1LbUJURXlHX0Jad0E0NWlkNGRXVmp1b2xxRVNpMHBkOWJfM0VUcVNKckJFdjd6M2FrWDRZbURYVDQ3UDlmelUyc0FNb3JwX3ZwV2ZibHE5MTd0R0FJWUxfanhrQUF1LUU?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/3qoOc2BqxhLJftssIWH7UpC8JLN.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 01"
+ "last_post_hour": "2026-12-12 06"
 }
