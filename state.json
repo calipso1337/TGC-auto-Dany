@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796488564.6052337,
-   "title": "Эмма Д’Арси сыграет с Зендеей в новом сайфае Алекса Гарленда",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5qaFNidmlWbGU0OE11ckx3b2ZrbWltSWpfalJPOGJyV0hPRkM3clJpd1RXamdaS3Rjc0d6RkpsTDR3Mk9VVGpMUUdEX0lTeS1XVDZBZFdqQ3JYZUdBYldNX2lwaw?oc=5",
-    "https://collider.com/emma-darcy-zendaya-alex-garland-sci-fi-movie-update/"
-   ],
-   "image": "article",
-   "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emma-darcy-exclusive.jpg"
-  },
-  {
    "ts": 1796493139.5132744,
    "title": "Дени Вильнёв думал перенести «Дюну 3» из-за новых «Мстителей»",
    "rubric": "Премьера",
@@ -1441,7 +1430,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/4guO74SMutkaozyYFMvctFPf2jm.jpg"
+  },
+  {
+   "ts": 1797095400.039482,
+   "title": "«Zero A.D.: Рождение Христа» впервые вывела Angel Studios на 1-е место в США",
+   "rubric": "Касса",
+   "urls": [
+    "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
+    "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0ZNM3dyRkNlZlhOYlRvVWJ0RTd0MjFyVFplMlUxS3FJcm5SV3BEZnlWcXhyRE9pT2ZlNDlJaC0zUWRqS2ozSk4tcGl2WjJuWGdmd0UtbGxLc2pCNXJCdXoxSFBwek04Y29sbUg2UUp0WnZsNS0zM0ZPS1p5R1JuT2tFUXdXcTJyRlVveXJERHEwS2xfQ2ZobkgyeXBHMTJrbzk3ZnF5MzRUUzQ?oc=5",
+    "https://screenrant.com/jim-caviezel-zero-ad-the-birth-of-christ-box-office-opening-weekend-domestic-result/",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNWF3UFJNYmVvRXRpRXlSXzc4SUtvWlJubktxdEdqT3plQzdDbjhkNzZJTU1Ob05ieEJQczIxR1pqM3BlQV9pYVhDMEhOMkdzY08wajMwUmpxV3dPNTdjWEU1N3FCZjRPTGx1eUM1eUMxaFd6WWk3Ylk2MzRsQQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 19"
+ "last_post_hour": "2026-12-12 20"
 }
