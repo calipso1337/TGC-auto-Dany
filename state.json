@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796467761.4521403,
-   "title": "Prime Video выпустит реалити-шоу во вселенной Fallout",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/fallout-shelter-the-experiment-release-date-january-2027/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
-  },
-  {
    "ts": 1796471454.2092211,
    "title": "Четвертый сезон «Дома Дракона» обойдется HBO дороже предыдущих",
    "rubric": "Индустрия",
@@ -1442,7 +1432,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/iIZZAmgw3VnhpnB76ANi4K4H4Ak.jpg"
+  },
+  {
+   "ts": 1797074665.5630252,
+   "title": "Первые серии «Гарри Поттера» от HBO будут длиннее часа",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IaVFZTmpsRUE0S21GU25PVFRmenl6RzZsaW1MLVJEc2ZzWlo3aC16WHhQSGtnVUxaTloycUJGNzlCalN6eDloajFnazFxVTBqWGNVNkhydFM3aTRKUUljYW1jQ3hzOHhfMGQ2U2MtdkFjdWpfRTd4Umd4UQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/8ETWSVaRiNGst4LUNZHiQ9J2bJV.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 13"
+ "last_post_hour": "2026-12-12 14"
 }
