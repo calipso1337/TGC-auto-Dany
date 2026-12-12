@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796486061.3428798,
-   "title": "Элайджа Вуд раскрыл первые детали сюжета новой части «Властелина колец»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/the-lord-of-the-rings-the-hunt-for-gollum-plot-details-elijah-wood/",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaE5sMTA4Y0tJNXhfMjBqNDdsWVR4bGtvTWVRc2tUMjhsZTVuUkllekN3Z093Qjc5a2NQQmFsVzFLSkhQRzBIMlR2N01IMDZyNXgyVDNYaDFlQm92ZXlYWm1aZlNzdVdxT3dEbEVXakxmTlpESU90QUp6VXM4b0UtaWlNTXplUUNKRmJkTzE3ZmRxVlk4WmtjTjdkYw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/dZIj0MxV54VLf39RaD4xjzjjLOY.jpg"
-  },
-  {
    "ts": 1796488564.6052337,
    "title": "Эмма Д’Арси сыграет с Зендеей в новом сайфае Алекса Гарленда",
    "rubric": "Кастинг",
@@ -1441,7 +1430,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
+  },
+  {
+   "ts": 1797091676.674644,
+   "title": "Рубен Эстлунд раскритиковал современные гендерные клише в кино",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHpyU3I2MFQ3c2t4RmdMM09Cd0tldVZQTEpYODgtS0RVTF9NZkdicFFxaGxBX29LSnVfMTZnQXRMaWFpWUdZd3RmVXBERDh3NzJFdzREcjBidUxkWFhBTFRrVll2QWFXck1HeTNNeUV1WDFyWERxczlZNFB3SzZaWTQyYlBONTRFd1dsMDA2eVo3ZE92Y2NMNUJGNElsMUFtWDJUTHNnRQ?oc=5",
+    "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/4guO74SMutkaozyYFMvctFPf2jm.jpg"
   }
  ],
- "last_post_hour": "2026-12-12 18"
+ "last_post_hour": "2026-12-12 19"
 }
