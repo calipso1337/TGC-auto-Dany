@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796579178.0628033,
-   "title": "Apple TV готовит сериал «Нейромант» по роману Уильяма Гибсона",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/neuromancer-apple-tv-sci-fi-cyberpunk-blade-runner/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/spJlfBUUFHaaJCpTSYEpf8wx79p.jpg"
-  },
-  {
    "ts": 1796580641.0772364,
    "title": "Ассоциация кинокритиков Лос-Анджелеса объявила победителей 2026 года",
    "rubric": "Премии",
@@ -1438,7 +1428,19 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1797184469.3410058,
+   "title": "Умер Ли Мэйджорс — звезда сериала «Человек на шесть миллионов долларов»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/",
+    "https://www.slashfilm.com/2344512/lee-majors-the-six-million-dollar-man-tv-star-dead-obituary/",
+    "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/ylu6EnPkQM2Q9xzBzjUCPrfeh1M.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 19"
+ "last_post_hour": "2026-12-13 20"
 }
