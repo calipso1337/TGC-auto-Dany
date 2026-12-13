@@ -1438,7 +1438,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg"
+  },
+  {
+   "ts": 1797138495.7772255,
+   "title": "Beyond Fest вводит запрет на фильмы с использованием ИИ",
+   "rubric": "Фестивали",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9XVlBnZkZpQ1ItZUhpN2FpMmtrbl9TSXZudnJRb01MX05yN1oyYzE1dnJpNHFaQzRyOE9MVklyVU52Snc?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-13 07"
+ "last_post_hour": "2026-12-13 08"
 }
