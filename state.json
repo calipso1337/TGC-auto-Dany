@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796529293.8309824,
-   "title": "Сиквел «Дома у дороги» с Джейком Джилленхолом выйдет 31 марта 2027 года",
-   "rubric": "Премьера",
-   "urls": [
-    "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/",
-    "https://www.hollywoodreporter.com/movies/movie-news/road-house-2-jake-gyllenhaal-sequel-release-date-trailer-1236770128/",
-    "https://variety.com/2026/film/news/road-house-2-release-date-jake-gyllenhaal-1236966411/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/62ztGxxh7LPkQqOkMUgHUK4T0k8.jpg"
-  },
-  {
-   "ts": 1796530523.2317262,
-   "title": "Себастиан Стэн назвал «Бэтмена 2» самой сложной работой в карьере",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/sebastian-stan-batman-2-the-hardest-job-1236966713/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg"
-  },
-  {
    "ts": 1796534508.8439775,
    "title": "Сэмюэл Л. Джексон и Сильвестр Сталлоне в сериале «Король Фриско»",
    "rubric": "Сериалы",
@@ -1450,7 +1428,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg"
+  },
+  {
+   "ts": 1797136883.9051616,
+   "title": "Второй сезон «Дня Шакала» с Эдди Редмэйном выйдет в марте 2027 года",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/the-day-of-the-jackal-season-2-release-date-peacock-march-2027/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 06"
+ "last_post_hour": "2026-12-13 07"
 }
