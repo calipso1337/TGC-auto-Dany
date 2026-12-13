@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796538952.8037462,
-   "title": "Кейт Хадсон намекнула на сиквел фильма Как отделаться от парня за 10 дней",
-   "rubric": "Слухи",
-   "urls": [
-    "https://deadline.com/2026/12/kate-hudson-how-to-lose-a-guy-in-10-days-sequel-cooking-1237241763/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/cdYj6HFpKp5NTmLiHHbNEGSmDT4.jpg"
-  },
-  {
-   "ts": 1796542067.8550823,
-   "title": "Сценарист «Оно: Добро пожаловать в Дерри» напишет новых «Трансформеров»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajVEN2F3QWhCYVlvc2tKeUtLZnBkeFJGaDc3eG95NGxYdkpFNlFVQ1ZEMU52aTlhUzBjNVM2aGktUnB3LWpLQmZfYXEzOVZUZURabWxWUDFnSHNpUkFQc1dWNUtBcy1DZ19CTTZBRFlqU214cDFOTm9RYW5fMjhMNGtUUDhzdXMtek9vaXQ4a2N5ejM5T0RkVm83WVgxMGktcUJDX1FSU2Z5aXRuUWlv?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg"
-  },
-  {
    "ts": 1796545394.9009864,
    "title": "Пятый сезон «Ричера» выйдет в 2027 году, а Ричсон уже готовится к шестому",
    "rubric": "Сериалы",
@@ -1448,7 +1428,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg"
+  },
+  {
+   "ts": 1797148470.3483832,
+   "title": "Ник Фрост обещает больше сцен с Хагридом в новом «Гарри Поттере»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjB3RjAxYldvTThfRXBaT2Q0TV9ZUHEzVHNqb0ZqdWtEdnBkRmVsQ2YwWVpEY2Z1dno0SVVkcmpGdGRBd2dXY3hjU3BZZEw1OGNWNUJXU3FtNlZla2Jic2VfeURJNmtrV09pd3pZYTJITHEyTEpfQ1J5MUY0dDVrMXlyUGdjbjRvLXpnTGhyOTkwVV9hd3l4bFhSOXlTVW5kaFRma3dYaXRjbGVMTlBEd2tyNURMb0ZrR2hWSw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 09"
+ "last_post_hour": "2026-12-13 10"
 }
