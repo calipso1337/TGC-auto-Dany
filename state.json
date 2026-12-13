@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796584057.489373,
-   "title": "Том Хиддлстон озвучит «Бесконечную историю»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/tom-hiddleston-the-neverending-story-new-adaptation-2027/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/mclHxMm8aPlCPKptP67257F5GPo.jpg"
-  },
-  {
    "ts": 1796588576.8315382,
    "title": "«Мстители: Судный день» собрали 100 млн юаней на предпродажах в Китае",
    "rubric": "Касса",
@@ -1444,7 +1434,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
+  },
+  {
+   "ts": 1797191397.1019928,
+   "title": "Завершились съёмки 5 сезона сериала «Джек Ричер» с Аланом Ричсоном",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2hSRTMwVGpBLWZiTTZKVll5enlhQVJHX1A1WWcxTTlpRERTcXJPckhsQk5QV3NMSk9XSHl1Q2ljM3VXZ2VZNUswV29BRlBwVi0xQXdJOVFuVVBOR0ZEdW1lakFrVDR2ZVlaemRicEVOTmhNbTRHYmwwNW1lZENIWFJHOW4xSUZfODFmNzR4NGpiV2FDZmYw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 21"
+ "last_post_hour": "2026-12-13 22"
 }
