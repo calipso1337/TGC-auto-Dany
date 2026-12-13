@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796561852.914903,
-   "title": "Ханс Циммер чуть не отказался от третьей «Дюны» из-за нехватки идей",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144496/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg"
-  },
-  {
    "ts": 1796565467.2250435,
    "title": "Звезды на берлинской премьере фильма «Дюна: Часть третья»",
    "rubric": "Премьера",
@@ -1450,7 +1440,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/nrO54AzrxiNgCjBUOSz6ebyxDZY.jpg"
+  },
+  {
+   "ts": 1797168973.4563131,
+   "title": "Звезда «Амели» Одри Тоту работает над полнометражным мультфильмом",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/d1HVrV8zXy1FJVptmOCkHWG8Jf2.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 15"
+ "last_post_hour": "2026-12-13 16"
 }
