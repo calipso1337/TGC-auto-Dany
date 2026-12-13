@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796511665.3502812,
-   "title": "Вышел первый трейлер «Восхождения Воут» — приквела «Пацанов»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/",
-    "https://www.slashfilm.com/2337141/vought-rising-trailer-the-boys-spin-off-series/",
-    "https://screenrant.com/vought-rising-trailer-release-date-prime-video/",
-    "https://collider.com/jensen-ackles-vought-rising-trailer-prime-video-release-date-march-2027/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/bebbxas9NmFLnJ16lA7yvxN1dxS.jpg"
-  },
-  {
    "ts": 1796529293.8309824,
    "title": "Сиквел «Дома у дороги» с Джейком Джилленхолом выйдет 31 марта 2027 года",
    "rubric": "Премьера",
@@ -1453,7 +1440,17 @@
    ],
    "image": "article",
    "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg"
+  },
+  {
+   "ts": 1797133261.385988,
+   "title": "«Престиж» Кристофера Нолана вернут в кинотеатры в новом формате",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXBjc2VWVkU0MFJFRnYyRUFNNGZlMG9VSEkxS3BRenhDTGdReV9MaUZId0RKWkNxRmNCXy16cXpOVDB4emZCdlBhWXl5VmUxVzg1SnNXQmkyTkd3NTN3M2JnTVFCTzc0T1d1M3hhc090cVJTQmhwNFBzRGpNOG1JYVNFWlJKNGRua0FVV3VPVkUyY0swWEVXOGZzMktlZkkzSzQ5aXVGNVNBOWgyQm8wZFI4a2I0RU05WDJjN3QxaUZMN3dH0gHKAUFVX3lxTFBaZWJTUkljdzZIUi1mcjI1SW1MOFJveTY1YWlRa0hxdDNqalV3eWkySlN2SzU2QVl1dkh6QWJlWjgxQnJmUUFXaGFJOTVJYVJ2YU9vVUlFZEkxYU9QT2dXdWNKc3BjWGpfYWNPSnlhMHpUc2ZZWmZESE5PRENheEcwSFNVak9LVmExallPUUJUd1A2TXVOLURhdmdDeGRGWWZrYnBFaXlvZWtYMjhUaXRsUG5NOW1GdGRoS3JPWS1KZGRPN0JyajhzLXc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 01"
+ "last_post_hour": "2026-12-13 06"
 }
