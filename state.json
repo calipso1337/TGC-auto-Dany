@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796588576.8315382,
-   "title": "«Мстители: Судный день» собрали 100 млн юаней на предпродажах в Китае",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxORTBIUmtYQnZHQVVfdU50M2N2RUNzNVlCc2RfLWFubjd2N0tDczJ2MEhaZWpGLTFnNlNtOE82YTlzaldnaG01dVpjNHJNQnZ2MnJaTmxWdFVuZUhHeDVrWmlKOFZ5OGxCMlJPZ1p1bEhJZFV4SFhEdl9ReWhQNDVtMWN6YXh3RWxNUlhQdXNxZkUyVWc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
-  },
-  {
    "ts": 1796594300.3741832,
    "title": "Дэвид Коренсвет высказался о будущем Супермена после ухода Джеймса Ганна",
    "rubric": "Индустрия",
@@ -1444,7 +1434,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
+  },
+  {
+   "ts": 1797194371.8125594,
+   "title": "Спустя 21 год: завершились съёмки сиквела комедии «Привет семье!»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
+    "https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
+    "https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/"
+   ],
+   "image": "article",
+   "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Families-Stone.png"
   }
  ],
- "last_post_hour": "2026-12-13 22"
+ "last_post_hour": "2026-12-13 23"
 }
