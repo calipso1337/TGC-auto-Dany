@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796580641.0772364,
-   "title": "Ассоциация кинокритиков Лос-Анджелеса объявила победителей 2026 года",
-   "rubric": "Премии",
-   "urls": [
-    "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/",
-    "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg"
-  },
-  {
    "ts": 1796584057.489373,
    "title": "Том Хиддлстон озвучит «Бесконечную историю»",
    "rubric": "Кастинг",
@@ -1440,7 +1429,22 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/ylu6EnPkQM2Q9xzBzjUCPrfeh1M.jpg"
+  },
+  {
+   "ts": 1797187416.25041,
+   "title": "Universal первее всех собрала $2 млрд в прокате США за 2026 год",
+   "rubric": "Касса",
+   "urls": [
+    "https://www.film.ru/news/universal-sobrala-2-mlrd-v-prokate-v-2026-godu",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGNJaDZaZDRQMUdjdU1NWTNscG9uNVZYQ1lJTi10TW5KLWNxUElHU0Z5aEI3bXhhdkVNOGgtWnZ4Q2NKWndQM2ZwU1lrU1V6bXd3VV9QNk1vMEZXTTBwclpJZjM2UE9yQzdOT3RyRklqdkV6RGZKZFJDTFJkSnpfdnRIQmRuNExRdGFqT0dla0VjdkZBN05Pb2d2cDFmQjVyTHBnQzNQVE5aRDJtakNGdlh6Ry13THJtXzhSWk1ibDZlS0w1?oc=5",
+    "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG94MTdMZm5WVkdyU19NUVpkczdtOUZkdm9KYU5jSTQxalAwZWxJMU5kbGtnd1J5UURoeDN5ZFRySDJSM2gxUWFVNDVrQnR5VmJuQWZpeXM3UE5hM0JSYUJCZ3I5eFA3S1BLNTV3X1VMRC1iRU1xOUphZHZuYy1BUW1qaEs3Vm8wMk1VM2J6TWQ5VU52WXAwX3JUaW9QNG5DRlV4LXpqX2hmd21kNFJQbHdxaWlQMHdlT3Nn?oc=5",
+    "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
+    "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 20"
+ "last_post_hour": "2026-12-13 21"
 }
