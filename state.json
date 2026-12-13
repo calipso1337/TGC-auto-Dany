@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796545394.9009864,
-   "title": "Пятый сезон «Ричера» выйдет в 2027 году, а Ричсон уже готовится к шестому",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaUNzVXoxSHViVFRXcGZGVk5TZXdXLTc0QjRRWURvbzVXdERVdG15ek1rX2RzS1ZVMnNIaG8teDF2MEl5Y3c5eG1xRElMcDhRNi0xWUJ6WWJlWm9laGtvcS1KTHQzWm13ZjBjZGV5VG1jNEtTZksxQmp0Mk5xMHVzT0liS0ZFZEJrNjFkU01lMGIwM2s1QW5nTWlwY1hVS0pZSERocTAxM20zRXRRcElBWi1wNHNLZTBoMWhn?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
-  },
-  {
    "ts": 1796551031.1373298,
    "title": "Появились кадры из второго сезона сериала «Асока»",
    "rubric": "Сериалы",
@@ -1438,7 +1428,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg"
+  },
+  {
+   "ts": 1797150916.145897,
+   "title": "Мик Джаггер в женском платье и Роберт Де Ниро устроили шоу на SNL",
+   "rubric": "Премьера",
+   "urls": [
+    "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
+    "https://deadline.com/2026/12/robert-de-niro-goes-method-taxi-driver-snl-opening-monologue-1237249026/",
+    "https://deadline.com/2026/12/snl-aziz-ansari-colin-jost-reunion-cold-open-robert-de-niro-1237249022/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
   }
  ],
- "last_post_hour": "2026-12-13 10"
+ "last_post_hour": "2026-12-13 11"
 }
