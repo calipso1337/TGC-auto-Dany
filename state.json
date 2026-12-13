@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796571280.8522408,
-   "title": "Названа дата выхода финального сезона сериала «Шершни»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYWc3RDc2enpDOHRDSHdQM3ZYMWxPZDFaVk5TU296R3VzQmVCZjhTLU5WWWo0bk4yeGZpbmNDN0FtY0hBWUxja1B1akNXY1ZpV0M5ck04T2RlUE1tQjdwN21ubFhQMDRLbXd4TWYxVEJJc3hXeks0Ylh2OUVYcmotTzNPejBqZmFwZFhxQUN1d0g?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OUVhPUk5odTJwQk9UXzdyUGpWOWMyaGhVVmRfNE1VLVZKejg2cmJzcENRZmRNMG1IY0FkUTdVNHFSblZJR0ctbEtJazkzV0RITjFqbXk3ZnJyNWs?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg"
-  },
-  {
-   "ts": 1796573657.4545865,
-   "title": "Николь Кидман и Сандра Буллок представили «Практическую магию 2»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONWxjenNCeFdEQ25IdWpBM2xNd2ZvdktCS1U4UlZ2clZZbU5qdjNHOGxUNG9DczlsSkVweFNObkhDX2toRUszZmVYTkJ3d0F6U2V1dlNJTVJoM1ZmVnBNbTZjS1RjdTJ1NEhhaFMyMHV0SWwzX3VtWERPWWRXZnZwVmoybkJZUHYyNnMwSFZRZFZjTjBfMTJsbXo4am15RXZpdEdIUFNqOUFFeGdSZFNkMUkyclRrR09VTnJj?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg"
-  },
-  {
    "ts": 1796579178.0628033,
    "title": "Apple TV готовит сериал «Нейромант» по роману Уильяма Гибсона",
    "rubric": "Сериалы",
@@ -1449,7 +1428,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
+  },
+  {
+   "ts": 1797179627.587951,
+   "title": "Трейлер 2-го сезона сериала «Манюня: Детство Ба»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUFudmcyaUx5TTZDZ0NBamNXTUJuaFktNmF0LWQ2MVFYX3N6NWFjNjRvTHNIcTl4N3Y1X0NYNUloeFE3N0lCWnVCOWZZUFhjaHpiN3dZZ0RYbjk1SF9fNzdabl9VS0E2TWlzWGlJY2JBanpQZDRncktEX090VmtyaHVXWnUxdmFkOEZ5SmVqQWxBdkJLdmlJYlJkbGdNZUhHRm9HRnpVOVBiNERKQ0hOWU1qU3F0V3lKeG0tNzZ3?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-13 18"
+ "last_post_hour": "2026-12-13 19"
 }
