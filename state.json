@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796672637.9539313,
-   "title": "Зак Эфрон и Мишель Рэндольф сыграют в ромкоме «Зимние игры»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/12HFh8uAeE59l3N1Ms2RDVnu0kc.jpg"
-  },
-  {
    "ts": 1796674375.8721135,
    "title": "Студия A24 привлекла $400 млн и получила оценку в $5 млрд",
    "rubric": "Индустрия",
@@ -1476,7 +1466,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg"
+  },
+  {
+   "ts": 1797278223.4346654,
+   "title": "Гор Вербински снимет перезапуск «Святого» для Paramount",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130/",
+    "https://screenrant.com/the-saint-reboot-paramount-director-gore-verbinski-update/",
+    "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/oPUA0nsrakgXUnMx1O2LQveCtOU.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 21"
+ "last_post_hour": "2026-12-14 22"
 }
