@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796620994.8912358,
-   "title": "Новый фильм Мартина Макдоны «Дикая лошадь» выходит в цифре",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.film.ru/news/dikaya-loshad-makdony-v-seti",
-    "https://collider.com/sam-rockwell-john-malkovich-wild-horse-nine-removed-from-1500-theaters-box-office/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3uLA0ujne91bkzFStZICCYeqhnt.jpg"
-  },
-  {
    "ts": 1796624108.1287022,
    "title": "Warner Bros. показала худший результат в прокате США с 1998 года",
    "rubric": "Касса",
@@ -1445,7 +1434,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
+  },
+  {
+   "ts": 1797226833.6084805,
+   "title": "Съемки пятого сезона хоррор-сериала «Извне» завершены",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXprUHJTdGNYeVJWUW5hUVc4MGVJa3FLbmlLTWFKX0RUZ0IwMjVmWURoVnliYXM0dmNBRGJvSmZ2TktIUzd3a2ZkdjR3YXVNNTJnR1ZkTlcwZjRMejd6c1FKZzFtWXVTdTVZQkY5OVlPek1URWdoYWI3WW5KZ1VnQzVXay1MM0ZMT200Rk44X0N5NGktdFZQYWZPTFVSM0dLbDROdmM4aVZnUVNKOEZVM0o2NTNQNDlfV3ZlZUdYYV9hb242RHFlU0RJWjg1eHk5RUlIZDdPcw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/tS8PQabvc5jVTOYPyOQgOiotIK0.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 07"
+ "last_post_hour": "2026-12-14 08"
 }
