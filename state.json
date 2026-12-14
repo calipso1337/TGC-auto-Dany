@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796678078.457202,
-   "title": "В тизере «Годзилла и Конг: Супернова» показали Космического Годзиллу",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1L7TfYoMwHofsYv796kiEvh1aHv.jpg"
-  },
-  {
    "ts": 1796682800.955246,
    "title": "Дэвид Харбор сыграет в фильме «Всё кроме призраков»",
    "rubric": "Кастинг",
@@ -1481,7 +1471,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ao0IpXqBzNafwcWAZwhJeLbit3p.jpg"
+  },
+  {
+   "ts": 1797284793.4727798,
+   "title": "Канал AMC закрывает сериал «Ходячие мертвецы: Мертвый город»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/the-walking-dead-negan-solo-spinoff-jeffrey-dean-morgan-western/",
+    "https://collider.com/the-walking-dead-dead-city-cancelled-season-4-amc/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 23"
+ "last_post_hour": "2026-12-15 00"
 }
