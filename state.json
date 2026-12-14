@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796674375.8721135,
-   "title": "Студия A24 привлекла $400 млн и получила оценку в $5 млрд",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNE1NZzExT2cxQVRsbWFMRjloeDhzTWVGTEcxeXpsWEJkaUt6WFkwTW5nSTJEMUh5bFgwdE00NHp6eEZrMTY1SlMxTEVIMnV0SHZ2SGZ3QVBSYkpTYkxjZU9tSG5hRWl1cW42Nzcxc25xTk5xRVUzdHF0UFg2cV9FbkxzcmRqMG9XUG5XYWF1dk9hekxuVGdoQ00xRjVaZnlqUVA4Q2xyOERobmF1S3phXw?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1796678078.457202,
    "title": "В тизере «Годзилла и Конг: Супернова» показали Космического Годзиллу",
    "rubric": "Трейлер",
@@ -1478,7 +1468,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/oPUA0nsrakgXUnMx1O2LQveCtOU.jpg"
+  },
+  {
+   "ts": 1797281759.6210794,
+   "title": "Игровой «Как приручить дракона 2» выйдет раньше срока",
+   "rubric": "Премьера",
+   "urls": [
+    "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDBzZDJUY3ZoX1o5UUhIR3RIcHUzVmlJU0FySFA3Tzd3cWVZU3F6cTZKUDFXU0twellWbXhka0I5eWRuRUNqb0xqdC1uTkw4eDhrM3dOa1pmTXhicl9UMGR3c25VZW42R2VOM1VPd0VnWHJXcmVONkZkeGlRS05yb3NnRkFSUlFIVWE4eQ?oc=5",
+    "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
+    "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ao0IpXqBzNafwcWAZwhJeLbit3p.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 22"
+ "last_post_hour": "2026-12-14 23"
 }
