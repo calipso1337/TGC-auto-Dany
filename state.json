@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796682800.955246,
-   "title": "Дэвид Харбор сыграет в фильме «Всё кроме призраков»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984/",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Y21pVTFTNDE4TEJqejNGLThGVVVxRzFaZ0VuMWVkekJ4NXhMSldTdUEwNTk2a25XcXlEQnE0UV9iTVJKdUxjd3BkdHZkLTV2dDZ3dVlER2lEVVhGNkJzbVMyUXVCdw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/6fgiG1e8zu7FHG7Wckp8I8syDtC.jpg"
-  },
-  {
    "ts": 1796700198.8765986,
    "title": "Речь Тора в фильме «Мстители: Судный день» написали за день до съемок",
    "rubric": "Индустрия",
@@ -1482,7 +1471,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg"
+  },
+  {
+   "ts": 1797287625.02355,
+   "title": "Алекс Куртцман покидает CBS Studios после 15 лет работы",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://collider.com/star-trek-alex-kurtzman-leaving-cbs-studios-paramount-plus-future/",
+    "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/uDZxuaV19OYMhN7vuuVg1bSlqUM.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 00"
+ "last_post_hour": "2026-12-15 01"
 }
