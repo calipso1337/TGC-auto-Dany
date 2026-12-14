@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796641727.5086844,
-   "title": "«Горец» с Генри Кавиллом выйдет не раньше 2028 года",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144512/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2EfbAWLq8s2f1LxTAIuLGYpKETV.jpg"
-  },
-  {
    "ts": 1796645403.8684182,
    "title": "Марго Робби может сыграть в экранизации «Моего года отдыха и релакса»",
    "rubric": "Кастинг",
@@ -1449,7 +1439,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg"
+  },
+  {
+   "ts": 1797246772.2689738,
+   "title": "Сериал «Чужестранка: Кровь от крови» продлили на третий сезон",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1MtQXV6VTQzYmdNX1c1cHFPaGUwZGZRUUZFems4QnBrcDZwV0lKUjlpRE16ZEdtMjhnRWMyeU5mM2d1dFlKNTRTQlZCQy16U19MUmZJb3cxMk8wWDUyNGx2YkVmaDlvZ0JXdlk1NGoxNEp4S29MN0JXallDZ3luOXQzWmwyb2o3b0d2NWtuNzhybFVmUnRHMlhPaEtyX0JWaXp4ODRoem5PaW9vMlluR0pUZGgxajZa?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 13"
+ "last_post_hour": "2026-12-14 14"
 }
