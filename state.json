@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796616748.018846,
-   "title": "Александр Петров едет к Андрею Губину в трейлере «В лето»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-kambek-v-leto",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSDlDWFFSLXR5OXpFZ1VCYXZ1RFI4OVBRWlVEVy1KdTFQX1ZhYnczQ2NuMDNyUi02SEV6OUxVRF80TFMtVUdQQ3ZyQXdPdEl3RGU4eG5FOTQtdDRUU3QtVGctcEFkeUU5MXY5TmhTdWN3eGU5ZWFITndkYUdjdlljMGI3SGZ0NHBocE5TUVVhRzhQdEdRREhsZ2UzUXBkU1Nf?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1SEgvMfBoPt4opOYstMlw7d6E7j.jpg"
-  },
-  {
    "ts": 1796620994.8912358,
    "title": "Новый фильм Мартина Макдоны «Дикая лошадь» выходит в цифре",
    "rubric": "Премьера",
@@ -1446,7 +1435,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/433lXlkdMGXzrpwnKM4Ul1sln15.jpg"
+  },
+  {
+   "ts": 1797222323.9129286,
+   "title": "Вышел трейлер ромкома «Мечты сбываются» с Майей Хоук и Льюисом Пуллманом",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-mechty-sbyvayutsya-s-mayey-houk"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 06"
+ "last_post_hour": "2026-12-14 07"
 }
