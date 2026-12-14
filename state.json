@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796613765.9627223,
-   "title": "Элайджа Вуд раскрыл сюжет фильма «Властелин колец: Охота на Голлума»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg"
-  },
-  {
    "ts": 1796616748.018846,
    "title": "Александр Петров едет к Андрею Губину в трейлере «В лето»",
    "rubric": "Трейлер",
@@ -1445,7 +1435,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/e0mloha4ZQfLVZj0nsUtU7AoRs4.jpg"
+  },
+  {
+   "ts": 1797219466.107211,
+   "title": "Дени Вильнёв — о Роберте Паттинсоне и новом «Джеймсе Бонде»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
+    "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/433lXlkdMGXzrpwnKM4Ul1sln15.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 01"
+ "last_post_hour": "2026-12-14 06"
 }
