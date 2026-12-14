@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796649500.182001,
-   "title": "Первый трейлер «Человек-паук: За пределами Вселенных»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.indiewire.com/news/trailers/spider-man-beyond-the-spider-verse-trailer-1235233551/",
-    "https://collider.com/spider-man-beyond-the-spider-verse-trailer/",
-    "https://www.slashfilm.com/2337550/spider-man-beyond-the-spider-verse-trailer/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/qkknq3P4pzOe51IKY8ClgOZE3WA.jpg"
-  },
-  {
-   "ts": 1796657989.33358,
-   "title": "«Оружейный барон 2» с Николасом Кейджем выйдет в РФ 4 февраля 2027 года",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.film.ru/news/data-reliza-oruzheynogo-barona-v-rf",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVUJ2aGp3QnFicEUxS0NZbHBSWWh3T0lMbU1RaXZqSkZyeGdMRUd2Q0JwWFRYNnVKZFY1enIwd3poZ0E2WlQxeUtCbkhLektzTGZnclFBa3NTc3JVMHJUdDhRdkFEVnBidEtRVDhmMFhlbmkxRGl2MFE1WURWUUh4UTZFTUZkV1pCZzBKSVRpMm5iQ2JDTjZIUlFQclRId2ZKcVJkT3Rn?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3VzDu5gtVMtXLTnpEj6jPn110LV.jpg"
-  },
-  {
    "ts": 1796667438.2522395,
    "title": "У нового фильма про Симпсонов появились название и дата",
    "rubric": "Трейлер",
@@ -1459,7 +1436,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
+  },
+  {
+   "ts": 1797263944.6448035,
+   "title": "Тизер 2-го сезона «Рыцаря Семи Королевств» удивит фанатов",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRUo2aWZKSmVORUFFZV9MQVE2UExYQ3FxdTNObE11aGhhbXpKU29nTnpGUUZBRkZZalg2c09lMlpfWXlHMHlDS3pBbk9ZbW4zSV92NEo5VDFVczlUWlN4UE84SDBybEpFQU5oSEdFQTlKN1lRYUYySUtDN01nVkYyQXhZaGhaVGd4VzlkS1BaZlRUQVpVUEpBNi1md0JySmxjekllWG1MYm9hWXB0STZEVUYtMXk1X2NILXgxTWNlQnNIanY0ZTNZdlRpMmFScENFbGJFRHdWdzFOcGx0WUlkR2ZkMTZvSFlrNEpwY0NLaFFJRGs?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXI5eHpSUXpsdTV2cmlWRW0wckRqcUIzVnFUVDRROFFJNkxZOEdMOWtnTlFWTzhVaF80bllOc0tiME83amVLallWTGxrUlNBX2JjOHBheU5vc0VEZmlVYm9ZTzZKeG1ST1dwN0FYNlZuVDQxb3cwRTBRQVFfb0gyZVJLZUhpc3FuZWxFYXk2R3lSc3lpNGg5VWpCWHZTYnFaZ0NBX21OdWZGYm1RNmFBcndXaXExZVVlSi1r?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/hAbRaLoppKwyvjQdIsijzsjaz8q.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 16"
+ "last_post_hour": "2026-12-14 18"
 }
