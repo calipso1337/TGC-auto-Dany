@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796645403.8684182,
-   "title": "Марго Робби может сыграть в экранизации «Моего года отдыха и релакса»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.film.ru/news/margo-robbi-provedet-god-otdyha-i-relaksa"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4BNV6xAkkWwSSiECALdh0BWaWk3.jpg"
-  },
-  {
    "ts": 1796649500.182001,
    "title": "Первый трейлер «Человек-паук: За пределами Вселенных»",
    "rubric": "Трейлер",
@@ -1449,7 +1439,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg"
+  },
+  {
+   "ts": 1797252748.9894257,
+   "title": "Сидни Суини снимется в эротическом триллере по «Сонной Лощине»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://screenrant.com/sydney-sweeney-hollow-sleepy-hollow-horror-reimagining/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/xqSmpPJeHo0T5Q42x5Nq46SQyd5.jpg"
   }
  ],
- "last_post_hour": "2026-12-14 14"
+ "last_post_hour": "2026-12-14 15"
 }
