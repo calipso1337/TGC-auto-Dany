@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796717599.7708838,
-   "title": "Голливуд отказался от сериала про Джеффри Эпштейна",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.film.ru/news/gollivud-otkazalsya-ot-seriala-pro-epshteyna"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/vOyZXNJq7Oo01LPtSD5AZHjctgH.jpg"
-  },
-  {
    "ts": 1796721075.649824,
    "title": "«Голодные игры: Рассвет на жнитве» собрали $500 млн в прокате",
    "rubric": "Касса",
@@ -1489,7 +1479,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/pthcMYuIGTwjyYIDiAZg0yE5Uyn.jpg"
+  },
+  {
+   "ts": 1797323421.3545446,
+   "title": "Первые отзывы на «Мстители: Доктор Дум»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://www.film.ru/news/mirovaya-premera-doktora-duma",
+    "https://www.kinonews.ru/news_144665/",
+    "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
+    "https://screenrant.com/avengers-doomsday-first-reactions/",
+    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 10"
+ "last_post_hour": "2026-12-15 11"
 }
