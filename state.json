@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796736487.992589,
-   "title": "Вышел финальный трейлер сказки «Хоттабыч» с Фёдором Бондарчуком",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3FObi14RXMxTmoyYU8wTlE1TU1sYU1VZ1I5Uk1wOXREQmhVT1J1MEgwNXZOcTlaU0RCTkJMQnJuU2Y4bU9xYk11eENEXzBvcXhZT1hZREdFSzNEVlFjcDl0aENKOTFJWEE0RGNfRjdlOE9Ic1psSERRUk14TGlLNDdjcVp4S0t0Y0hYbll6UVhnX1AyWlRxMFd2aDBxekd5MWRhLWVXZ3F1NlBUSFNaU2I3M01nTzljSGJUQUl3TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcjFRQXhWekNqNWY0T3BjSnVZN3ZwamdzN0kxQzBGQjU1YVRobERfNjFQcXk1MXVKY05KcHdvcVB3bE9XbFQ4dE0wQ2pxdDRoWk9FcmlkMlR0VXZ1enNXdGdGZzlaQTl6WjBmMElpdzF3a1VSUWZIR2pQc3R0R3I2cnd4clVJaERxSHFpbWFfRmZGQ2xDRVUxVWVPeXFDSFhkSlZ4RHZZWXlxaW1w?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGp2RUNJa0FmMncyaHFHM2tzTHB6NnpEZjhlY2ZtenQyNVZ6NzJ5VUk1S053VkdxVG11eVFBWS1zaWdkTlNhYUNuOW4yclFFWDE4eXI5TGhBQTdhaGFsTW5LaFZ2QmQxTVlTZXd4NEY1LWJSS1h3VUhKREhfY1Q2Z05xcjQtYkR2ME11cjlXeFpaVXZZVW1qaXJxVk1Jb3lIQ2dHaG9sV2dRQVFTU01FUklpOUE2UQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/9xi92hUmfHGjSSaVdtjtF4i2RvW.jpg"
-  },
-  {
    "ts": 1796741701.4116957,
    "title": "Новый сезон «Голубого самурая» обзавелся трейлером и кастом",
    "rubric": "Трейлер",
@@ -1488,7 +1476,22 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg"
+  },
+  {
+   "ts": 1797345367.0352032,
+   "title": "Трейлер «Нарния: Племянник чародея» от Греты Гервиг",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/vtoroy-treyler-narnii",
+    "https://www.mirf.ru/news/pervyi-treiler-filma-hroniki-narnii-plemyannik-charodeya",
+    "https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/",
+    "https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/",
+    "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
+    "https://collider.com/narnia-the-magicians-nephew-new-trailer/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 16"
+ "last_post_hour": "2026-12-15 17"
 }
