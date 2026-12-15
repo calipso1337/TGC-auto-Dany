@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796711557.9300623,
-   "title": "Фантастика «Клара и Солнце» вышла в сети",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.film.ru/news/klara-i-solnce-poyavilsya-v-seti"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wxggaclXGNdO0U8u8zd8Vn0A5lV.jpg"
-  },
-  {
-   "ts": 1796713667.1006248,
-   "title": "У сериала «Гарри Поттер» уже идет препродакшн 3-го сезона",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS2xzd1EwdXlxUG55OVAtZXUyQWx3X0Vnc2JuaGg2SDZ1bnNjNWtKd01FVzY3eUgwWGN5TkhfNE4wdzdRQzBqbG9fdHNHZXp2dWxfR2ZTamdCRVhhX2o1V0s4bE02bXJpb2gzZnZOeGFXWXFST2o3RlVVZ29jTEl6UVVhNEh2QmFWc3ktRW8tU3FJM29OVW1QVjBWT3BhSWhYdDE0aVo1VVhpZkg5ejdOM0ItaGsxQzhHX3ZRNUZfVUs0VzNMNVhZ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
-  },
-  {
    "ts": 1796717599.7708838,
    "title": "Голливуд отказался от сериала про Джеффри Эпштейна",
    "rubric": "Сериалы",
@@ -1495,7 +1475,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/7KSVqhFLmMJEcWSRXOv1R7ImzR2.jpg"
+  },
+  {
+   "ts": 1797319218.134427,
+   "title": "Шахрукх Кхан показал трейлер боевика «Король»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipAJBVV95cUxNak1aU2ExbVk5OG5nS25IVl82ei0xV1hlYjFyUlFkbnNNbkFIMU1tb2ZaZ05laS1fLThNZkhhb3dRNGM1MEFFcDkzNmdYWVZOMlc2OHNSVnllbVlxRDhaQVc3SkNmUGNSZU0xaG04dWpCZzB2UWtzLVVsc3V3aHZtQ3paTXU5WlZhWEtVVnJOWmwwcG11LWVnZzNFVkJzV3VjdGVIcHIwd1F0VzNPS0p4bE9fdDFyMUp4TWFmZXFKbDgwbkJFRFNUV1hPdkRrQk5jWFZmSHBSenZaSEZOMllCWXdCX2N2MUFwRkRZZHM1N19INkJTTkxjWUJNQ1k4cGpXajFzSEVpMmFGY0JlZFdQRDVzc2t0NkF6SUdIal9SVkY3Wlla0gGqAkFVX3lxTE1ENmJEZmUxTDFaOWJ5Tk84dWNoeGZjdVZINHQ3RUNSNUJrZ0ZnZ3dFMjF4bThySE9kVjIwdklBajNVMGFya2lCZTMtSUt0a0VJQmg5d0Ezam1BNDRRTDEwUjNPMjdpVXdEU2ZyWExzSnZYM1l4bXZCbHBUVGR3ZkdmNTZLNVBRQ3JrWHlvSGppdzRaVVJicllMRzA0MkJCM3ZSUWJkc3h3c2dIRG51aWxrWVJDb1RJNWxKaExFWFFyMXRXZjh0eVNYNjlpTGQ2QVM3NjRBVjlMRXAzVGVXZGs4ZDFhbV9ZWHUyanA0ZTNYWTBIWExzdGJsSUliTmI3SnJERHJQQkxETEZLMC1tdG9uMlFQWkhtSV9KbC01dEpFMXVRWEhCeUN3dEE?oc=5",
+    "https://variety.com/2026/film/news/shah-rukh-khan-king-trailer-1236974926/",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNUZFLWdOaTFZRlJET3YtQ1lCUlMzNkxzVkZNYUpyaWNSRHp6UjBVdDBvNjQySFp0SEJhM2VZd0h3U255Y2Nmd0tETmdSNDgxajlRYUlFVTBGQjdtZ19aY0Vpcm5zazlteXdDNFZQanVuRXZ1cURLaFhoUnE2bkV5QWcteVAyekxJbXU0cjBLeFJOcU5NLVFzZXQzaU03M09UMVNDWU9nVUJsT0dOUlFNVjVEMlBNQVl3cVAwblhJMWMyT3NJSHJIOGctcDA?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ka3djNnRUMldNWHlkTjY5dUZtM3Z1ZmVBRGFNUWI3RE1NVzhwUVdmNzE2RUpOSnpoMlZxdXE0eTBUZF9TZ1paY2I0VERYVlp3TXl3?oc=5",
+    "https://news.google.com/rss/articles/CBMirAJBVV95cUxONGxsVmhoQTRzc3NPaFZCNUxGenhzLU5IRkdZSTZnbHBLUmpvZVlxZndRQnl6ZHQ3MjVmSlFMU211c0U5S0puZ1FIMm1sX0VySk1xNmQxWGUtNFJhZDBxNjZBOThvMEgwNjdRRy1fWklodWZpS2FBNzU2aS12YmMtQ0ZXeC0zTmFFcGR4YllJN3BQQVo0OWxla3dKeEMyTTBlZHF1X0xuWExZcnVwNUJmU1NEekZpVzYzd2d4MFpRTVdJY2NBbjdsdTJVM1dFR3FkOWE1VDd2STZTRUF6WmRNOFNSSUh6RVNZMFg0RnJ3LWRxOWhUbXI0eWdjSlZqNm11ME1ROUc2Ujk4aEVteDJwanNWMFp4OGFWNjJPb1JsaHdWM09IZXZnRWRZLTTSAbICQVVfeXFMUHR0NFJ1SldmaEZLRkxRai14TkhReTNZYTU0a1ZxaWUwc1NKcWNVWEVfVDQyMVlOVGc0allPeC1DWDlkaEV6SzJDdFVyeVBBMUJINHE3ME5vbkw5WHF0S1JWXzFlOHJqWWhmTVE0R0V1U1A0TjlkNi1iekNQN0M1b2RyMVo5TmkwWDJkVUFSUndGQzBRVWkxc05tNGxORnZLODlObDI0N0VBTllQX2dSaFlwZE9NeDFvVV9HQVMza3YyMTE1eUdLQVZ0dXVpUkVYMUFCNllNX3lpRzFCNEd6VjBRYVBlOGdpb3UtR0o4UHQyLVctcl81RzZEZjVpUUpienE0djR3ZW9GYmVDU09GWnNOdUY4Si1obUtBU3dGQkRnN3FXVzFObjI0WThRSklVdndB?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/pthcMYuIGTwjyYIDiAZg0yE5Uyn.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 09"
+ "last_post_hour": "2026-12-15 10"
 }
