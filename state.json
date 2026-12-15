@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796758789.3911614,
-   "title": "Умер легендарный автор комиксов и режиссёр Фрэнк Миллер",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/frank-miller-dead-dies-comic-book-sin-city-300-1236968806/",
-    "https://www.kinonews.ru/news_144553/",
-    "https://www.film.ru/news/nekrolog-frenka-millera",
-    "https://www.mirf.ru/news/skonchalsya-sozdatel-komiksov-i-rejisser-frenk-miller",
-    "https://www.slashfilm.com/2339399/frank-miller-batman-sin-city-300-comic-book-writer-dead-obituary/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/eFi56Bo2Hm0JR9MYTA1dJ4MKypu.jpg"
-  },
-  {
-   "ts": 1796761116.645599,
-   "title": "Патрик Уилсон снимется в триллере с Дензелом Вашингтоном",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/tc1ezEfIY8BhCy85svOUDtpBFPt.jpg"
-  },
-  {
    "ts": 1796766145.8806252,
    "title": "Новый фильм Джордана Пила запустили в производство",
    "rubric": "Индустрия",
@@ -1466,7 +1442,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg"
+  },
+  {
+   "ts": 1797367372.4699283,
+   "title": "Шон Хэйтоси сыграет в сериале «Вторжение» с Элизабет Мосс",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/shawn-hatosy-cast-elisabeth-moss-the-break-peacock-1237251066/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/5LrIoOVVkGt506FKtKw3bH9yAvQ.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 21"
+ "last_post_hour": "2026-12-15 23"
 }
