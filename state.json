@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796700198.8765986,
-   "title": "Речь Тора в фильме «Мстители: Судный день» написали за день до съемок",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/thor-avengers-doomsday-chris-hemsworth-1236968450/",
-    "https://deadline.com/2026/12/chris-hemsworth-pivotal-speech-avengers-doomsday-1237243797/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
-  },
-  {
-   "ts": 1796704851.0125039,
-   "title": "Фильм «Кайот против Acme» получил номинацию на «Золотой глобус»",
-   "rubric": "Премии",
-   "urls": [
-    "https://deadline.com/2026/12/coyote-vs-acme-golden-globe-nomination-1237243018/",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVl2bmE0cXdrSm5ZUjllTHV3ekhpY2tfMUxxQVMxY0tqUFB4QUdyX1pMQ2J6NHYxN28yOWg2RnhwdVFEdm9VTjgyZXVVMmxiM2k5dHVucjNmckVlWmg3aVJ4VkhBeUxURE9rU2xWWDVUMTF3ejdOTzIwQjlJR1RIN1pwWjVuUQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg"
-  },
-  {
    "ts": 1796708555.2516096,
    "title": "New York Times купит Letterboxd за $330 млн",
    "rubric": "Индустрия",
@@ -1492,7 +1470,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rt49KBIRH2L3wDP0Sj79RwMdd7A.jpg"
+  },
+  {
+   "ts": 1797309889.8413296,
+   "title": "Сериал «Хрустальное озеро» официально продлили на второй сезон",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wTEZnenpTeVBYWmZ1ZWhQemJWdW9xRG45LTlDdnN3WUhCM3JDSUhVamlVd1pXRFdTMVdfajJDQUtuRzZYYmowbGdZZHVxbHIzX01GWGdEMGVXdTZHeW9DRl94aEZhUQ?oc=5",
+    "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/wxiBsKFEOOFK8eQStWOykNORlXY.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 06"
+ "last_post_hour": "2026-12-15 07"
 }
