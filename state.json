@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796730950.8556306,
-   "title": "Джордж Миллер ушёл из киноинститута Австралии и создаёт свою премию",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/george-miller-steps-down-afi-creating-new-awards-body-1237244002/",
-    "https://variety.com/2026/film/news/george-miller-quits-afi-patron-role-plans-rival-australian-awards-1236968526/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/35NQ8HjFXQlGYDz9UkhT08lKl5C.jpg"
-  },
-  {
-   "ts": 1796732701.5902457,
-   "title": "Роберт Дауни-мл. намекнул на связь Доктора Дума и Сью Шторм",
-   "rubric": "Слухи",
-   "urls": [
-    "https://variety.com/2026/film/global/robert-downey-jr-doom-sue-reed-history-avengers-doomsday-1236968561/",
-    "https://screenrant.com/avengers-doomsday-doctor-doom-sue-storm-dynamic-robert-downey-jr/",
-    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-doom-sue-storm-history-1236771750/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg"
-  },
-  {
    "ts": 1796736487.992589,
    "title": "Вышел финальный трейлер сказки «Хоттабыч» с Фёдором Бондарчуком",
    "rubric": "Трейлер",
@@ -1500,7 +1477,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/cQJJ24S5gAIC21ewye4Zu1oJsIi.jpg"
+  },
+  {
+   "ts": 1797339637.2489507,
+   "title": "«La Bola Negra» повторил рекорд премии «Гойя» с 20 номинациями",
+   "rubric": "Премии",
+   "urls": [
+    "https://deadline.com/2026/12/goya-awards-2027-nominations-1237250534/",
+    "https://www.hollywoodreporter.com/movies/movie-news/spain-oscar-la-bola-negra-tops-goya-nominations-2027-record-1236777046/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 14"
+ "last_post_hour": "2026-12-15 16"
 }
