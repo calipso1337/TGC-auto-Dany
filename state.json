@@ -1,36 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796741701.4116957,
-   "title": "Новый сезон «Голубого самурая» обзавелся трейлером и кастом",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://collider.com/blue-eye-samurai-season-2-trailer-charlie-cox-jason-isaacs-simu-liu-cast/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/oCMZpwLBcb3dnRuzEKWNWrw1tHz.jpg"
-  },
-  {
-   "ts": 1796743028.944461,
-   "title": "Аманда Сейфрид поделилась новостями о «Mamma Mia! 3»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/amanda-seyfried-mamma-mia-3-snl-tease/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/90sDsHugeRU5dtTG3zEVIOXXl4L.jpg"
-  },
-  {
-   "ts": 1796747828.6459053,
-   "title": "Эндрю Гарфилд и Джесси Айзенберг воссоединились спустя 16 лет",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/features/andrew-garfield-jesse-eisenberg-socal-network-ai-sam-altman-1236966509/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg"
-  },
-  {
    "ts": 1796755200.5509543,
    "title": "Новый трейлер сериала «Гарри Поттер» от HBO",
    "rubric": "Трейлер",
@@ -1491,7 +1461,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg"
+  },
+  {
+   "ts": 1797355492.923452,
+   "title": "Вышел трейлер финального сезона сериала «Мэр Кингстауна»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/mayor-of-kingstown-season-5-final-trailer-taylor-sheridan-jeremy-renner/",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQczRHZVA2UVk0cjU2ckhqM0pGLVJya2ZGUkszWHZCNU1sUXJDZ0Z4SWJtWDBtOWgxdWJ0ejg2YmtPLUdNajZZMTZvYVJSdHJsenE1bEdScm5WWkFDRGFpVVctOENSNENfdmJ3eG5zZFJESnd6em9DanJOMWY2ZThqRlFNSEFMQV9aVzNxTl9fYW9WeHVLVUY5QjR0QTllSXJRdzFhVEJqUkxwYkR6T3hnRUZDeE8wclpGOGI4VEY2Tmo1RUx6Ml81TTJwVDA0bS1ZNFlDY21ja1REcGcwRHc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/39bifj2FNytJ2m1cqOBcWMTKgmV.jpg"
   }
  ],
- "last_post_hour": "2026-12-15 17"
+ "last_post_hour": "2026-12-15 20"
 }
