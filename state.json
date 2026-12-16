@@ -1,34 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796766145.8806252,
-   "title": "Новый фильм Джордана Пила запустили в производство",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230/",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUZwS3dzVTFwck5lMVBkQmd4RzNRT3FNcmFQX0FYVHR2cEFiTUlHZk5nMEk5aXJYVVFOSG4wOUg0RHpBTVFBclhrakhsaTRIanhiZXNBRU5aQ1dSMWFTYV9uU3hiRUdUemtpR0lUeDJFYURHWUhsUGNIWFNzbzlkeUZfQklxeHZ2UkRtVHk2N0NtczVPRFRqRWdqbFRZT0JOZ1o0UQ?oc=5",
-    "https://variety.com/2026/film/news/jordan-peele-new-movie-summer-2027-filming-female-leads-1236969187/",
-    "https://screenrant.com/jordan-peele-next-directing-movie-confirmed-filming-start-window/",
-    "https://deadline.com/2026/12/jordan-peele-next-movie-universal-2-1237243834/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/kFUKn5g3ebpyZ3CSZZZo2HFWRNQ.jpg"
-  },
-  {
-   "ts": 1796770475.6384597,
-   "title": "Сарик Андреасян пообещал снимать в кино девочку, которую отчитал Охлобыстин",
-   "rubric": "Россия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQd3p0Yk5HZTRlQTBnalpZbzdBNlVUZEFxLUpOa0FvMnM5VktHZVRqWnZVeGg1VG54ekl5RkxkNE83Y2trT3N3MURZRWNQUGhoZXBvUmpaMGJOMlp1XzUtajhPTktFTFVJNTR5MW9oS1FTdW1wc21YSnFPQ1hlVzZDYkpqN0VNbzB6RWY5cDZQYWN1VmNTQWlhSTdtaUF1YnNSZXJhcXNJMEZMVHhNTGlaYkI3WTNvejc3c1NSZ25fNWw1OWsyLWVoNFBFdThoM0I2cUdnUXJ6elZ5MVJPRDByWnBXeVlabVhEV0QwclBEREo1OHNo?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd0pqWW9wTWlEOEs5b09ST054UDQ2V2NXc0xOb1VMU21fQUNJMi1YWlUzUWtrTUZkN2NxYXdBS1Y4YXRHejBfRDhkdHpUT3h5NnNWaE1KdUlkZnYwRmFUSVBOeWVQeXd6NVBCc3UtQmhWTTVrWlJnd2ZyTXFILVRLVVpTT2FZNVZDbGZFMk91SVZnRzZ0QUJhODljU2Y0eFpmOThRWkEtLTFFcV8tRHJVRXBpSjlzdldUdUlyM1VnVGprVWlranJVeA?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkZ1NEN3d3JkcGxlRm95Q1JqUzFrRUZqVXFrMld5UTJTa09PQVlOUWhNQThDYUp1TXU0RDBiX2d0SW5hVVE3VHNYUURpZ2pjejd3c1hZNlhrQkVGV05EZG1DVWZ2cTNqZTFkYi1TMU1yOEIwMnE5X3lnLTJpZ1JFRjIwOTJvUEVtWE1xc2szSVNNNHBXTVY5TmQzTVppT3llVUVaaDFLc3pjYk5hMkNj0gG0AUFVX3lxTE5RMEhuYjloWENVMU1nVHpfb2JkN3RQTEtnY3I5MG1hN1NKTS1MdVBmUDlvc0MyZEhsWl9Td0lPZlY2b2ZmWVA2Y1ZOcjNnNFMzSGJycnhoXzVFVnFyaVp0QmczVXpzUUtWb09KcGpSYjNYMUR2YkEtZTlEd2RUT0FRdHpIZTd4VXZVdUxtcVRkY0N2eXk3dWIzTXRKT3F5QkFtSkpUYjdZSGVqQmFKbWdKLU1Eag?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFRGa0xncC1CZ19ndUtRVGJyTWZFV0t0V0tPNC1hMlZramlGTzJRY2R3bHNyRDA4a3k4enFDRmN2NUdzemZBZExETGllY0twSEE2TkI0ZUlpRjhsaDdDMlhEaVc0eExnZlhkSlZvM1NNTzJjWUEyUmYzTy1Wa24wSFJKaGVQSk5QbXlzWm5BNkVfOVRGenlhNG4wV3pHUkZZcU5mYmFzdw?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNE5RckN1UG9PbjNwU2dpNnJWZ3pWYk5tZlM1M0l1V3JwWGdtclFvdjR3SUljbzNJUnBsaUtHYmU4blExYV9oRDZsRDEzcnlRVnQ5STlmWHpRSmYxOWJxWVpSTldJek9kQnZ1V3I4bkZLam1PdGtrUjdtbWh0b0ozc3pXSlowU1hMVm4wRHFpN2UwaGVYRHVQVDZxbUNBQ1VuQkY2TW40ZG55U1VKcWtvYTNWVFhWcGY3cFkzc2NZVkd5SFdCaGRRTDhhNWJUbjkxRWg3SGZiZUtOVkxoTE9QZVlPUDBHMVE?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/7k5J0ftnelsaAz4Trx4GKGV10ri.jpg"
-  },
-  {
    "ts": 1796787397.587082,
    "title": "У «Крика 8» появились режиссёры: фильм снимут авторы «Дома призраков»",
    "rubric": "Кастинг",
@@ -1467,7 +1439,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg"
+  },
+  {
+   "ts": 1797391011.205136,
+   "title": "«Одиссея» Кристофера Нолана получила 7 упоминаний в шорт-листах «Оскара»",
+   "rubric": "Премии",
+   "urls": [
+    "https://www.film.ru/news/odisseya-v-short-listah-oskara-2027",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVVlCYTdyV2hGeEdWdVFZajh6MEFmNW4tZE9iTXBjb3Via0FQSlNEbUE4dnF0eGl0WHphSmxHMWwzQWZQbm9wMThDWlRkTnZsZDYtaHNZZG9ycGlyWXItaXU5Y1FzMkZmaEgxdDlhQzBZSl9hT0tNNmJqY3hQSldxQ2JqbnBYZXhJVzVxd2RWOVFGQQ?oc=5",
+    "https://www.indiewire.com/awards/predictions/oscar-shortlists-digger-the-odyssey-wild-horse-nine-1235236692/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/sdkZMG32J5aG0us2zoLbnD7Kd26.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 00"
+ "last_post_hour": "2026-12-16 06"
 }
