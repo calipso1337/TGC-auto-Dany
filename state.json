@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796823710.5320487,
-   "title": "Юру Борисова вновь номинировали на «Золотой глобус»",
-   "rubric": "Премии",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XaDNPR0NvOW0tRTRxVnFzN05Od1dmdElReWNPSGozQ1hlMi1SbXpnZmpwa28wbWFYamU1OG93aTBhUzBEb3FyR3V3?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1796828588.0684042,
    "title": "Первый трейлер «Ежа Соника 4»: Кристен Белл и путешествия во времени",
    "rubric": "Трейлер",
@@ -1441,7 +1431,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/8KxW7M6NSbBuRxcT4L2wj3M8U8B.jpg"
+  },
+  {
+   "ts": 1797428898.1265779,
+   "title": "Вышел первый тизер хоррора «Молодежь» Осгуда Перкинса с Николь Кидман",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSklNajJZT1p4RXNQOXR0eUc5SllvWEk2R25DaTNpX3NrbEJWLVNCaWVrTWJDazN2QjFuekl3MmwtTXJieTRKY1RVdkdpdVJEQlhxbGl1TkFHTmtSNy00eTN4SkpUcnFPTHRpZnpXc213TGRxNTd1OGUtYTJWaTluQ0NaSW9fbjhoa0x4aWxHejFaRHYxdnVmZkIyaXlPN0hjU0RDWHJDQld4UE0?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4u41yz1ErE4dTXKBlUS0LVFeXYP.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 15"
+ "last_post_hour": "2026-12-16 16"
 }
