@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796806992.6338422,
-   "title": "Умер Джереми Левен — сценарист «Дневника памяти»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/people-news/jeremy-leven-dead-the-notebook-screenwriter-1236969685/",
-    "https://www.hollywoodreporter.com/movies/movie-news/jeremy-leven-dead-notebook-don-juan-demarco-sisters-keeper-1236772706/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/uMbk9WztEwV3E4reQvH7BE7SfrI.jpg"
-  },
-  {
    "ts": 1796811540.5259354,
    "title": "«Мстители» и «Нефть» вошли в Национальный реестр фильмов США",
    "rubric": "Премии",
@@ -1450,7 +1439,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
+  },
+  {
+   "ts": 1797415432.2636752,
+   "title": "Сериал «Гарри Поттер» от HBO может получить больше семи сезонов",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdmwwdks0bEc5cnNlWi1aOERnOHVyQ0RLdmFKYTNEaEdjS1hPYlNNUkFyajAxOV9qNHEwZ09DbURaMnd6ekNaSDZTWk1oMGEydzQ0ampXQm8wTHhyLVdEUGtXaUN5M3h2ZDktbm9ra2xac3d6YXZIMlVIN0RTbEpDQzk0OVVFRFMzSDhpUXFNOHpuX3h3M2RuanZZNXU2dDdiVTNGNnBBRkN5dw?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVVNMUnM1Y2xaYlN5ZW1aSFVUVFpUY1pOUFlFMGVqalZyYXZQTHZpMmlwcXpQaVdPang4djdzaU05RG93TnI2aE9VU1gtY3l2c01zc01vYVdOVzZqUUUtZU9uc2R4dTM5R3FFY2o3QjBDbF9lVDN4N1k1LUNGVTdLRDI5dGZBSDJ0VTlDNDRGMEhjQ1BHZnFV?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTmNVbFhKVURfOHVDVWRRM1JYV3ZETVRNQ2xPbE9qQ2VUNGlQQktnSjNkaGwtN0RuTmhic3YtaXBoZUI3VWRCTWZOV0o4MGFKQUhfT2FJLVJYdHlLRld2SzQ2ZVdqalBXdlpPYVkzc1N6SHBvWHRMRkJpWW4xamRRNl96cFNQZjJwSllVWkprSWc5eHNUX2dXT0duV05HSVdDcnlISjlHSk5OQQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 11"
+ "last_post_hour": "2026-12-16 13"
 }
