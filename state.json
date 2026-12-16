@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796802195.930547,
-   "title": "Восьмая часть «Крика» обрела режиссеров и дату начала съемок",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.kinonews.ru/news_144557/",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnpWRE1sOUo2aDU4cWZVdFByRkhtNDhhYzlQbjZhMTZRZ3JVTmZBNUtaSUVGaGt3U3BScXNUdmZCQ0VMbEZuYWFEelEtbnI2TFlHQmYyUjR4X2t3dXk3b1BXVlUyZGZESWlxVXBxakZINDd0bmsyTkZPeTRkR1F4RUJfam5ZMTdBZzkwcXV6N29CTG05RHdmYkhLejF4NHZzcVQwU0ZFcVRFN0xVcWtZM0lLQjE?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4w6nQYAY0eb7B0VVRDXilXcgAUV.jpg"
-  },
-  {
    "ts": 1796806992.6338422,
    "title": "Умер Джереми Левен — сценарист «Дневника памяти»",
    "rubric": "Индустрия",
@@ -1450,7 +1439,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/x3eFVQVw4vOCJByLlkBnMMwEnG7.jpg"
+  },
+  {
+   "ts": 1797408636.2616928,
+   "title": "«Мстители: Судный день» и «Дюна 3» могут собрать $1,1 млрд на старте",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdXp4Q2VSOXF5eEZROUlFY2ZkekxTNHZid1NaX0lVekpaVUtSSndCRi10QzhDRTlzOHJHdi1iTjNEWnR4WEIzalhNYlVKOXZuSER5c3RVMG1rYWNaQXpnTFRfZVNwMnVnRnFtYnZpb1FwSElGWE5TM2JjNzAtN2ZqT05hOWdva0tZMzg3YWRYUDFSLXA3dS0tTkxCWkp2WXhva1RhdlB1ZGtyRHZDbzRDX0pmanl6eFpZR0RiTU84OUl2ZnZGRTJVeDNmaGpHWmRweGtMUw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50OWZhaERnMjF5dEw4VDdDMXExX0RvUkpWaFRzRmkyNkkzRldUNUhEdFFqajZYVl9wcEVuc2tScGFiZjF0NVlZMzh3WDlqSVYxY2ZJUUJzUU1yTHpNNTUySVZRYkIxNzA?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 10"
+ "last_post_hour": "2026-12-16 11"
 }
