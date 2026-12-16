@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796811540.5259354,
-   "title": "«Мстители» и «Нефть» вошли в Национальный реестр фильмов США",
-   "rubric": "Премии",
-   "urls": [
-    "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
-    "https://deadline.com/2026/12/national-film-registry-2026-list-1237242775/",
-    "https://www.hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg"
-  },
-  {
-   "ts": 1796815025.2959707,
-   "title": "Джонатан Рис-Майерс сыграет в психологическом хорроре «Подкидыш»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/jonathan-rhys-meyers-star-in-horror-film-the-waif-exclusive-1236771984/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/AvMuBHxGGBQCZuGNmwhFhAC7Jk4.jpg"
-  },
-  {
    "ts": 1796818060.6693132,
    "title": "Новый фильм Рубена Эстлунда метит в Канны 2027 года",
    "rubric": "Индустрия",
@@ -1451,7 +1429,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg"
+  },
+  {
+   "ts": 1797420060.6551502,
+   "title": "Гас Ван Сент получит Почетного Золотого медведя Берлинале",
+   "rubric": "Фестивали",
+   "urls": [
+    "https://deadline.com/2026/12/berlin-film-festival-gus-van-sant-honorary-golden-bear-1237251875/",
+    "https://variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696/",
+    "https://www.hollywoodreporter.com/movies/movie-news/gus-van-sant-to-receive-berlin-golden-bear-lifetime-honor-1236778127/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/kICHgrSh4eiICjz8piy9fTXIgph.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 13"
+ "last_post_hour": "2026-12-16 14"
 }
