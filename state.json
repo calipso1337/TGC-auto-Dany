@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796836789.4522743,
-   "title": "Братья Руссо призвали фанатов не спойлерить «Мстителей: Судный день»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-russo-brothers-ask-fans-not-spoil-movie-1236772876/",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTGNxVE9qNWw5dEJxT1YxS01FMC04elNTa1hkVnAxUDlhRlZJeG9GN3RfOTQzeXZuSEtFcHB1Szl4eF9VX2VfdVI2bFJnSURjZ1ZsRnVWRktXN01EcGRjYlFrMWNORU1HdDY1Mkg1dW5yTWJjNF84RjNCYU5WXzZreUtNamlMQmh3RFQ3Z0JyLURxdUE5X2Z2YXZSNnJoNHJKWk16VHBCck1wQjlBcHc0U21CSmsydjQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
-  },
-  {
    "ts": 1796842762.2685795,
    "title": "Первый трейлер сиквела «Космических яиц» спародировал «Дюну» и «Аватар»",
    "rubric": "Трейлер",
@@ -1446,7 +1435,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/zBvUhqznHopl4AFVqVTJDXBOSGG.jpg"
+  },
+  {
+   "ts": 1797441676.4486494,
+   "title": "«Лэндмен» вернётся в начале 2027 года: первые кадры 3 сезона",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/taylor-sheridan-landman-season-3-release-window-first-look-images-2027/",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0k2Rld1RGowT01OUkdBQ3dyVkwxWnlSMGhrcTNTTjFzOUNORjI5OFNtZ01mUDdqbVgwV0xMWnRnV3RKeFBac194aHNnZTRZX0VFVlQyYWtlMHNzOWRVa1Jadk04d2QxRlZrQU96d2Z2el9aLTdGWWNGYnFRXzUxcUI3Z3hpbG1pYWVFeHNvamVtSGplVWZIZm9LV0lrbHN5WXFuR25reWlXYU9ZSDZqV21sdEp3SHV4dEo2TVR3bVI1VFZfN3luQ2dXM2lTTG5hU29jS1BmTjc3Q28?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 19"
+ "last_post_hour": "2026-12-16 20"
 }
