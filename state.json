@@ -1,32 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796787397.587082,
-   "title": "У «Крика 8» появились режиссёры: фильм снимут авторы «Дома призраков»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/",
-    "https://www.film.ru/news/rezhissery-dlya-krika-8",
-    "https://www.hollywoodreporter.com/movies/movie-news/scream-8-moving-forward-with-star-isabel-may-1236772490/",
-    "https://deadline.com/2026/12/scream-8-isabel-may-returns-1237244976/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/hGF6V5wah3cd9HHKJNOt4fCjxeR.jpg"
-  },
-  {
-   "ts": 1796790032.543923,
-   "title": "Мэтт Ривз подписал новый трёхлетний контракт с Warner Bros.",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/batman-matt-reeves-warner-bros-deal-1237244709/",
-    "https://www.indiewire.com/news/general-news/matt-reeves-warner-bros-production-deal-1235234625/",
-    "https://variety.com/2026/film/news/warner-bros-batman-matt-reeves-first-look-deal-1236969440/",
-    "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/5rA459xpMt6IeJG7ZqvhLbSozEH.jpg"
-  },
-  {
    "ts": 1796797748.8064911,
    "title": "Мэгги Джилленхол прокомментировала провал «Невесты!» в прокате",
    "rubric": "Касса",
@@ -1451,7 +1425,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/sdkZMG32J5aG0us2zoLbnD7Kd26.jpg"
+  },
+  {
+   "ts": 1797396061.3574884,
+   "title": "Байопик Фреда Астера с Томом Холландом отложили до осени 2027 года",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/fred-astaire-biopic-tom-holland-sony-production-delay-1237251403/",
+    "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/jXNUz2higjqhQhf10TV9lMyJSce.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 06"
+ "last_post_hour": "2026-12-16 07"
 }
