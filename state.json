@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796845117.378499,
-   "title": "Даниэль Дедуайлер и Химеш Патель возглавят перезапуск «Секретных материалов»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://screenrant.com/the-x-files-reboot-replace-mulder-scully/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/w00lfexrsOeR25dO4hsWhbcUnmD.jpg"
-  },
-  {
-   "ts": 1796846944.4379003,
-   "title": "Леонардо ДиКаприо и его компания Appian Way заключили контракт с Paramount",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.indiewire.com/news/breaking-news/leonardo-dicaprio-appian-signs-first-look-deal-david-ellison-paramount-1235234226/",
-    "https://variety.com/2026/film/news/leonardo-dicaprio-appian-way-paramount-deal-film-tv-1236970123/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
-  },
-  {
    "ts": 1796852828.0021582,
    "title": "Юра Борисов сыграет в фильме Эмили Мортимер «Деннис»",
    "rubric": "Фестивали",
@@ -1454,7 +1433,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/w5sDybEEXdR7AdWclowDUqlwdRw.jpg"
+  },
+  {
+   "ts": 1797453443.8241668,
+   "title": "Focus Features снимет фильм об ограблении Citizen от автора «Поиска»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/focus-features-aneesh-chaganty-citizen-film-1236778566/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/uqqypUhIs4mb7pyVW4s43yQxk2B.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 22"
+ "last_post_hour": "2026-12-16 23"
 }
