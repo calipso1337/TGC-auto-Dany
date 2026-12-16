@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796818060.6693132,
-   "title": "Новый фильм Рубена Эстлунда метит в Канны 2027 года",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/festivals/ruben-ostlund-cannes-2027-entertainment-system-is-down-1236969825/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/g0AGroyAzln5F4cP1OSxY6HxcJ9.jpg"
-  },
-  {
    "ts": 1796823710.5320487,
    "title": "Юру Борисова вновь номинировали на «Золотой глобус»",
    "rubric": "Премии",
@@ -1441,7 +1431,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/kICHgrSh4eiICjz8piy9fTXIgph.jpg"
+  },
+  {
+   "ts": 1797423590.2842155,
+   "title": "Сэм Клафлин может сыграть Джона Леннона в байопике Барри Левинсона",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144696/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/8KxW7M6NSbBuRxcT4L2wj3M8U8B.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 14"
+ "last_post_hour": "2026-12-16 15"
 }
