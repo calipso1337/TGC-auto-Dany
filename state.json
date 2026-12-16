@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796833710.7842345,
-   "title": "Вышел трейлер триллера «Криминал» с Чарли Ханнэмом и Эмилией Кларк",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/criminal-trailer-release-date-prime-video/",
-    "https://screenrant.com/criminal-trailer-prime-video-show-charlie-hunnam/",
-    "https://deadline.com/2026/12/charlie-hunnam-series-criminal-trailer-1237245307/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/cRrkgywOQU3q09ONVq8BkHHqeuu.jpg"
-  },
-  {
    "ts": 1796836789.4522743,
    "title": "Братья Руссо призвали фанатов не спойлерить «Мстителей: Судный день»",
    "rubric": "Индустрия",
@@ -1448,7 +1436,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg"
+  },
+  {
+   "ts": 1797438891.6643116,
+   "title": "В Нью-Йорке пройдёт полная ретроспектива фильмов Андрея Звягинцева",
+   "rubric": "Россия",
+   "urls": [
+    "https://variety.com/2026/film/news/cannes-winner-andrey-zvyagintsev-metrograph-retrospective-1236976399/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/zBvUhqznHopl4AFVqVTJDXBOSGG.jpg"
   }
  ],
- "last_post_hour": "2026-12-16 18"
+ "last_post_hour": "2026-12-16 19"
 }
