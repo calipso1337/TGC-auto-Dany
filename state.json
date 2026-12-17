@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796907442.1067703,
-   "title": "Премьеры Берлинале 2027: Энтони Хопкинс в фильме The Housekeeper",
-   "rubric": "Фестивали",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE41X1dOcGZBYnRXQWVQUjRyN1ZuM0dwZ1lkSmhCWXY1VDlTRnZGQnBncmtyV001cDJUTU9OeWVrUkNNakhRTTU1aDAzRUwyQjI0WVVkV2tJOEVpTVd4QTQ5SHVGZGdEUl8yZEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTklKWm4wSVlEeERIdVFXcU5JeDk3aklzNllhM2xYRUdNT21uYVRndTFQQ21kSEdsQzVZUVpLcF9zUlhTbEZ3VWZ5X25uNFVJbHNNV0t2bjM1Z1BGMHFRUUZyS1pnZzJVbk5WbG1ObGpEemRHN1ByZU1xbGgyUmpZSG9pOWY4VWkteHdtOTFyeHczNTJvUmw1VnNkQUNjTmhHV0c3UzFyTlR1TXNyTXVNTFRvRUpIbWxGbXc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg"
-  },
-  {
    "ts": 1796908589.779607,
    "title": "Вышел первый трейлер фильма «Годзилла и Конг: Супернова»",
    "rubric": "Трейлер",
@@ -1443,7 +1432,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/mIi99BK2mDpLp2lGsa8jCBDFit4.jpg"
+  },
+  {
+   "ts": 1797513293.5424562,
+   "title": "Оператор «Левиафана» снимет «Ромео и Джульетту» Роберта Эггерса",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.film.ru/news/operator-leviafana-porabotaet-s-robertom-eggersom"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/xSuzkVhzGaaovs3xYHgnHXur2rK.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 15"
+ "last_post_hour": "2026-12-17 16"
 }
