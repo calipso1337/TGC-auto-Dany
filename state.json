@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796918177.6111665,
-   "title": "Тизер хоррора «Земля Нод» от студии A24",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.mirf.ru/news/a24-vypustila-tizer-zemli-nod-misticheskogo-horrora-o-koshmarah-v-kanadskoi-glushi",
-    "https://www.indiewire.com/news/trailers/the-land-of-nod-a24-teaser-skinamarink-director-1235235093/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4EPTx4H2NAd0a2OmhqHpsyNFOpU.jpg"
-  },
-  {
-   "ts": 1796918861.2462246,
-   "title": "Иман Веллани вернется к роли Мисс Марвел в «Мстителях: Судный день»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/avengers-doomsday-iman-vellans-ms-marvel-young-avengers-1236971223/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
-  },
-  {
    "ts": 1796923366.0786564,
    "title": "Трейлер игрового фильма «Как приручить дракона 2»",
    "rubric": "Трейлер",
@@ -1444,7 +1423,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
+  },
+  {
+   "ts": 1797526877.585254,
+   "title": "Леонардо Ди Каприо озвучит документальный фильм о вожде Раони",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/global/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 18"
+ "last_post_hour": "2026-12-17 20"
 }
