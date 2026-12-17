@@ -1,39 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796890938.715598,
-   "title": "Российские кинотеатры могут лишиться 70–80% зарубежных фильмов",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94LVBZTFNYcTZHeU5WclFXWFg1RDJPcVJrYUstNzI3alZFaXpjbmZqSFY3Q1NXbDNYYU5RcW9fYnJvcmpKOFZhVU5uQVdzeE9Xc2tLcNIBU0FVX3lxTE9aQlpuOUhlMDlaQzhZMHd1alpVZmhPclUyMlRuUkJ0eWw5cEZRdll6aEZCNDR0ZVJ6ZGR1WXdTaG5EVHhjaXpkd25QaEY0bUZaMnpJ?oc=5",
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT0ZWQnFGZHVHaG55bXpKQ3FpYjRVZFU5WHRMV3NFSE8yY0R5X0RCZnB3WWN0cVBmZEVBcFBkcFdyUTh1U3BwXzlScXVZZnMtWDJTTEhQYUpnYUpXU0pZSU4tUEJZajZmbVkzN21FakFJN0VabEhXODJtSEt4N1MxLXBGUmxCdXRobVlDemJleFBxdkg5Mnc5cW5peDFLMGplanFfOTVHbmJsUGFGUWNNaFROTnJ1VnRtamZzU3d3VGlxbEJCRVgzTk9vWnYwYVFnbzliX0dOMjhZN0hhdXdyd1pOb1dqUC1FTHZkLVJUdThQUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcjBDWkgydEhNOW0wTEdRa2xGUFJJU29UN1JaLW5UREc0TWRPeE1aY3JxQXlzcDM1enB2QW83aUFhdk9PSkh3LUg5dllyR2F0b1ZPOHJKaHQxZGRadEZJZUdtbGk3aG42d1ZVYjE5bjBnOW1JOGJ6TWUwazhfU0o3OUNEX015T21TX0ZXVGlzY1lHZHVDYVp1U1Y1MXlQZlZFSXgzUGtn?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
-   "ts": 1796893700.0777502,
-   "title": "Трейлер фильма Санджая Лилы Бхансали «Любовь и война»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://variety.com/2026/film/news/ranbir-kapoor-alia-bhatt-vicky-kaushal-sanjay-leela-bhansali-love-and-war-trailer-1236971065/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/wmNfm44JqL2PDLwrseijwjEBHWH.jpg"
-  },
-  {
-   "ts": 1796898159.9121203,
-   "title": "Второй сезон «Рыцаря Семи Королевств» получил дату премьеры",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY3Ntcl9lS1ZnbmhCeUY5bHZBMWhhYVRKX0E5cDZJMU5GTy1wRG1MX0JiRThWZXY4UlR4by1ZVWd3SFJYa1U3cDFKYUtUQkRCZGRVUFVISGlmN0NRUll0LS1vUHpSV3RaN2JWckxLUDE2d1hlLU5jWkdURVR2S3o3Zk1JbFdpZnFCaFRnRGQ2N05Hdkx5X09Z0gGcAUFVX3lxTE9oVEhnbmx6WmtST1lZci1VNEM2cGxzaXoyeGloV09YMUFRZlhKZGNEeVYwaFBjODV6SktOa21weFJ2VlVwZ0pOdV9fQmEydDlnNkxFZmpGejhOdVBUVktDUS1JTmk4NWNPMl8xVzh0c1lad25yQTdkTjNGdW5hc0JpbFc1WmYxZHlrdDB6N0cwSWlpVWQtR3M3dnAwRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxONjVROE9XMm1WbGVjYmUyaWhHM00wSnczZnFYTkNHT21WOEhRMDVCQnY0WWtPZUpjOVBaeXByNlNyQ3dOb29yblFTOW5oRzIzMVQzU2MyaFJjNURldXBHVDl3RlRVaDlvdV94cjgzd3cwbDFIYUdVOW1GWWtubk91NUdYUWZpN3FGaFdfeVdCeHpSeDVlYzUzcF9CT0hmSnpTaFZSLUZhd1ZBTTE4Q0lfMzQzMEU?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/7mkUu1F2hVUNgz24xO8HPx0D6mK.jpg"
-  },
-  {
    "ts": 1796900866.299615,
    "title": "«Чёрные голуби» с Кирой Найтли продлены на третий сезон",
    "rubric": "Сериалы",
@@ -1454,7 +1421,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg"
+  },
+  {
+   "ts": 1797504958.3493695,
+   "title": "В Лондоне прошла премьера сериала HBO о Гарри Поттере",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUldXM1p6akw4TTRqWlFfM2dHRzdRLW9iRm1mQnA2QnhxbWJZenlWb0M1MjR0VjFIajR4RjNnYUNDS0hSREx4VlRLb0lCUUd5c0FNRjJvMHJtOHNTajhVUTdrOS00YWVHaFF4UHNZa3BzSDNDUzUtWG1GbnBVbDBhbVlhNHpyTVVkdnBlVndaRk4zcjdld1lCdWxheDg1LVZNdlVMMnJ1S1E1LTdQRkFEbDhhLVJnWTdhY1RYUlI5ZURVamZS?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczdZNHk3d19SMUNhbVAzYUZFX2pMZDE2dXFQYnZ0S2NjZF9BbUU5d3hnbU5LU3FSZjBLVmFDbHhiVWgtY3FFQW1XNDJJZWFjcWt6cVNmTExyYWU2bVpsOVk1MzNFOFR6UndWS3ZWNXdRUDFwU1JyNGR5WjVTb1ljdDE4Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDE4RkZiRG83Y08tY3FVZmhOOEIzbkcyTmZGU2p5eE9Kb3owRTNPQ241aWRPSHE4REtaZm9zaTMwV1JnVnFEVHhrYU9lN21rLXlqb1l2bG0weEJZZWJGREloaVNVeEZ4M2ppQkl0ZVdTZ0tjbkF6aGhVT2FTdUpuT1BlTnFEeVpaMFAxZFdHV3JJNThrUVZSMmt1ZGliRDhmSFBtOTFUNG1lQUprMWVJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkljTE5jUTE5bmtmVnVJeXBaSzR6Q3o5SzFDa3EtRklFZEsyd1NuQkVNUUJMWmVDdmRoc3RDMUZSLVNFdElXanZMWDdYbjdYS3lVdGNXWjdMNlBNV2NEQnJRcGp2ZVF0SGxqVFg0bU50V3N3RDNwXzF4cFA3RFFSQ3lBeUlORG5DTmUyQV9qbFhwenRlSjhOQ1VhUVNPYVp4U2RDaTI2dUlpOW8?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 11"
+ "last_post_hour": "2026-12-17 13"
 }
