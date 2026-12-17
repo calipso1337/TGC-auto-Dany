@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796932501.2957466,
-   "title": "Бен Уишоу сыграет с Зендеей в новом сай-фае Алекса Гарленда",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/e74Cz65ifeNb9zHfUTvF5rTix0d.jpg"
-  },
-  {
-   "ts": 1796933274.3401413,
-   "title": "Первый трейлер психологического триллера «Пятно»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://collider.com/the-spot-trailer-ewan-mcgregor-claire-danes-hulu/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3qOsGD4kswJTNIyOwYgsfV20YYd.jpg"
-  },
-  {
    "ts": 1796936872.2288523,
    "title": "Борьба за залы: Мстители оттесняют Дюну",
    "rubric": "Индустрия",
@@ -1420,7 +1400,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9dx7vTeoUO6CrMHMn8qxq87GTDU.jpg"
+  },
+  {
+   "ts": 1797541046.9266841,
+   "title": "Хуан Антонио Байона снимет фильм по «Атаке титанов» для Warner Bros",
+   "rubric": "Премьера",
+   "urls": [
+    "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
+    "https://collider.com/attack-on-titan-live-action-movie-ja-bayona-directing/",
+    "https://screenrant.com/attack-on-titan-movie-director-ja-bayona/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/9YoZrKl9CDNfpB37IZbFyKhGemP.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 22"
+ "last_post_hour": "2026-12-17 23"
 }
