@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796914640.88114,
-   "title": "Марго Робби и Джейкоб Элорди станут сопредседателями Met Gala 2027",
-   "rubric": "Премии",
-   "urls": [
-    "https://deadline.com/2026/12/2027-met-gala-audra-mcdonald-jacob-elordi-margot-robbie-1237246571/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/jWzN6U6gHkOSkuXfzS3P8dteJDo.jpg"
-  },
-  {
    "ts": 1796918177.6111665,
    "title": "Тизер хоррора «Земля Нод» от студии A24",
    "rubric": "Трейлер",
@@ -1442,7 +1432,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9I5Zm2FRJipC4ZwWMPa0XAzW4RS.jpg"
+  },
+  {
+   "ts": 1797522097.2411551,
+   "title": "Apple TV продлил криминальный триллер «Ноктюрн» на второй сезон",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://screenrant.com/nocturne-season-2-renewal-apple-tv/",
+    "https://collider.com/nocturne-season-2-renewed-apple-tv/",
+    "https://deadline.com/2026/12/nocturne-renewed-season-2-apple-tv-1237252707/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/sGbaYFECaPLnwSsYijbek9UsTGY.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 17"
+ "last_post_hour": "2026-12-17 18"
 }
