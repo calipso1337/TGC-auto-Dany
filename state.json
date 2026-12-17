@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796880620.3356006,
-   "title": "Появились первые отзывы на «Вервульф» Роберта Эггерса",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/film/news/werwulf-first-reactions-robert-eggers-horror-movie-1236969622/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg"
-  },
-  {
-   "ts": 1796883845.9958973,
-   "title": "Культовый сериал «Твин Пикс» получит официальную видеоигру",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.mirf.ru/news/igra-twin-peaks-v-nei-vernutsya-aktery-seriala",
-    "https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/j5w04XEuFv85N3RIovXBJIHxjSb.jpg"
-  },
-  {
    "ts": 1796887301.7470915,
    "title": "Новый фильм «Обитель зла» стал самой кассовой экранизацией Resident Evil",
    "rubric": "Касса",
@@ -1450,7 +1429,17 @@
    ],
    "image": "article",
    "image_url": "https://www.indiewire.com/wp-content/uploads/2026/12/P114OD0H.jpg"
+  },
+  {
+   "ts": 1797490291.809854,
+   "title": "Трейлер фильма «Хроники Нарнии» вызвал волну петиций из-за Аслана",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 08"
+ "last_post_hour": "2026-12-17 09"
 }
