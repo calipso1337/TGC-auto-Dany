@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796875754.9850216,
-   "title": "Вышел трейлер хоррор-триллера «Игровая площадка»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-features/slayground-trailer-jeremy-saulnier-1236773441/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lE9pX6hPaiwsKgomIHn4gFU150o.jpg"
-  },
-  {
    "ts": 1796880620.3356006,
    "title": "Появились первые отзывы на «Вервульф» Роберта Эггерса",
    "rubric": "Премьера",
@@ -1438,7 +1428,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
+  },
+  {
+   "ts": 1797480693.7155185,
+   "title": "Кларк Гейбл «сыграет» в новом микросериале с помощью ИИ",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+    "https://deadline.com/2026/12/clark-gable-ai-microdrama-series-1237252780/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/qD6WJzydym7n7fCeL9PGnHe1aEV.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 06"
+ "last_post_hour": "2026-12-17 07"
 }
