@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796873711.0800009,
-   "title": "Фильм «Битва моторов» с Борисовым и Янковским возглавил прокат",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMHNxV2M5ZlFvLWVUUmdRYTR3SGlMa0JjTG9EejEwYXdaanQwZ2lCQzd4Umh6bS1QZWszS1pYcksxMGxscHFMYlJNUUhzMmRHdXdOZWE3Ukk0ZFhFQVp1eU1rRDJqeThxbHJiRnd6RVRKUmVkUXBYVDBveFdjd1UzaEhNVzRnalNUUk5sQ210UEVwZ1pONVI4V3hJYzk?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wg9sEXRKcGAb74Ef2H3ZOTzUrMR.jpg"
-  },
-  {
    "ts": 1796875754.9850216,
    "title": "Вышел трейлер хоррор-триллера «Игровая площадка»",
    "rubric": "Трейлер",
@@ -1438,7 +1428,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/v20RLWst39klatsqUgSrwHxhwee.jpg"
+  },
+  {
+   "ts": 1797478872.1157463,
+   "title": "Новые лица в триллере Кристофера Маккуорри с Дензелом Вашингтоном",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/denzel-washington-christopher-mcquarrie-casting-amazon-mgm-1236778025/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/jj2Gcobpopokal0YstuCQW0ldJ4.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 01"
+ "last_post_hour": "2026-12-17 06"
 }
