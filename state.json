@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796941301.857266,
-   "title": "«Лощина» с Сидни Суини выйдет 11 февраля 2028 года",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329/",
-    "https://screenrant.com/sydney-sweeney-hollow-movie-release-date-confirmed-2028/",
-    "https://deadline.com/2026/12/sydney-sweeney-hollow-release-date-1237247246/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/l59zpc1DUkzCuBsjKBnEbFLBzRC.jpg"
-  },
-  {
    "ts": 1796960427.2113943,
    "title": "Третий сезон сериала «Фоллаут» выйдет летом 2027 года",
    "rubric": "Сериалы",
@@ -1412,7 +1400,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
+  },
+  {
+   "ts": 1797548150.306827,
+   "title": "Эдди Мерфи и Гай Ричи делают сериал «Председатель»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
+    "https://screenrant.com/eddie-murphy-guy-ritchie-the-chairman-peacock-order/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/gyxFK1IW5WexDR520OMaxiuRcsz.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 00"
+ "last_post_hour": "2026-12-18 01"
 }
