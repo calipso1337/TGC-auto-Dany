@@ -1,32 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796923366.0786564,
-   "title": "Трейлер игрового фильма «Как приручить дракона 2»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://collider.com/cate-blanchett-officially-returns-to-berk-in-new-how-to-train-your-dragon-2-trailer/",
-    "https://variety.com/2026/film/news/how-to-train-your-dragon-2-trailer-cate-blanchett-hiccup-mom-1236855150/",
-    "https://www.slashfilm.com/2342151/how-to-train-your-dragon-2-trailer/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/aEk9boVHUed1tnewX2LL2TRXI01.jpg"
-  },
-  {
-   "ts": 1796928595.297374,
-   "title": "Джеймс Кэмерон снимет два новых блокбастера для Skydance",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/james-cameron-skydance-deal-film-1236971532/",
-    "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/",
-    "https://screenrant.com/james-cameron-movie-tv-deal-skydance/",
-    "https://www.hollywoodreporter.com/movies/movie-news/james-cameron-inks-film-tv-deal-with-skydance-1236774070/",
-    "https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/9NAZnTjBQ9WcXAQEzZpKy4vdQto.jpg"
-  },
-  {
    "ts": 1796932501.2957466,
    "title": "Бен Уишоу сыграет с Зендеей в новом сай-фае Алекса Гарленда",
    "rubric": "Кастинг",
@@ -1433,7 +1407,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+  },
+  {
+   "ts": 1797534057.0659297,
+   "title": "Макконахи и Пайк сыграют в ромкоме Netflix «Дела государства»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://deadline.com/2026/12/matthew-mcconaughey-rosamund-pike-affairs-of-state-1237252944/",
+    "https://www.indiewire.com/news/general-news/matthew-mcconaughey-rosamund-pike-netflix-rom-com-1235237637/",
+    "https://screenrant.com/netflix-affairs-of-state-matthew-mcconaughey-rosamund-pike/",
+    "https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9dx7vTeoUO6CrMHMn8qxq87GTDU.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 20"
+ "last_post_hour": "2026-12-17 22"
 }
