@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796936872.2288523,
-   "title": "Борьба за залы: Мстители оттесняют Дюну",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/dune-part-three-removed-theaters-avengers-doomsday/",
-    "https://www.kinonews.ru/news_144596/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
-  },
-  {
    "ts": 1796941301.857266,
    "title": "«Лощина» с Сидни Суини выйдет 11 февраля 2028 года",
    "rubric": "Премьера",
@@ -1412,7 +1401,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/9YoZrKl9CDNfpB37IZbFyKhGemP.jpg"
+  },
+  {
+   "ts": 1797544154.3797002,
+   "title": "«Джуманджи: Открытый мир» станет последним фильмом франшизы",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
+    "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-christmas-movie-dwayne-johnson-dunesday-1236779354/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg"
   }
  ],
- "last_post_hour": "2026-12-17 23"
+ "last_post_hour": "2026-12-18 00"
 }
