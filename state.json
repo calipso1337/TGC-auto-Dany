@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797006640.02611,
-   "title": "Трейлер «Соника 4 в кино» установил рекорд среди экранизаций видеоигр",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://variety.com/2026/film/news/sonic-hedgehog-4-trailer-biggest-ever-video-game-movie-1236972114/",
-    "https://screenrant.com/sonic-the-hedgehog-4-record-video-game-movie-trailer-break/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2My6vTecuabZhyIQh9VFBvpz97x.jpg"
-  },
-  {
    "ts": 1797011683.861285,
    "title": "Съёмки финального сезона хоррора «Извне» официально завершены",
    "rubric": "Сериалы",
@@ -1418,7 +1407,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
+  },
+  {
+   "ts": 1797612023.2036388,
+   "title": "Кейт Хадсон сыграет в триллере «Бедствия» от Prime Video",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/kate-hudson-prime-video-drama-calamities-glen-powell-1237253857/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/yiveoIw8lwFotpGjD78RIvSdEF2.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 18"
+ "last_post_hour": "2026-12-18 19"
 }
