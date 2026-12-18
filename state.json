@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796971277.2128725,
-   "title": "Анонсирована игра «Властелин колец: Леголас»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/x1iOj7itb8vu0eAmVw05zaiPY1H.jpg"
-  },
-  {
    "ts": 1796975926.7888694,
    "title": "Роберт Паттинсон узнал о роли Джеймса Бонда за 20 минут до новости",
    "rubric": "Кастинг",
@@ -1418,7 +1408,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg"
+  },
+  {
+   "ts": 1797579407.7531857,
+   "title": "Трейлер финального 5-го сезона «Мэра Кингстауна»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdk1SOTY4Tk4xREJHZ3dJSEJQN29vWHk2RFhPVUxpZHZwVjZyVnZ4NGNoZGtJMEl1S19CMTc4ZjExd0JKelRsOUU4NGdPbGNOOGxjeTg0MEdvQnJoRHZVNTRoejFHRDQwOXdKeVVYTVAxMzllMGJFeG41U1lYakNvTW1TRjN5aGxmWS1LVXdzTVAyV0lGTkFjT2NISmstV094V0c0Nmo1M3QySURvUUk2SnhDWnJ6c0lhUmhtdlNjQTdKZ250YXdnVEdmRzNiSFB1MHZvZVZxV0szUzZUS3FlVFU3NDZldw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/la9f0zk3bjujOQKQI4G5FUFTcla.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 09"
+ "last_post_hour": "2026-12-18 10"
 }
