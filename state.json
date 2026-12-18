@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796985938.5531785,
-   "title": "Герои Warcraft и Halo в тизере «Секретного уровня»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2dNTVNWa0xhNG5yZVVUdkNCRnZadV9mQlVRQkkwZF85X25JeGJlMXcxMkI2S1dYTnZ6SXBKZm9KdEpiRWtwY1JNcFh0MDI4NnFwNHIydGZORXhIN0FNUmtTMGZ6SmtBS1NyVm1RSVZ0RGRTSDRRQ2ZyNzNZR3pyMmxaOFNLMUkyeWhsdHROQTdEVC1DSDNFMEZPS2h3ODVnTWxoZXVvbDhhLVktdkxvd3hwcw?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWJyTEJDSmxpaFY3ZHAtb1dTclBCRWhvanNQc25MUVcxWTFGN2lpOHVIdXptSkFqTk4tOUZiMzBTbW5TVnZLeWJmRnJZNDFsaTMwbVpuVVRnMGVlRWlYMUFteGdpNnd3NG9pT09tT082aWwxenhIUTlWczgzT2REcw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ig8RyPKbHsueuFDIFVXIlqNCcCq.jpg"
-  },
-  {
    "ts": 1796990145.3119824,
    "title": "Моника Беллуччи и Венсан Кассель воссоединились на премьере фильма дочери",
    "rubric": "Премьера",
@@ -1419,7 +1408,17 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1797592904.6581302,
+   "title": "Сцену после титров «Мстителей: Судный день» покажут не во всех кинотеатрах",
+   "rubric": "Премьера",
+   "urls": [
+    "https://collider.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 13"
+ "last_post_hour": "2026-12-18 14"
 }
