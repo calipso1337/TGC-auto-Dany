@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797011683.861285,
-   "title": "Съёмки финального сезона хоррора «Извне» официально завершены",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/from-season-5-filming-wrap/",
-    "https://screenrant.com/from-season-5-release-window-filming-milestone-wrapped/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/m7eiSGHFzr584zFmetGqkqaU6BN.jpg"
-  },
-  {
    "ts": 1797015633.9093118,
    "title": "Тимоти Шаламе сыграет в детективе «Пять декабрей» Луки Гуаданьино",
    "rubric": "Кастинг",
@@ -1430,7 +1419,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg"
+  },
+  {
+   "ts": 1797617650.6280174,
+   "title": "Саймон Бейкер и Люк Хемсворт сыграют в историческом эпике «Первый воин»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://deadline.com/2026/12/warwick-thornton-simon-baker-luke-hemsworth-first-warrior-1237254202/",
+    "https://variety.com/2026/film/news/warwick-thornton-aboriginal-resistance-epic-first-warrior-1236978671/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/6L6UE9e9olrWKFCv53ZxxZ5D2gS.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 20"
+ "last_post_hour": "2026-12-18 21"
 }
