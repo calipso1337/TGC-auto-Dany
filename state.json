@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796980086.7052767,
-   "title": "«Человек завтрашнего дня»: сиквел «Супермена» отправили на досъёмки",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144599/",
-    "https://www.film.ru/news/sikvel-supermena-otpravlyayut-na-dosemki"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lX2TpAZxdIus6cnMCDBOrs96NBY.jpg"
-  },
-  {
    "ts": 1796985938.5531785,
    "title": "Герои Warcraft и Halo в тизере «Секретного уровня»",
    "rubric": "Сериалы",
@@ -1407,7 +1396,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/qqdsyNxwFr5OCvTZ0PFAjzT3quH.jpg"
+  },
+  {
+   "ts": 1797586571.7687824,
+   "title": "Леа Сейду сыграет в мини-сериале Hulu «Аномальная жара»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.film.ru/news/lea-seydu-debyutiruet-na-tv"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/wdcSkdKRwiABA5SdNth1uAnErzw.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 11"
+ "last_post_hour": "2026-12-18 12"
 }
