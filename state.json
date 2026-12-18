@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796975926.7888694,
-   "title": "Роберт Паттинсон узнал о роли Джеймса Бонда за 20 минут до новости",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/",
-    "https://variety.com/2026/film/news/robert-pattinson-james-bond-news-20-minutes-before-announcement-1236971673/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
-  },
-  {
-   "ts": 1796977201.675371,
-   "title": "Трейлер сериала «Место» с Клэр Дэйнс и Юэном Макгрегором",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-seriala-mesto-s-deyns-i-makgregorom"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/z7q6mZZw7pt0nylQtSOXCK6fHCR.jpg"
-  },
-  {
    "ts": 1796980086.7052767,
    "title": "«Человек завтрашнего дня»: сиквел «Супермена» отправили на досъёмки",
    "rubric": "Индустрия",
@@ -1418,7 +1397,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/la9f0zk3bjujOQKQI4G5FUFTcla.jpg"
+  },
+  {
+   "ts": 1797582100.7473,
+   "title": "Вышел первый трейлер байопика Scorpions «Ветер перемен»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-bayopika-scorpions"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/qqdsyNxwFr5OCvTZ0PFAjzT3quH.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 10"
+ "last_post_hour": "2026-12-18 11"
 }
