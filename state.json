@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796967975.538598,
-   "title": "Леди Гага появится в игре «Ведьмак 4»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/",
-    "https://www.mirf.ru/news/chto-interesnogo-pokazali-na-the-game-awards-2026"
-   ],
-   "image": "article",
-   "image_url": "https://deadline.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.png"
-  },
-  {
    "ts": 1796971277.2128725,
    "title": "Анонсирована игра «Властелин колец: Леголас»",
    "rubric": "Индустрия",
@@ -1419,7 +1408,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg"
+  },
+  {
+   "ts": 1797574993.0278795,
+   "title": "Аарон Тейлор-Джонсон учился ходить на четвереньках для хоррора",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/aaron-taylor-johnson-learned-walk-all-fours-werwulf-1237253935/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 08"
+ "last_post_hour": "2026-12-18 09"
 }
