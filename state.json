@@ -1,40 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797015633.9093118,
-   "title": "Тимоти Шаламе сыграет в детективе «Пять декабрей» Луки Гуаданьино",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
-    "https://screenrant.com/five-decembers-timothee-chalamet-luca-guadagnino-adaptation/",
-    "https://www.hollywoodreporter.com/movies/movie-news/timothee-chalamet-luca-guadagnino-five-decembers-1236773257/",
-    "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
-  },
-  {
-   "ts": 1797022343.6511931,
-   "title": "Вышел тизер мультфильма «Симпсоны в кино 2»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CQzdEbUhkX3FLME1faFVaVmJzRHo3eDZGaEZaam1hY1YtUmdveTZMNmtaZDVsdVBPd1hqZjNhZUxXeUQ2SmdsNThRanhBWnpCT3ozZTNuY212ZDF2TkR5NFVRN2UtalZ1SFpIejNR?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2nBQVbEOV6hNmFAF5CqfDLGYpEY.jpg"
-  },
-  {
-   "ts": 1797023374.0297518,
-   "title": "Netflix отказался от второго сезона сериала «Идеальная пара»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/the-perfect-couple-season-2-dead-netflix-1237247012/",
-    "https://collider.com/netflix-the-perfect-couple-season-2-cancelled/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3buRSGVnutw8x4Lww0t70k5dG6R.jpg"
-  },
-  {
    "ts": 1797027320.524333,
    "title": "Патрик Уилсон сыграет с Киану Ривзом в ремейке «Гангстер, коп, дьявол»",
    "rubric": "Кастинг",
@@ -1430,7 +1396,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/6L6UE9e9olrWKFCv53ZxxZ5D2gS.jpg"
+  },
+  {
+   "ts": 1797631037.1552756,
+   "title": "Сиквел «Дней грома» с Томом Крузом снимут в начале 2027 года",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://collider.com/tom-cruise-days-of-thunder-2-filming-start-window-2027/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/t61Pj0FsdvM5JSEdzTcbpLM4ZaH.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 21"
+ "last_post_hour": "2026-12-19 00"
 }
