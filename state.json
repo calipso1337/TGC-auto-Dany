@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796963388.8414936,
-   "title": "Мартин Скорсезе и Леонардо ДиКаприо снимут «Полуночную вендетту»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.film.ru/news/skorseze-dikaprio-i-polunochnaya-vendetta"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/g3DjfKsgZQWZiw30I20hZVk1oMX.jpg"
-  },
-  {
    "ts": 1796967975.538598,
    "title": "Леди Гага появится в игре «Ведьмак 4»",
    "rubric": "Сериалы",
@@ -1419,7 +1409,17 @@
    ],
    "image": "article",
    "image_url": "https://deadline.com/wp-content/uploads/2026/12/chalamet-snl.png"
+  },
+  {
+   "ts": 1797572722.0278933,
+   "title": "Дилан О’Брайен ведет переговоры о съемках у Сэма Рэйми в фильме «Магия»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/dylan-obrien-to-reunite-with-sam-raimi-magic-1236779395/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 07"
+ "last_post_hour": "2026-12-18 08"
 }
