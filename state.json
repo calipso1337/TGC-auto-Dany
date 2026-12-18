@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796999925.5045524,
-   "title": "Грета Гервиг раскрыла детали фэнтези «Нарния: Племянник чародея»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/narnia-the-magicians-nephew-greta-gerwig-netflix-featurette/",
-    "https://screenrant.com/narnia-the-magicians-nephew-netflix-greta-gerwig-preview/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/gQvnOr5S9isMrrV97RtxXZlresC.jpg"
-  },
-  {
-   "ts": 1797002269.1404557,
-   "title": "«Клара и солнце» Тайки Вайтити вышла в цифре после провала в прокате",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/amy-adams-klara-and-the-sun-digital-release-december-2026/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/my1WeGIy3QLhUkJivoTat9WvM0t.jpg"
-  },
-  {
    "ts": 1797006640.02611,
    "title": "Трейлер «Соника 4 в кино» установил рекорд среди экранизаций видеоигр",
    "rubric": "Трейлер",
@@ -1418,7 +1397,28 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
+  },
+  {
+   "ts": 1797607296.6347878,
+   "title": "Фильм «Мстители: Судный день» побил рекорд сборов",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wN09ZR2pJRnRCT1pDTjl4bnRxcGw3Rm5jVnJjdmthczF6Y0ZLUUMxTUhIQUM5R3lJQWsxazh3czFrdEVvLXpVcUZiN3FPVmFQREl1a3lzcHBOa3FGOUF1Q2dCNnUyRmQxSk9Wa1hn?oc=5",
+    "https://screenrant.com/dune-part-three-box-office-domestic-preview-total/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWFoRWV1VTk1MlpVUVhaNGRYUzAzMW14OTRfX0hMT0N2NHVsRk1MajlWYmpHX29TNml5aElVU3dqMFIwVnNMTDlhcjFyRFV0R2NRcEF3UzdxWm5NTHM4UUxPT1ByaXF0YnRueUwwb1doZmZqQnYwMlRJUzROZmpQUDJRXzQ0SmRwaldlaXZ1TDJ1MlkyeS0yNi15U050TFlkZ2Y3dg?oc=5",
+    "https://collider.com/avengers-doomsday-doctor-doom-dungeon-missing-characters-death/",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzJ0OFlBMU1rb2RKNTA0bWNZRU1adXFuaU9FQzRrTHJmcnJNbWU0S0FiQXFrdVdieEZjWFJ1eWVTUlh1TkU2SWVPTXE0MTZlXzNRNUtkbWw0ZTZxbWhtZ2pvSkt2S1pCNUh5c1R6UXJaUVZYaDdtUkE4c1c1THI1a3pBbjRaZHRsZ3VGNHdBdDVHRDVDZ2dNMlk0S0RSMGFaSkVNbG0tY2thTkl6eTJBWTNpbnZEQmg3?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTExUdTZ2MUJObnpRWDVrV01UcUsycHgtQzMzNnQ1N1R1TnFxMWlFNmdsXzAxTjFkcmdydnNmOFpKamNJajhxWXU0RFhIaVlRYnVvYWxHQU9uS1piUC1CRGVQN2ZMZ0lkTGhjSFJaSDQtZVY4TlhHWW15czlqajFYX2c2eGNXMXB4bHhXbXF0ZW5nTlNtcTczd19Na3Jfd3JPRlhCQm1nMTg0cHlkd3oxTzlITkJWQVVPajNOenRISWZsT2kz?oc=5",
+    "https://screenrant.com/avengers-doomsday-box-office-domestic-preview-total/",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWp0YnVqY1U3Vmw1emhjR29nd3ZPekxhOU01TFBnblplc3ZseTY1LW5iSUVBc2c2Szg5dVBGRVRlakUxUHRkWFAyWXhWa0hZQnhEbzdQMkItRkRsb1hkMDBsUjRLZmcyTElETGg4NjFiNk8zM1FsZEsyMWZ0NTdkTHM4TzF2X3k0c1M3ckRvVjZ1Y0xydS1Na09OV1owelFXaUpMTVFhTGpRTDNSaEF6MUZYUFlTUEc0dXlRSXRDOFhhNHN2Qnc0VjJXZE5oX01TdW5iMA?oc=5",
+    "https://screenrant.com/avengers-doomsday-cameos-secret-characters-explained-ranked/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMTEyVFZzZFRNeWRtYnQxZFAtUW5JQllQR3dSYTZXMnpSWXdCdE1QM25DelBJcWFRNThNdzBFNnV0V0YtNHZxT3FzVFM3dlg0SmNqRHZjRlBUTzJXOXdiRGd1Xy0xeDQ?oc=5",
+    "https://www.slashfilm.com/2350266/avengers-doomsday-rotten-tomatoes-audience-score-win-marvel/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 17"
+ "last_post_hour": "2026-12-18 18"
 }
