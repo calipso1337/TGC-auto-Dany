@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1796996423.8488164,
-   "title": "Паоло Соррентино снимет сериал для Netflix по собственному роману",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/netflix-paolo-sorrentino-everybodys-right-tv-series-1237248040/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/8cKFMD8yfLoJ3JahS4g5qXqUIoB.jpg"
-  },
-  {
    "ts": 1796999925.5045524,
    "title": "Грета Гервиг раскрыла детали фэнтези «Нарния: Племянник чародея»",
    "rubric": "Премьера",
@@ -1404,7 +1394,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/xXBnM6uSTk6qqCf0SRZKXcga9Ba.jpg"
+  },
+  {
+   "ts": 1797601815.1358085,
+   "title": "Трейлер фэнтези-драмы «Голос русалки»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-golosa-rusalki",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQXdxYVhCUFIwYnJNd0FLSnRHZmtwWlNtRVpqVnBHZEhha091dzVnTURmMW44VVd4bHBuRHY2U2U1UnpndDRBYU9GOXo5M2F6VVJkNV8yNnZ6bFRGOFNIVGFadXg3RVY3endhVDRjMzJiUTk2RGJlSklWY1Z2QWVOUlNhX0lhWGw0VTY1eVdaTUNHT1czLWUwVzZFMGpuREYxQ0J4UTBic1lCVG9UVUtEcnBCVEZVVmFMSDR0UHI1SXdzU3JtM0owQm1FS3Z1TmJ3?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/eME5eWGs3KrRBEWLwhVTndCY46v.jpg"
   }
  ],
- "last_post_hour": "2026-12-18 15"
+ "last_post_hour": "2026-12-18 16"
 }
