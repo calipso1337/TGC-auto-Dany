@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797063140.3085523,
-   "title": "Финальный сезон о Дэриле и Кэрол из «Ходячих мертвецов» получил дату выхода",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbWNVdHF0RVdTa1N4V0RhUUM2YUZQbFI0aEVYc01CUV90ekFzSnRSb19pYnJnYlFUaTJjdVRkanNRVkl2YlJxVGNtWnpOX0FpclNJRmtiZHNNUmxYUndOQTBLRXpzRWFkakRzeFpZSFJDV29SMklTaHhKZVlzamlLNjdXU1R6U0x1SjFZVUVwY3VhV0UtbzZ5SGQ1TjUybGRzc3pUeDJVZXBXa1JTdFdxUm03amFBQ2EtdVBTWQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg"
-  },
-  {
    "ts": 1797066508.6918445,
    "title": "«Мстители: Судный день» идут на рекорд предпродаж в Китае",
    "rubric": "Касса",
@@ -1415,7 +1405,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
+  },
+  {
+   "ts": 1797669244.6035478,
+   "title": "Роберт Эггерс не снимет «Рождественскую песнь» с Уиллемом Дефо",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144751/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 10"
+ "last_post_hour": "2026-12-19 11"
 }
