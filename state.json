@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797070343.227016,
-   "title": "Надежда Михалкова снимет новую экранизацию «Анны Карениной»",
-   "rubric": "Россия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaXg4LWVsRzQ4LVlzeVZzWUlWTGQwdThuRjVGRjBvb3RaZ0QyUnJYVFF4M0lYNndfUTlyOW1iMktBeVdGak1KZVRiTEFHMTNWSk5zdldiUDN5MnMtU3JLREhkbVdaRTlwN3NYa09YTTA4LVhqbGc1dzVwb2t6QXQzLTZqMElwWFJkOWNIVjRfYVNFNnYwM1lLV2JKQzQ5djhxLV80d3lORnBPdmxnaU51Zw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/iIZZAmgw3VnhpnB76ANi4K4H4Ak.jpg"
-  },
-  {
    "ts": 1797074665.5630252,
    "title": "Первые серии «Гарри Поттера» от HBO будут длиннее часа",
    "rubric": "Сериалы",
@@ -1415,7 +1405,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/lixcr6nLdTDIJu0YHhBtMBLpQya.jpg"
+  },
+  {
+   "ts": 1797676081.5119843,
+   "title": "«Мстители: Судный день» получили худшую оценку CinemaScore во франшизе",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObWFsT0o5ZzZvWV90SEN2VE1CeXhyVEpBS0R3YWN2cHpQQ2xkQ09oaUl2U2ladUJrbkNkNFZIQks4M1hNdldZSXVUclVuenRWWGR3V1l6bjZWU0stYW11MDZka2g3MzExOHF2Qm1DMjJSR0xCNHZaT1hCckJ2YVkzNGhiRE9MZzF4TEI3OTMtMEh6OWtQOXJlbHNTaWJXS2QwczB1cmFCWEZoeTJERUFfQ0lmdzdQcUVPdHRYVXppMlVGYl94WjVFMGhlZm1ycFZyWmlyMEgxd3RCNDNiYUcyMGNhME5NQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU3JGZkx6VjNvbGZmSzdMdWJ4NER3YjZRdUN6WkJtaXRQUUt1eVNoMkVJbkJJOWk0dF81MGFGTlg5SFRCSnpFb0FuQ3NnOXU0MWxBU2xBWGNCNlNHblFvam9qejcySmxvOTBZdm1oa2tTRGNMX0dfdy1hci13S2wyZV9MaGhQYkRqeGZqT0FsazdteEV3d2JwSWNDSTJrRkhlb3hlUzJEYlNOWjZOWUw1ekVGbmN2UmtDSUptWHBXRmlKWXN1amJKRXhaWDBURENIMFJuMEZIZ28tcVFTSUFwWVk1RzlpZEN2RFpkVFh3U3FXdUNyQzAtX2p4aTh6QQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 12"
+ "last_post_hour": "2026-12-19 13"
 }
