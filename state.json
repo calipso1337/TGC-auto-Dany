@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797061982.4930885,
-   "title": "Трейлер ромкома «Не одни» с Тимоти Шаламе и Селеной Гомес",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/novyy-treyler-multfilma-ne-odni"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/7JEzDw5ZLDW5kADISVae0D57Xau.jpg"
-  },
-  {
    "ts": 1797063140.3085523,
    "title": "Финальный сезон о Дэриле и Кэрол из «Ходячих мертвецов» получил дату выхода",
    "rubric": "Сериалы",
@@ -1411,7 +1401,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/iXNIjG6blR7YvJoJJAvbBrO4ZXh.jpg"
+  },
+  {
+   "ts": 1797667041.9434133,
+   "title": "«Дюна» и «Мстители» помогут мировому прокату собрать $35 млрд в 2027 году",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGphRWlIY21HdV9WVHVLZFpkSC1oZDE5UzlSNF8tdXJDb251ckdMa29JTjdWOTZfbDdYR3Y4WWVJV1FVUVZRWVg4djEyM1VhZnhldUx4N3M3Y1ZheWhzYnp4RUpfMzVqLXI2aFNhSUNRT2JySldIUFpLRS1qajNHX3pfQ0txNE5IY3JmNEtRQk1mcGpPYk52OXZ4ZFdiLWQ2YXRwRVg1NjJLMWFPOXpRUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ibzBPRVF5Z2U2bUo1U0VqS2luZF9rTVNfWmcwLWJYOEdtM1E0ZVNhNEtDc2lPSUZ3alc1UUxQNi1VY2J1d3NkNDA3ZmxtVDNjLVpBc0FUUlNCUTJiSjlGVTRNRkxjM0VuRUxOR1FuTFNQRXNMOUI2M1FwMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTmprUktfaE5rZG1fSE4yTlJ6NGpsVWdnazVzd25IbnZlMWxTWTR0WWRWRnhHVUV1SUVIQ3JnRzFzTXd6X1FhODRxVUcxdGZGemQ0dHdDQ2tTUTExTlRNLW1OaUtNLUREY21GLUtOSGxkWlN4V1ZidUh6c2VTNk1qQUpyeGp5Ui0zZ3VLMmUxZGc2SHNxenNZaXFjXzE3MURxRzZ3dnBtSTFtQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdE1wZ1I4NDVwS1VIcE1OaUo1b3FidkhLRnRjcHhCMTU1bnF0ZXMwU09PTWtQT3EtWFNIYkcyRFBuRG9Ub0czZTJ3d1g1cm9BajVBZUF3N0xFUGFtd1hJZkM1Y0cyS1ZqanItSHI3RUUyaFU3T0g4MDB5S2x4UkpicnZ0bFNvbUdoVmV3X1lWaV9FVFhfbERwbnhWeE81ZWpHQ1o5Vi1HRVhJT2dfbTJ1MmVzTGZyU0dfYjB0ZkkzempXUTFYZHdPYjk4WFBSZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGd5M3MtN2JCQUxYWld3am9fcFBaWC05ZTNrbmEyTGh4YnNOMExrbjhlUndZaVJUXzNfOHJjYTdwZDU0M21za1VmWGVTOW9vVTBxdE1vYVo2YUJfOXMzZGpnaXZCWVpCRGR2MTNSbW9nMi1vX0tTeGJMcWxnRWF0UkN4QXU?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 09"
+ "last_post_hour": "2026-12-19 10"
 }
