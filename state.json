@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797095400.039482,
-   "title": "«Zero A.D.: Рождение Христа» впервые вывела Angel Studios на 1-е место в США",
-   "rubric": "Касса",
-   "urls": [
-    "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/",
-    "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0ZNM3dyRkNlZlhOYlRvVWJ0RTd0MjFyVFplMlUxS3FJcm5SV3BEZnlWcXhyRE9pT2ZlNDlJaC0zUWRqS2ozSk4tcGl2WjJuWGdmd0UtbGxLc2pCNXJCdXoxSFBwek04Y29sbUg2UUp0WnZsNS0zM0ZPS1p5R1JuT2tFUXdXcTJyRlVveXJERHEwS2xfQ2ZobkgyeXBHMTJrbzk3ZnF5MzRUUzQ?oc=5",
-    "https://screenrant.com/jim-caviezel-zero-ad-the-birth-of-christ-box-office-opening-weekend-domestic-result/",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JNWF3UFJNYmVvRXRpRXlSXzc4SUtvWlJubktxdEdqT3plQzdDbjhkNzZJTU1Ob05ieEJQczIxR1pqM3BlQV9pYVhDMEhOMkdzY08wajMwUmpxV3dPNTdjWEU1N3FCZjRPTGx1eUM1eUMxaFd6WWk3Ylk2MzRsQQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg"
-  },
-  {
    "ts": 1797101707.3938274,
    "title": "Умер Эл Леонг — звезда «Крепкого орешка» и «Смертельного оружия»",
    "rubric": "Индустрия",
@@ -1419,7 +1405,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/c78kbj781ddvmSn5mgLWFQbC7di.jpg"
+  },
+  {
+   "ts": 1797702739.1821666,
+   "title": "Янг Мазино и Кристофер Экклстон сыграют в сай-фай триллере «Морская звезда»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/cRuVRx1DMe2hBkz5pssVqdpCtaQ.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 19"
+ "last_post_hour": "2026-12-19 20"
 }
