@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797055123.3050184,
-   "title": "Колин Фаррелл сыграет шефа полиции в сериале A24 и Prime Video",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.film.ru/news/kolin-farrell-v-novom-seriale"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
-  },
-  {
-   "ts": 1797056715.7301195,
-   "title": "Квентин Тарантино посетовал на нехватку «настоящих мужчин» в Голливуде",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/quentin-tarantino-real-men-cast-hollywood-1236775315/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/1gjcpAa99FAOWGnrUvHEXXsRs7o.jpg"
-  },
-  {
    "ts": 1797061982.4930885,
    "title": "Трейлер ромкома «Не одни» с Тимоти Шаламе и Селеной Гомес",
    "rubric": "Трейлер",
@@ -1421,7 +1401,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/q71au2YjcwXBMZKNzNgjK7RZ3Hs.jpg"
+  },
+  {
+   "ts": 1797662443.0397089,
+   "title": "Вышел тизер фильма Космические яйца: Новые",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpUlFuTmdPRWFIbnBpcUZ3cGtsV0ZPdUswNTlxZmpiX0NKTzE0M1BTWkVXYmtzUUQ2VGJ0V09JMV8xdGRJcWd3aFZ6QXpQak83VVZ6MG5XMGZUQ05FYWxPSHdoYTB6dw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/iXNIjG6blR7YvJoJJAvbBrO4ZXh.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 08"
+ "last_post_hour": "2026-12-19 09"
 }
