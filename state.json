@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797079628.9090579,
-   "title": "«Рассвет на жатве» готов обойти вторую «Сойку-пересмешницу» в США",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE43cjdkaGg0bTFRbzVUellzVGlmZktHVHpvel9ka2pHZHhpNkIzU3d0THY5dUktaVBtdGdISFdNTlVVUnhuWDhDU1JCbU1QS0dYc25kemFlekxVT3YwV0RfV2daZGRqNVU?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg"
-  },
-  {
-   "ts": 1797082683.2325993,
-   "title": "Приквел «Пацанов» с Дженсеном Эклсом выйдет 3 марта 2027 года",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/vought-rising-the-boys-spin-off-prime-video-release-date-march-2027/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1ziVavsdH03MHK3o1arOYXwsk9E.jpg"
-  },
-  {
    "ts": 1797086635.9478824,
    "title": "Сериал «Чёрные голуби» с Кирой Найтли продлили на третий сезон",
    "rubric": "Сериалы",
@@ -1428,7 +1408,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg"
+  },
+  {
+   "ts": 1797688138.562967,
+   "title": "Анонсирована игра «Война за Вестерос» с участием Джона Сноу",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/game-of-thrones-jon-snow-return-2027-war-for-westeros/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/zZqpAXxVSBtxV9qPBcscfXBcL2w.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 15"
+ "last_post_hour": "2026-12-19 16"
 }
