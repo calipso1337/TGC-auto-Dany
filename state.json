@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797086635.9478824,
-   "title": "Сериал «Чёрные голуби» с Кирой Найтли продлили на третий сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMlV2YlhtWFFwRi1SZWxqTTdpOGRTbm55SzV2TFp2YjZMX3Y5U09mMHltOWFMMnBGRU5vdTR5c2lBcXJQaU1fdTNjdXlqdnI5Z09DZTkyNDFVc3BJcWVIYzBvMG5VdjRwdldSQmhvNmN5Zkh5ZFRDU1dUNEJ4MFhGeVlvenM4SnR5MV9mWERIWS1ic3Jlb05sMGVPTUpfMktvaGZvWDIzRURtTGRpdXZmUThacjdYSHBw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/hP5pMJfxbY9p72LgEY6j9qGidtE.jpg"
-  },
-  {
-   "ts": 1797088076.478436,
-   "title": "Мультфильм Disney «Хексед» снимают с показов в 555 кинотеатрах",
-   "rubric": "Касса",
-   "urls": [
-    "https://screenrant.com/disney-hexed-box-office-theater-removal-week-3/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg"
-  },
-  {
    "ts": 1797091676.674644,
    "title": "Рубен Эстлунд раскритиковал современные гендерные клише в кино",
    "rubric": "Индустрия",
@@ -1429,7 +1409,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/26MCwfwuARprid6gIdyx1TY0jOb.jpg"
+  },
+  {
+   "ts": 1797693870.8867154,
+   "title": "4 сезон «Магической битвы» получил новый трейлер и дату премьеры",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZeTRSSzUwZTk0c283MTlCamoyV3ZRX3RwUklVYjQyQ2tRbjg4NHhoUVRwei13SG9NMU9xcENJWFN2eUpzeU5td0xWY3FyOF9WcVZBaGhxRGxTTGpWMndsODAxVGVMcFVZcHZJTTljd1ptQWJVZjctY0k4OA?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXluWDRnT2lCQUtMZ240d0xLblVsZmJUMGZXdXdNQnZreXpsUURyMmxXQS1KYVNpYkszNjVTeFFyWWNSdEdCOFJVRUVnQzFtU25CYUFzOFBTTVBpQnczRlptU2dscmV0TW9Oc2VOb1RXSkcxd0NXTEtfeHJ1QkZLMTdEaFdsRGtFeS1iNWVOcEF6eGJGLUJ2NEZqTHo1UzNf?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/imFE1Aeex1K5wMazVgUCRoH56th.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 17"
+ "last_post_hour": "2026-12-19 18"
 }
