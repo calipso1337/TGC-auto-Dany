@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797074665.5630252,
-   "title": "Первые серии «Гарри Поттера» от HBO будут длиннее часа",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1IaVFZTmpsRUE0S21GU25PVFRmenl6RzZsaW1MLVJEc2ZzWlo3aC16WHhQSGtnVUxaTloycUJGNzlCalN6eDloajFnazFxVTBqWGNVNkhydFM3aTRKUUljYW1jQ3hzOHhfMGQ2U2MtdkFjdWpfRTd4Umd4UQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/8ETWSVaRiNGst4LUNZHiQ9J2bJV.jpg"
-  },
-  {
    "ts": 1797079628.9090579,
    "title": "«Рассвет на жатве» готов обойти вторую «Сойку-пересмешницу» в США",
    "rubric": "Касса",
@@ -1416,7 +1406,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/pGbP900NvKzOtLWdyH0sWmLQu1G.jpg"
+  },
+  {
+   "ts": 1797680857.4925752,
+   "title": "Анонсирован новый фильм «Моя геройская академия»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNwVVVVb0NneUp6ZzRhdFd3ekFscmd0Z3MzLXlIcVlCaGN6TEdUdXFsUGg3aGZmR1p2ZFVFTTNDN2tJcy0wdUFMYXFXUkZ3X1hJaFNla1R1eEZjTXhyNzFpelhyRDM2b2xmeWtMUm9PbUlfZTdHbHNFeDdUZl9sS3VmZ2lmM0FwMVhSQ0s3MWpTYXhiWVhxSjlWaFVSc0wwZDdaMmVFMEJkTk80LVE?oc=5",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSkJNQ3RUa21oUjVVYkNzY3FOOWFuMy14SU5CZV9jWHpKTVhqWnNzcWVZaEI1SU1vbmJfZHNmTHdybmlkcmpnbzBKeWhFSGhDWHFSRHZQRjZMRHYwenM1ZmhWa3daR0NkRmd6OS1zUC1Gc3lXUUtnZUptelJ6aVdrck5vRDRETThKZHFxOHdIbURGZDEzTUk3MUlSYnRRbkFfWXBmUy0wZmU1WGM1LV9obUIyUEQ3aXhrVkNzaHVuclZ4d0JSOWN4dUxiNW1TUUV4R1ZUQXdjbzI0NnAyS1BYeENlRGZCWUMyYXhv0gHwAUFVX3lxTE5PbF9DaTVFSzc1aGtxMko4QU5MRTRkeFdYZnN2Vlo1WXJTUU5wSlBLNTJ3bG5GYlhTNVBYcmJkVVFSSGQ1R0hKQk9fV05oQ0Q2WjZrMnVscVktVkhVTXEtYmJfQ3Vtc1B4VWtWQWgzVHJCdnhaMHVONTVJUzliRnZNOHUyMEEtZFFmY05CZEs4aXJqZ2IwMXE3TGhxOUltejZVV0Nvdzc3OGF3OUoybm5NNG93R09WUE0yVjRNM2s5QU9IVi1aRnlfQTA5RWUzZ2NUd3F2QUE1cHowTWlhakRydU1vYUdxRjRJQmU3YXNfNQ?oc=5"
+   ],
+   "image": "article",
+   "image_url": "https://variety.com/wp-content/uploads/2026/09/My-Hero-Academia-You-Say-Run.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 13"
+ "last_post_hour": "2026-12-19 14"
 }
