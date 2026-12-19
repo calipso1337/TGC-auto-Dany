@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797048966.7931242,
-   "title": "Николь Кидман и Сандра Буллок на премьере «Практической магии 2»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHJHVnlZeTB6QnFlejBnclpyd0JCUk1rWHd4aWpCVjdiRVZuZU1WSjJMd1BBcU1ZaEVHOEM0Z3h5Y1hSQXFkMW9fbWVXejE5dzJCVGMtMkdmOGZLaXl0aE1IRzhTdVJWZDloNTR2RDhwbnRSbE14Vy1TaTFhcjB1U2t4d1FtbzRpTTZVOVpSTk8xblp4SC14LXlGeDJxbERZV3FUdU13NVU3ZGNKRWc?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg"
-  },
-  {
    "ts": 1797055123.3050184,
    "title": "Колин Фаррелл сыграет шефа полиции в сериале A24 и Prime Video",
    "rubric": "Кастинг",
@@ -1410,7 +1400,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/fM845n4lxpX3GtTo1DGvjSVAv1Z.jpg"
+  },
+  {
+   "ts": 1797655934.791375,
+   "title": "Мэтт Дэймон и Бен Аффлек узнали, кто из них лучший актёр по версии Netflix",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/matt-damon-better-actor-ben-affleck-netflix-analytics-1236780553/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/gFph0uq6i9gLwtvCKTYu41PoxoQ.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 06"
+ "last_post_hour": "2026-12-19 07"
 }
