@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797091676.674644,
-   "title": "Рубен Эстлунд раскритиковал современные гендерные клише в кино",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeHpyU3I2MFQ3c2t4RmdMM09Cd0tldVZQTEpYODgtS0RVTF9NZkdicFFxaGxBX29LSnVfMTZnQXRMaWFpWUdZd3RmVXBERDh3NzJFdzREcjBidUxkWFhBTFRrVll2QWFXck1HeTNNeUV1WDFyWERxczlZNFB3SzZaWTQyYlBONTRFd1dsMDA2eVo3ZE92Y2NMNUJGNElsMUFtWDJUTHNnRQ?oc=5",
-    "https://variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/4guO74SMutkaozyYFMvctFPf2jm.jpg"
-  },
-  {
    "ts": 1797095400.039482,
    "title": "«Zero A.D.: Рождение Христа» впервые вывела Angel Studios на 1-е место в США",
    "rubric": "Касса",
@@ -1420,7 +1409,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/imFE1Aeex1K5wMazVgUCRoH56th.jpg"
+  },
+  {
+   "ts": 1797696553.5708327,
+   "title": "Сериал «Спартак: Дом Ашура» спасён и получит второй сезон",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDBSeWJNbGUxaGxYeFVNb3p5SUdJWXplOUpoOWZtdW5VS1BSZkNndXdYeTNQMUs2VEpHR1Y5V21zbzdaV2RRUW0zc2RqOXdxTVFUeUZDa1p6NVNZRlBQcnFjZXZzQXZtekJLY3NhMTFYTzV0VlI0Nk4zQmRJemtqaGFUMF9CQ3NMb3IwLVRqM1VpSW9oMFdPM1Y2dVA5UWRzZlZaUVZIZ1ppQ1NPOEUzUmREaU5WeDdUYXZxcHhJVTA?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/c78kbj781ddvmSn5mgLWFQbC7di.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 18"
+ "last_post_hour": "2026-12-19 19"
 }
