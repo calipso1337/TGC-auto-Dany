@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797066508.6918445,
-   "title": "«Мстители: Судный день» идут на рекорд предпродаж в Китае",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQ1pVSmhZRlB5Yk1yOHdtWFdHdUlvTm5Wb2lwTTlOMFE3ZGlFdGxmYnZzM2dHY29lc1lTRVVFMkJ2M3RlLXdHbEVlcnhNWHpaSXg2OXFqNE0zNHFaSzMwN29PdFVZM2s?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZWFVHODRXMGkwb00yYUc3VDJhaGNwRHg5RHRfcVNpX0JIQnVfMExTS01aUnF4V1BTZk5lUGtCVl9DRmYzdndvZ3RWVGNkS3VUNV8w?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg"
-  },
-  {
    "ts": 1797070343.227016,
    "title": "Надежда Михалкова снимет новую экранизацию «Анны Карениной»",
    "rubric": "Россия",
@@ -1415,7 +1404,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/v9ukVIUGT1vQ3KuPVLSua7FfS9s.jpg"
+  },
+  {
+   "ts": 1797672681.5235133,
+   "title": "«Наруто» возвращается: анонсированы новый аниме-сериал и манга",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://screenrant.com/naruto-25th-anniversary-special-announcement/",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXZvUUFsbTlwRW1xSUNqd2xwa1U3QVpnQ0VjS1dtWm1lNHdvNlQ5YnZ2VWJsUEdOYldfdjY1dEJETWdDakFMVlBwRHR2SnJJX0ZQSVJieEM4LWxSaUFzNjI4UDNkazRPNFEzN1c5NHpRajRFWkNrQ3Ixb19wb0lkZW1KUVIxeXYyNGZxcktWNXVtMU1RUE1fQjJ0TQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/lixcr6nLdTDIJu0YHhBtMBLpQya.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 11"
+ "last_post_hour": "2026-12-19 12"
 }
