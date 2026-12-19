@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797115984.2693293,
-   "title": "Джо Карнахан написал сценарий «Плохих парней 5» с помощью ИИ",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/film/news/joe-carnahan-wrote-bad-boys-5-script-ai-1236973235/",
-    "https://screenrant.com/bad-boys-5-script-update-ai-joe-carnahan-explained/"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/12/MCDBABO_SP009.jpg"
-  },
-  {
    "ts": 1797133261.385988,
    "title": "«Престиж» Кристофера Нолана вернут в кинотеатры в новом формате",
    "rubric": "Индустрия",
@@ -1417,7 +1406,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg"
+  },
+  {
+   "ts": 1797721096.0021088,
+   "title": "Скарлетт Йоханссон сыграет в фильме «Бэтмен. Часть 2»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/naZFeXyIBdqIZo1JjSrrhbcTB4P.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 00"
+ "last_post_hour": "2026-12-20 01"
 }
