@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797027320.524333,
-   "title": "Патрик Уилсон сыграет с Киану Ривзом в ремейке «Гангстер, коп, дьявол»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-keanu-reeves-james-wan-1236775024/"
-   ],
-   "image": "article",
-   "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Patrick-Wilson-and-James-Wan-Split-Getty-H-2026.jpg"
-  },
-  {
-   "ts": 1797047175.5425828,
-   "title": "Голливудская мелодрама «Деннис» с Юрой Борисовым вошла в программу «Сандэнса»",
-   "rubric": "Фестивали",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNC03T0hKLTNBb1BLZHhOT2tKejNNc0ZtOVN5T2NqaFlzUGRsMGJmSXZ0RzR0U3BVYUNOanRqYXhHN1ltZ2UyXy1CYVpIWFhUNWgxSXh6UHNxNS1tSHRGeUpVYk1LbUJURXlHX0Jad0E0NWlkNGRXVmp1b2xxRVNpMHBkOWJfM0VUcVNKckJFdjd6M2FrWDRZbURYVDQ3UDlmelUyc0FNb3JwX3ZwV2ZibHE5MTd0R0FJWUxfanhrQUF1LUU?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/3qoOc2BqxhLJftssIWH7UpC8JLN.jpg"
-  },
-  {
    "ts": 1797048966.7931242,
    "title": "Николь Кидман и Сандра Буллок на премьере «Практической магии 2»",
    "rubric": "Премьера",
@@ -1416,7 +1396,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/d3ZDvSpmVOfI3rESnlk6x1Y67E1.jpg"
+  },
+  {
+   "ts": 1797652037.6076632,
+   "title": "Вселенная Halo получит полнометражный фильм от Skydance",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/halo-movie-confirmed/",
+    "https://collider.com/warcraft-series-fallout-producers-jonathan-nolan-lisa-joy/",
+    "https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/",
+    "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
+    "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/fM845n4lxpX3GtTo1DGvjSVAv1Z.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 01"
+ "last_post_hour": "2026-12-19 06"
 }
