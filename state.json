@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797104130.8299115,
-   "title": "Новый «Терминатор» может завершить оригинальную трилогию",
-   "rubric": "Слухи",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUWZKTTRJQlF5T0tOY0VyOXZ5cUd0X1UwTUlmWlYySWtTNHNxZ2poR0g4aThFTTNlZlBzRnlDWjlOTFpJYkllWThvY0dmTzRZb2ZObFFud296LVBSeU9OZFZDWV9FWjNOeHRpZW9qYXVxdXFpRzJLYnZPVjZUdjg1d0c5TE5WVUcxc1VRMEtob0ZwTWFsUHlHdE5hUDQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/6nbPNXe6bQ77sYoFAPGDDTwtcGd.jpg"
-  },
-  {
-   "ts": 1797106185.5581822,
-   "title": "Джеймс Кэмерон опроверг слухи о конфликте с Disney из-за сделки со Skydance",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/james-cameron-disney-bad-blood-claim-skydance-deal-avatar-1236973187/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/qM3hkhRmqKVRVi1M9jd8sSEMjXf.jpg"
-  },
-  {
    "ts": 1797109778.5374994,
    "title": "Netflix запустит в разработку спин-офф сериала «Манифест»",
    "rubric": "Сериалы",
@@ -1427,7 +1407,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg"
+  },
+  {
+   "ts": 1797713208.932201,
+   "title": "Скарлетт Йоханссон — о роли в сиквеле «Бэтмена»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg"
   }
  ],
- "last_post_hour": "2026-12-19 22"
+ "last_post_hour": "2026-12-19 23"
 }
