@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797191397.1019928,
-   "title": "Завершились съёмки 5 сезона сериала «Джек Ричер» с Аланом Ричсоном",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2hSRTMwVGpBLWZiTTZKVll5enlhQVJHX1A1WWcxTTlpRERTcXJPckhsQk5QV3NMSk9XSHl1Q2ljM3VXZ2VZNUswV29BRlBwVi0xQXdJOVFuVVBOR0ZEdW1lakFrVDR2ZVlaemRicEVOTmhNbTRHYmwwNW1lZENIWFJHOW4xSUZfODFmNzR4NGpiV2FDZmYw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg"
-  },
-  {
    "ts": 1797194371.8125594,
    "title": "Спустя 21 год: завершились съёмки сиквела комедии «Привет семье!»",
    "rubric": "Индустрия",
@@ -1422,7 +1412,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
+  },
+  {
+   "ts": 1797798120.0952086,
+   "title": "Первые кадры сериала «Гарри Поттер»: Джонни Флинн в роли Люциуса Малфоя",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://screenrant.com/harry-potter-season-1-lucius-malfoy-johnny-flynn-first-look/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 22"
+ "last_post_hour": "2026-12-20 23"
 }
