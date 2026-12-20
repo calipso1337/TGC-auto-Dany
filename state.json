@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797194371.8125594,
-   "title": "Спустя 21 год: завершились съёмки сиквела комедии «Привет семье!»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-    "https://variety.com/2026/film/news/jean-smart-the-family-stone-sequel-production-wraps-1236973548/",
-    "https://deadline.com/2026/12/jean-smart-outsider-the-family-stone-sequel-set-1237249170/"
-   ],
-   "image": "article",
-   "image_url": "https://deadline.com/wp-content/uploads/2026/12/The-Families-Stone.png"
-  },
-  {
    "ts": 1797198709.7350473,
    "title": "Фильм Джесси Айзенберга «Дебют» показал лучший ограниченный старт 2026 года",
    "rubric": "Касса",
@@ -1422,7 +1410,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg"
+  },
+  {
+   "ts": 1797800858.0136697,
+   "title": "«Мстители: Судный день» собрали $975 млн за первый уикенд",
+   "rubric": "Касса",
+   "urls": [
+    "https://variety.com/2026/artisans/features/dune-3-300-foot-sandworm-1236978188/",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uXzh6WnpKRmlnTlNqVkliMkdDZG1OQkRpV3JybDJYalIyYlNqWFRSQldrRXpsNXhmdmV1N0c4TFpnWTZzMXh6QXZYSmFOXzFL0gFLQVVfeXFMTkszOV9sTGk2b1lYNlpqUmxlUUE0Y0ZQUzhXb2JsMEV4X3lRS05LQkg3cFF0SGRlVFhpbGJwamM4T0doeUxwMnF3NnJv?oc=5",
+    "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-records-opening-weekend-1236980576/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vdXViYUFvVWVFRW9QNHpkX2F0WUlKY3ZCNHJzTUhCTFZwYl9xZkFoOXgxc2V0NGxJLTdiMk43TVVzZG8tXzRydjFzMG5uRW1RV3Y3ZjJkLURidm5qVkJZYWpRV29mQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUWpHYjZkdTlPSlNtZ2ZQd2dGZXRIaDRDU3RwaDQzVFRrTDkyX0pVWmgxQmhvazFxUDNGLVFpNEhzTTJ3bERMMTVvMGMyUFBndlg1UVZJSC1keUE2OHFsakNYVGtsZkxkSG5zTjhMRmJVOVdHLXdldVVWbkxTZDRMYjdSdExNekMxYXRDQXlsd9IBlwFBVV95cUxPU2JBRW1UY3laRzZtamhzSURCSUFrNlNmaGQzZVY4Rk1kdE5PdUNpU1JoNHowNTJscDVEelV4RjZBRVJ6ckZmajN4azBnNjdvRHJHRE01WFNkZ3F0QWNhRnhDN3B0UGZ4M0RfOTI4X01rRGN1UFNNa0xEODItdEJha0JncDBaeThSTkJQeXlDWDZncGZyVG9v?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 23"
+ "last_post_hour": "2026-12-21 00"
 }
