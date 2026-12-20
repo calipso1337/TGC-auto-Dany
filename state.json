@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797184469.3410058,
-   "title": "Умер Ли Мэйджорс — звезда сериала «Человек на шесть миллионов долларов»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/",
-    "https://www.slashfilm.com/2344512/lee-majors-the-six-million-dollar-man-tv-star-dead-obituary/",
-    "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/ylu6EnPkQM2Q9xzBzjUCPrfeh1M.jpg"
-  },
-  {
    "ts": 1797187416.25041,
    "title": "Universal первее всех собрала $2 млрд в прокате США за 2026 год",
    "rubric": "Касса",
@@ -1429,7 +1417,17 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1797791596.2763338,
+   "title": "Дени Вильнёв обошёлся без ИИ при создании «Дюны 3»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://deadline.com/2026/12/denis-villeneuve-used-no-ai-making-dune-part-three-1237255242/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 20"
+ "last_post_hour": "2026-12-20 21"
 }
