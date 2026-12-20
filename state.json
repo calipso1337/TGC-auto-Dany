@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797160782.3582096,
-   "title": "HBO не покажет критикам новый сериал о Гарри Поттере до премьеры",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.kinonews.ru/news_144632/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ljHhF10FBVgn6QmCj6FlGmUzmyP.jpg"
-  },
-  {
-   "ts": 1797164817.5847728,
-   "title": "Звёзды «Шерлока» Мартин Фриман и Марк Гейтисс воссоединятся для рождественского хоррора BBC",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/sherlock-reunion-mark-gatiss-martin-freeman-charles-dickens-adaptation-bbc/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/nrO54AzrxiNgCjBUOSz6ebyxDZY.jpg"
-  },
-  {
    "ts": 1797168973.4563131,
    "title": "Звезда «Амели» Одри Тоту работает над полнометражным мультфильмом",
    "rubric": "Индустрия",
@@ -1423,7 +1403,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/rqUTReetczemvN1HMv4rvxKcPV8.jpg"
+  },
+  {
+   "ts": 1797769935.740911,
+   "title": "ТНТ и «Кинопоиск» выпустили финальный трейлер сериала «Тайный город»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGJUQWpGdkdUV0F6bURWTzhrWHBvRlJZd1hiU0xfNHRMUTM2alkwRjBkVFZ0LTNpalBsekhWcWhDOVZXVlQwcW0zU2tKTWVHaGttUmxqNUF5c2loREt1SlQxSDl3VGhrT0NqcDBpOW11UUMtcVFvUFVHckhYS1JYRDhNZ1p4eVBHU3dFazA5NWxRaWVOdHA2VFZuVktYZk05ZW1XeUU1cXBySDNuQUtNRHk0VWVzbWlOcGJqMWdjc2lRNTQ3MlRWSXRn?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-20 14"
+ "last_post_hour": "2026-12-20 15"
 }
