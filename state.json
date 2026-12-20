@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797174548.4331334,
-   "title": "Кинотеатры готовятся к «Дню Дюны» и Мстителям",
-   "rubric": "Касса",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
-    "https://collider.com/frisco-king-tulsa-king-spinoff-december-18-premiere/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
-  },
-  {
    "ts": 1797179627.587951,
    "title": "Трейлер 2-го сезона сериала «Манюня: Детство Ба»",
    "rubric": "Трейлер",
@@ -1413,7 +1402,24 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
+  },
+  {
+   "ts": 1797782248.3670564,
+   "title": "«Мстители: Доктор Дум» собрали рекордные $533 млн за первый уикенд",
+   "rubric": "Касса",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeEJRWEo3TURfSVAxLWgteWdkdWFLa2lsSXJZTjBxQkJaR2NiNGp6b0VKYlg0am9FVDJNSS1FOWl5UUN1NEMwZWJJcnQzZmZLT2NJc2JKem1mV2hvMGo1eGhObmJMR2FabHhQMTdnbkVsZEpGUGdPb1R3MHVheWd3OFNUcldjcWlld2R0OXV0WlNWRy03cGhwejRvYkk4bHRYUjI0d3dyU1dyWm4xOFZvMVFRbEprWUdITEpxeDRaZ09MVkIybWx1eFhrc1M0QUc2LWtxRF9ZYUFtSDFhelZhVDZMbnbSAeoBQVVfeXFMUHR5amUxaXNrNGNnSVAxOEE2dm93dlNRdjk5MWVYZ2wtX1k1YlhyS0VWMkUyNDhIUk5OYmVIbEhwbE93LS1jTTNPZUlPLW5uRnRiTF9WUm1qNHdERzhYZ2NBYlQ2UzZHSEN3YXR3ZDdTMXJSU3Rla1AzMEtaOVJaUUlsTGZ1d0hINEl6X2dWcTRCMHpfWXZTV21VQ0ppcUNsRWd2QXJrMy0tSUxaMmxEWEwtV3QzY1RUTzM0RUktWUpZelF6WGl1akdMZi00MTc5eGtsYTNmcE1oUm56T0t3N3NKdGplaDdsMnVR?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMEwtY1pjTzZuRGtZTWVPTnBpZGxLSFY3ejFmeGs0LTNiSjd3TmtFckNuQXdMUndwREc1OHRMU3U5Rkh3QWE3T1FndlhDendQS2pmeUdndkkzeTcySF94V3VmOGtEOHhXVmdfRmpYMHVnU1hEU2RHVmpZSzNzaVpxbUc2cEVSM255VF90cEREenpqbXF2QU4wRVNpa1BoWTNUck5GWjRHUnlSRTVNTjZ4eWhtSnhoYXUxRVNkVy1XeUFGV1l1NTRkU1pLSFRIUUk4LW1IcUZzVURUemctUjdLN3I1eWNTQ2dTVzV6UNIB8gFBVV95cUxOVHVUUmJ0a2ZLX0JfLTdTMWJqUm9jSGhvUEJwcHhZaWZnWDFuQnZ5MC03dzBnUkdSbXNSdG9scXJETWpFZzNCTjZ3WWRueGswZWdjcldiTEVYNFZ2b1V2UWE0QWl4dTdVWkVyX3lPaXotREctX195QkExYndzdW0yRHlxdFdiQ3ZqanpTWE9xRmVhamQwY2Vpb25GLXdrTERZNnJBblVtX3lOWENlYUc0TzJZODBWYTJSMl91MVFxTW4xU2dnQ2o2V3FLa2ZWa2c4Nll5clBZQ0kxNnI3enViUFFKb1JmbkNlOUhva3lNQTZ6Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRjZsYW5WTGVudW0tQjI2U3h0RDlqOFlYbXN3UXJTN2JNSTdFeTU1c25Ca0JHc3ZmTTlsTDN1aG93dVRxTGF2TDJDdHRLYTFZSUdGeUJSSkhwN09YcVR4d2g0ckgzVkRvZ2N1c0ZUeXhtMmZWOERiNmMzczh6SnFGSFl2T3VZNV9XV3JFZmpyb2otQjR5U1c3a0xRX2lEdGxr?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNUdOTGZLLU15YmhDNTVJRzJCNnh0dGFTalVUWHg5R0E0QnZFWEZ6NTR6U2lWYUpFOVpvOEo1d2R6ZUI2NU5GRUxCQmhmM2RBRmJyb1dCYXlBY0dveXBwa3VxcDkyak5EcWV0aFFzamRUMERpUmMxV1gzZTF4Um5uWjZuZktKbnFmUllRMA?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQm1UYmNIZzVJVTBTQnJGSTgyS0NuU0JUYnhtZ3pDbFg0SHNHRTRMSHpmcTdaNDlKWFMwUTlXcGJlN01MNGZtU2pVdXVnZjBRcXpLQ0VmYVgxOTBaTFh4TmpmczRmNi1kalkyU2J1RWtsdkZLRzd0RHFDZV9peTVBb1d1Y0FnOFhRM1drQndQXzNkdmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1aa2FkakQ0UDdGbjhTdHdEM2tGYlJVTUoyVkJjbVRSTGtRWk5CZnR5ZzBDdlVYVTB3QklkdzJDRzJzQUFNRnp0RHU5enBDNkUzZEFvNjFaTjRCdVhfdm90Rm5n?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdmhzRllqeTFISzg4NWNtSURMeDFXZ3NMNlYtb0Y1bnFOdDlLenlBam1MTVdUbEgwTTB5b0RyaV9Za0V4cW9WY2wzS0VvUnNnaDNScFFRNmpoYzdjSjFEVzJMUWY1SVNHLUtZSEhwbWhHcEhUWXVyMVo3WndTQnBWblNSeU9qLUdhbFIwYXJua3VKbGZJWTk1N1B5bGJEMUc0elRrQncyQXIxZFdtVFhuZTNJOUswT1VNQjJIXzNuOTJVMjltc2VWSVVkUdIB2AFBVV95cUxPXzF3MnVxc0hod3hLb2dveDZDTHlvbm5zQ3EwMFNldWlHaEZZRXFSNl9EM1hXaHZUSEFmOG5pTV9nMHBadkp6RjBmdThnQkVERE92VGZKblgtWnJ3RDNwaXA1MmN5Yk9iUTU0b0hxS0VzcDRZYXk0UWEyWHNlSVM3UUliSloyMGFSWmR3bVpLelFlaXd6Qm1RUGd1YkY5WXhUcFBtMFdCMlExdndoNW1CTGthSTd0ekhDR3JLQ180UTZrVGV5R05xakFWU2dvckZrRmsxQV96aHU?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYaDNmNVdkU2hvbTdZQ1B0NG1jMVBTYjRIcXVkd2hBcnozZ250UGVxaF9LNXprTzhTWTNKM0NBbVBuempoVEdPaFNucGtlaEx2SnNFZ1J0SEpycEJ1WVl0aTlB?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 17"
+ "last_post_hour": "2026-12-20 18"
 }
