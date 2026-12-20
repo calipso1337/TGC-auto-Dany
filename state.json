@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797198709.7350473,
-   "title": "Фильм Джесси Айзенберга «Дебют» показал лучший ограниченный старт 2026 года",
-   "rubric": "Касса",
-   "urls": [
-    "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLXFiekhwejRDY2xMVWFuNnQtMWREZTF1OFBDTnJaVzRNMU8xbXJYZXRKSzJwTVdRcVY3MndORmprMk5FN0gzVlZPa19nTnZsR1dUclpWLVRfTE5IM1dyN1pqMzZaVFVoZzhndk5WbE1kU3lNamNaV0xPcDMxSHFLdndGR0xranpURmRONk51cE1icGc3a2tJcUJGcnZpaDZNb0RFVFgzSDbSAa4BQVVfeXFMTTdnTWtvaGJuMjIwOFNTUm9wTzVEYjFURDA4UzZuZUJNdGw4cG9Jb1hhSzQ5c2pGZ3VRaHNGOEF4ekhxazIwdDZ2T2c3ZmRvMGlyd01zU0RFNGhkRC1LN0VQSnhqUUxWcHJ6dHJGODBueDNCWXVhT05iZ2pNNHhmQ2tBODJKZXYzcTBOU0p5Z1o4cFNkcVlnZWRJcndrNHMtQUlaMDVPNFVqRXZ3Xzhn?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg"
-  },
-  {
-   "ts": 1797201300.3761814,
-   "title": "Сериал «Твои друзья и соседи» с Джоном Хэммом продлили на третий сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/your-friends-and-neighbors-apple-tv-crime-series/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/e0mloha4ZQfLVZj0nsUtU7AoRs4.jpg"
-  },
-  {
    "ts": 1797219466.107211,
    "title": "Дени Вильнёв — о Роберте Паттинсоне и новом «Джеймсе Бонде»",
    "rubric": "Индустрия",
@@ -1424,7 +1403,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg"
+  },
+  {
+   "ts": 1797806525.495779,
+   "title": "Второй трейлер комедии Фантомас. Новый мир",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5fRGJiR3Z5RU5qUjByMThMcTg2TmF4LVdXMDltSHRvaWJWeHUwdHlBaWQyV3lZUzNtV1JCSDh5WWptdi1naGozWTNGTzRQMUFITzVUcGxYVkZHUFl2SUQ5LXdTNXBTVEVQVi1UdC0yZEMyQQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w780/ppX1pgyZjq1JCZ6KAAKR3McZNpl.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 00"
+ "last_post_hour": "2026-12-21 01"
 }
