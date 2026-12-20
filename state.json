@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797187416.25041,
-   "title": "Universal первее всех собрала $2 млрд в прокате США за 2026 год",
-   "rubric": "Касса",
-   "urls": [
-    "https://www.film.ru/news/universal-sobrala-2-mlrd-v-prokate-v-2026-godu",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcGNJaDZaZDRQMUdjdU1NWTNscG9uNVZYQ1lJTi10TW5KLWNxUElHU0Z5aEI3bXhhdkVNOGgtWnZ4Q2NKWndQM2ZwU1lrU1V6bXd3VV9QNk1vMEZXTTBwclpJZjM2UE9yQzdOT3RyRklqdkV6RGZKZFJDTFJkSnpfdnRIQmRuNExRdGFqT0dla0VjdkZBN05Pb2d2cDFmQjVyTHBnQzNQVE5aRDJtakNGdlh6Ry13THJtXzhSWk1ibDZlS0w1?oc=5",
-    "https://deadline.com/2026/12/box-office-universal-2026-1237249106/",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbG94MTdMZm5WVkdyU19NUVpkczdtOUZkdm9KYU5jSTQxalAwZWxJMU5kbGtnd1J5UURoeDN5ZFRySDJSM2gxUWFVNDVrQnR5VmJuQWZpeXM3UE5hM0JSYUJCZ3I5eFA3S1BLNTV3X1VMRC1iRU1xOUphZHZuYy1BUW1qaEs3Vm8wMk1VM2J6TWQ5VU52WXAwX3JUaW9QNG5DRlV4LXpqX2hmd21kNFJQbHdxaWlQMHdlT3Nn?oc=5",
-    "https://variety.com/2026/film/box-office/universal-domestic-box-office-odyssey-super-mario-obsession-1236973337/",
-    "https://www.hollywoodreporter.com/movies/movie-news/universal-first-studio-2-billion-2026-domestic-box-office-1236775592/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/n3D2Lmwomtbc4SZFO8hLtLL0b5q.jpg"
-  },
-  {
    "ts": 1797191397.1019928,
    "title": "Завершились съёмки 5 сезона сериала «Джек Ричер» с Аланом Ричсоном",
    "rubric": "Сериалы",
@@ -1427,7 +1412,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg"
+  },
+  {
+   "ts": 1797793847.3579926,
+   "title": "Тома Харди заподозрили в срыве съемок 3 сезона «Гангстерленда» из-за GTA 6",
+   "rubric": "Слухи",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDNjTDFaNG1KYzVWUDhOeXF6RWE3RkpaQzlUOHYtV2lzdWJfSERWMmJvRmJ4ZHE1Sk9BSW5GR3NGMURSRzFmRC00cC0ybU9sdV9IQjlXVzlZMVBMOXg4WTQ4eFgxVEd1QjEwVEt3QzMwLUlMVmVlUU9TZXBIb2V5MHNjUk9ZemJidGtieHQxU0RiOVhYTDB0UC1DSjRUQQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 21"
+ "last_post_hour": "2026-12-20 22"
 }
