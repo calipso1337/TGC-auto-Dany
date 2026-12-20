@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797179627.587951,
-   "title": "Трейлер 2-го сезона сериала «Манюня: Детство Ба»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRUFudmcyaUx5TTZDZ0NBamNXTUJuaFktNmF0LWQ2MVFYX3N6NWFjNjRvTHNIcTl4N3Y1X0NYNUloeFE3N0lCWnVCOWZZUFhjaHpiN3dZZ0RYbjk1SF9fNzdabl9VS0E2TWlzWGlJY2JBanpQZDRncktEX090VmtyaHVXWnUxdmFkOEZ5SmVqQWxBdkJLdmlJYlJkbGdNZUhHRm9HRnpVOVBiNERKQ0hOWU1qU3F0V3lKeG0tNzZ3?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1797184469.3410058,
    "title": "Умер Ли Мэйджорс — звезда сериала «Человек на шесть миллионов долларов»",
    "rubric": "Индустрия",
@@ -1419,7 +1409,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg"
+  },
+  {
+   "ts": 1797785884.2778091,
+   "title": "Опубликован тизер третьего сезона сериала «Фоллаут»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aa3I0Q1JYYWhyVC1kRHpvSTZ1aXBoV1NldTlmRHVRM3dXckZMUVFlT01sQ3ZraWlxWXRVTXlfV1VrN2xMMzhPT21qcGZrX0k?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 18"
+ "last_post_hour": "2026-12-20 19"
 }
