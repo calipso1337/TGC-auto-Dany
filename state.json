@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797142821.6057382,
-   "title": "Дублер Тома Круза из «Лучшего стрелка» улетел в космос",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.slashfilm.com/2337601/top-gun-stunt-pilot-real-life-astronaut-scott-altman/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/dBgxEkWe17R0AJDAvAhpeVELQx2.jpg"
-  },
-  {
    "ts": 1797148470.3483832,
    "title": "Ник Фрост обещает больше сцен с Хагридом в новом «Гарри Поттере»",
    "rubric": "Сериалы",
@@ -1416,7 +1406,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/9f3YOHjVhoejYYtB9zZWCL5OlC2.jpg"
+  },
+  {
+   "ts": 1797748191.2896104,
+   "title": "Аарон Тейлор-Джонсон похудел ради хоррора «Вервульф»",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 08"
+ "last_post_hour": "2026-12-20 09"
 }
