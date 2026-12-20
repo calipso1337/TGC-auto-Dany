@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797158690.3986182,
-   "title": "Дж. К. Роулинг объяснила пропуск премьеры сериала по «Гарри Поттеру»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/jk-rowling-missing-harry-potter-premiere-family-trans-1237249082/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/8VDx3K8NBGJDEWr4KdsGsuT8wuj.jpg"
-  },
-  {
    "ts": 1797160782.3582096,
    "title": "HBO не покажет критикам новый сериал о Гарри Поттере до премьеры",
    "rubric": "Сериалы",
@@ -1421,7 +1411,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ay8uvMrQNQcChIDMyfw60eAziQv.jpg"
+  },
+  {
+   "ts": 1797764432.855562,
+   "title": "«Ван-Пис: Долина Бога» получил тизер и дату премьеры",
+   "rubric": "Премьера",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qa1dVSVFEV29kRW5kSzNQbmY4MmdlYVNLMFNhZzZrTkVHVkFFNksySVVZRFRaNUdmS0x2Yy1idXdmcklqNWwteGR5UjNwZGpGRVRCbHVZYTVMaFRXUWthYlVfc19rTzlnSlVLMEV2d0htcHpKZDF4bTg1SQ?oc=5",
+    "https://screenrant.com/one-piece-film-god-valley-release-date-new-trailer/",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMTBNbkh6NHNfamI0UF9iay1KZldyU0tsVmc0Znp6N0t6VGFBY2k0Z3JWTnlraUpMRG5GR1psRnlJaUN0Y2pUZlhjSmdoeW9tSUFGaURwakE0dElVbHRVV000blRyVVdlakE3ZW9YUmd2UTJsUW1DaDVkaTZGNUd3T1lQRFk5V1RpaE5YcF9taVlpZWhWSmZnOVlCT0RueDJWSHlzUkFfQ2JtdnRvRVo5dE5OYVJWUTA0dUpOWQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/rqUTReetczemvN1HMv4rvxKcPV8.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 12"
+ "last_post_hour": "2026-12-20 14"
 }
