@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797153384.4101405,
-   "title": "Мишель Форбс вернется к роли Ро Ларен в Star Trek: Shadow Frontier",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://screenrant.com/star-trek-deep-space-nine-original-lead-mtg-shadow-frontier/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/m9QwPVEyNIhohfxi1GDPeu98xDP.jpg"
-  },
-  {
    "ts": 1797158690.3986182,
    "title": "Дж. К. Роулинг объяснила пропуск премьеры сериала по «Гарри Поттеру»",
    "rubric": "Индустрия",
@@ -1421,7 +1411,17 @@
    ],
    "image": "banner",
    "image_url": null
+  },
+  {
+   "ts": 1797759867.4523938,
+   "title": "Сериал «Секретный уровень» официально продлили на второй сезон",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0JJUWhoZTNGSmpoSXNNei1ZZ1l3ejRQeGFjWjlWQ3BaWlg3Sll5WFIwZ1dYdmNOOENZNHRlYkVSWFVzV21XX096ZTZ0Tm5YNU5hZHB1RnNiTXJRTnZnNklYamRpTjlXMFpnN2tyVUd2c2NMN1pPVGpIcE80RHZHRUo2NFVyNXZiZVkza3czeHVuaHAwV2FwT1o1TS1BMVpkR0RNNnM3Wm1HTmx4OWdrc2RPWjB4MUpzLXo5TEdHZkU?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ay8uvMrQNQcChIDMyfw60eAziQv.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 11"
+ "last_post_hour": "2026-12-20 12"
 }
