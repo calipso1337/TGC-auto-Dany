@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797136883.9051616,
-   "title": "Второй сезон «Дня Шакала» с Эдди Редмэйном выйдет в марте 2027 года",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/the-day-of-the-jackal-season-2-release-date-peacock-march-2027/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg"
-  },
-  {
-   "ts": 1797138495.7772255,
-   "title": "Beyond Fest вводит запрет на фильмы с использованием ИИ",
-   "rubric": "Фестивали",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9XVlBnZkZpQ1ItZUhpN2FpMmtrbl9TSXZudnJRb01MX05yN1oyYzE1dnJpNHFaQzRyOE9MVklyVU52Snc?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1797142821.6057382,
    "title": "Дублер Тома Круза из «Лучшего стрелка» улетел в космос",
    "rubric": "Индустрия",
@@ -1426,7 +1406,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/msCHK5Kh1YbdZ0zPJ2nzPUhhSN9.jpg"
+  },
+  {
+   "ts": 1797745207.9665587,
+   "title": "Аниме «Дандадан» получит фильм и третий сезон",
+   "rubric": "Премьера",
+   "urls": [
+    "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/9f3YOHjVhoejYYtB9zZWCL5OlC2.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 07"
+ "last_post_hour": "2026-12-20 08"
 }
