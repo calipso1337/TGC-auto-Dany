@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797168973.4563131,
-   "title": "Звезда «Амели» Одри Тоту работает над полнометражным мультфильмом",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/d1HVrV8zXy1FJVptmOCkHWG8Jf2.jpg"
-  },
-  {
-   "ts": 1797173549.5349712,
-   "title": "«Физрук» получит новый сезон: Нагиев утвердил сценарий",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQU53T3RMNUxPMlBwQmFFb3RQVHBHMTVCSzNqSWJqdkVBZkwtUnlMRng0aG95R3ZQQjc1a05mS3J1S0VnUF8wN2VkQVFCRzJQXzBtdEFpS2NKZGl1Vl80TzRwWVhfNVkyYnBKelg4M20wcUhmaXFVYmF1cHZwQl9Mbkk3Vk5jZTlENER0Ym1LNGNXRTduanViOFdLZ0JxTVRXX3dkejh1WlZhVVNJREhOMVg0dWplMmRN?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/l3qrgxwqtrph4qt8BpNC8fUNahc.jpg"
-  },
-  {
    "ts": 1797174548.4331334,
    "title": "Кинотеатры готовятся к «Дню Дюны» и Мстителям",
    "rubric": "Касса",
@@ -1423,7 +1403,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/JYgqp8g2kI3SEus9XBDSHukfBN.jpg"
+  },
+  {
+   "ts": 1797778441.3317575,
+   "title": "Кевин Файги: Мстители: Судный день перезапустят MCU",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcXRrZk8takF6R3o2Y2dqUU5GLTJXbmRJNlhNaF9rb2pNdnV4ZEE5MDA3NnpsTEE5TzB5elJQa29pTXg3aUhsX003STV5eGxSV0g4VjJnNklxdWp2N1o3eVJldjFveEFkNl9XWWI3VklIbHZEMklIZVV5MXVLQlB4UEpDZW9KZDZWRkJXMQ?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
   }
  ],
- "last_post_hour": "2026-12-20 16"
+ "last_post_hour": "2026-12-20 17"
 }
