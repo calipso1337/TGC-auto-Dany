@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797148470.3483832,
-   "title": "Ник Фрост обещает больше сцен с Хагридом в новом «Гарри Поттере»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUjB3RjAxYldvTThfRXBaT2Q0TV9ZUHEzVHNqb0ZqdWtEdnBkRmVsQ2YwWVpEY2Z1dno0SVVkcmpGdGRBd2dXY3hjU3BZZEw1OGNWNUJXU3FtNlZla2Jic2VfeURJNmtrV09pd3pZYTJITHEyTEpfQ1J5MUY0dDVrMXlyUGdjbjRvLXpnTGhyOTkwVV9hd3l4bFhSOXlTVW5kaFRma3dYaXRjbGVMTlBEd2tyNURMb0ZrR2hWSw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/sYRC6gXSNHBeTkda5xTKHXBAVfp.jpg"
-  },
-  {
-   "ts": 1797150916.145897,
-   "title": "Мик Джаггер в женском платье и Роберт Де Ниро устроили шоу на SNL",
-   "rubric": "Премьера",
-   "urls": [
-    "https://deadline.com/2026/12/mick-jagger-crashes-robert-de-niro-snl-nativity-sketch-1237249058/",
-    "https://deadline.com/2026/12/robert-de-niro-goes-method-taxi-driver-snl-opening-monologue-1237249026/",
-    "https://deadline.com/2026/12/snl-aziz-ansari-colin-jost-reunion-cold-open-robert-de-niro-1237249022/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/cT8htcckIuyI1Lqwt1CvD02ynTh.jpg"
-  },
-  {
    "ts": 1797153384.4101405,
    "title": "Мишель Форбс вернется к роли Ро Ларен в Star Trek: Shadow Frontier",
    "rubric": "Кастинг",
@@ -1429,7 +1407,21 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg"
+  },
+  {
+   "ts": 1797756683.435266,
+   "title": "«Человек-бензопила» вернётся со вторым сезоном летом 2027 года",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0dpQ0ZVVjh3WWEzZXJXSWt6TmRRNVJMd2JWa2pPT3B3Ym5vQXdGMjU1SGYtdkpwclRqQUR2VVZDRjF6RnRPSVZBNDZDWnoyaU5SeHV0ZW5jRUxyejJYUDl0aEluQjY2VnZZeFVSZVRqQVBUU1M4ajh5QUpVNFJrSmZ2bG8tQU0?oc=5",
+    "https://screenrant.com/chainsaw-man-season-2-summer-2027-release-date-trailer/",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2U1cjNnVGJILTd4aGc5Nmk2QjZXVW9HU3NMN3JEZ2tONG8xbUs3b0hTZmg3MTUyVFVxSW5uVXMxZmVPXzVEbm5xT3pwTHpjRjhtUEoxUkx6Nl9ZQ3F4WC1wV1VIb2RjSk0xMTB5TEI0SW9xbEhuTldDUFI2MVZCWnRhR00wMVNma09ZUXdqTTNMMFYyUmhaQjA5SnZUb2paWE9HX2lmOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHMjBzTERYeTM0b0JYSEd4QmFuYUlaVjhndXMybEgtSG5mRy1lQkNHZlowT05ocjdFeWhrRnBFcWJHZnJtbE1QbUtoUjh2c0NIWnhUS3JJVzJ2eXhmZDhxdExrdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmlDdVNNNWtrMmhzS3hQWmZ2UDNBamJMMEdpZUZ6aEQ2N1diTkNPMFFVWXZSSG01TXQwbzZPS2sweHhYSDZiY1RPS205R3F1Ym9CcjFOUHFHMnZ6dEpYdlBJbmJNRXVlVkkxYjBDbnZuUmlWMzVsOXBHSGlDazJibTdUVVVlZ2RZbVJDZHpuMG9TUnZpd2RveFBIZk44bFczRmJHd3Rhc3VTVnU0Q29XTEo2SDRheG4wZkZPVEMwQ0NwbWxlczdjU1JkYlVrY1ZTMHVZOWxLOVJLN2dFUG9F?oc=5"
+   ],
+   "image": "banner",
+   "image_url": null
   }
  ],
- "last_post_hour": "2026-12-20 10"
+ "last_post_hour": "2026-12-20 11"
 }
