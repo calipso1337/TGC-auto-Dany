@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797252748.9894257,
-   "title": "Сидни Суини снимется в эротическом триллере по «Сонной Лощине»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://screenrant.com/sydney-sweeney-hollow-sleepy-hollow-horror-reimagining/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/xqSmpPJeHo0T5Q42x5Nq46SQyd5.jpg"
-  },
-  {
    "ts": 1797253890.5834851,
    "title": "Новый фильм Гая Ричи с Бенедиктом Камбербэтчем",
    "rubric": "Трейлер",
@@ -1442,7 +1432,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/rPoFpxoIl9TqWpBQc9JEzRDjyGz.jpg"
+  },
+  {
+   "ts": 1797858512.8226058,
+   "title": "Киган-Майкл Ки в трейлере фильма «Невероятная вселенная Эйнштейна»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://collider.com/keegan-michael-key-einsteins-incredible-universe-trailer/"
+   ],
+   "image": "article",
+   "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/keegan-michael-key-exclusive.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 15"
+ "last_post_hour": "2026-12-21 16"
 }
