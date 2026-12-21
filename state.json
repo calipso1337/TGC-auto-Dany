@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797243788.6621983,
-   "title": "Skydance хочет продолжить «Супермена» Ганна и «Бэтмена» Ривза",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144647/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg"
-  },
-  {
    "ts": 1797246772.2689738,
    "title": "Сериал «Чужестранка: Кровь от крови» продлили на третий сезон",
    "rubric": "Сериалы",
@@ -1431,7 +1421,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/adokp1PQlFPXc3uCNC7MHtZ6yNS.jpg"
+  },
+  {
+   "ts": 1797849892.0100482,
+   "title": "Новые кадры второго сезона «Асоки»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR2s0X0VaN2x0T3Rib3lFdWdycmotM25BVWRjMXNKSU93clpKWWlQZ3BVYU0zczZYQm9KU2prc25BRnRtckFkakx4b3NBbGFGSkhuR25jNDl3MFRiVmJvVl83QVhzcWkycTEzNGdhUTZTVmdoNTJQQUhzLW1iaXRUTUZrVjE5eUlVRmFONWQtT0otX2dJbXB1NkROeXc5clhhS2NOaGJUN2FvSXlWa05Qa0xmekZfYlpraXc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/31GIcUUcdQPRkVtmdqgQWJMhXj1.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 12"
+ "last_post_hour": "2026-12-21 13"
 }
