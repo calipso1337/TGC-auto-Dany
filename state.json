@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797246772.2689738,
-   "title": "Сериал «Чужестранка: Кровь от крови» продлили на третий сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1MtQXV6VTQzYmdNX1c1cHFPaGUwZGZRUUZFems4QnBrcDZwV0lKUjlpRE16ZEdtMjhnRWMyeU5mM2d1dFlKNTRTQlZCQy16U19MUmZJb3cxMk8wWDUyNGx2YkVmaDlvZ0JXdlk1NGoxNEp4S29MN0JXallDZ3luOXQzWmwyb2o3b0d2NWtuNzhybFVmUnRHMlhPaEtyX0JWaXp4ODRoem5PaW9vMlluR0pUZGgxajZa?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg"
-  },
-  {
    "ts": 1797252748.9894257,
    "title": "Сидни Суини снимется в эротическом триллере по «Сонной Лощине»",
    "rubric": "Кастинг",
@@ -1441,7 +1431,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/r7uH0Wa7rzHyK83XQpxRZVH76u7.jpg"
+  },
+  {
+   "ts": 1797855016.2300808,
+   "title": "Вышел трейлер байопика «Боги Кнорозова»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-bogov-knorozova",
+    "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yTzdreEpOekZtSGh5NWNGZHMxcnhmanFSZ0gtc1A1aGRlTDkwQ3JZS09zRTdQY3dJMFl6akpXT09Iamc5WU1telpYdUx2RTIwTENjanhoQXh5V3ZvbEtGdXl3cmMzWEo4Q0ItVWpjck4yQnpVZUEzcTVBRDl4bmM?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/rPoFpxoIl9TqWpBQc9JEzRDjyGz.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 14"
+ "last_post_hour": "2026-12-21 15"
 }
