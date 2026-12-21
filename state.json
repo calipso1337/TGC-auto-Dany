@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797281759.6210794,
-   "title": "Игровой «Как приручить дракона 2» выйдет раньше срока",
-   "rubric": "Премьера",
-   "urls": [
-    "https://deadline.com/2026/12/how-to-train-your-dragon-2-the-catch-release-date-change-1237249885/",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDBzZDJUY3ZoX1o5UUhIR3RIcHUzVmlJU0FySFA3Tzd3cWVZU3F6cTZKUDFXU0twellWbXhka0I5eWRuRUNqb0xqdC1uTkw4eDhrM3dOa1pmTXhicl9UMGR3c25VZW42R2VOM1VPd0VnWHJXcmVONkZkeGlRS05yb3NnRkFSUlFIVWE4eQ?oc=5",
-    "https://screenrant.com/how-to-train-your-dragon-2-release-date-2027-early/",
-    "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ao0IpXqBzNafwcWAZwhJeLbit3p.jpg"
-  },
-  {
-   "ts": 1797284793.4727798,
-   "title": "Канал AMC закрывает сериал «Ходячие мертвецы: Мертвый город»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/the-walking-dead-negan-solo-spinoff-jeffrey-dean-morgan-western/",
-    "https://collider.com/the-walking-dead-dead-city-cancelled-season-4-amc/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/vV5LKWmuysEe5wsuZJGbdiL5XJ2.jpg"
-  },
-  {
    "ts": 1797287625.02355,
    "title": "Алекс Куртцман покидает CBS Studios после 15 лет работы",
    "rubric": "Индустрия",
@@ -1432,7 +1408,18 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg"
+  },
+  {
+   "ts": 1797890039.3408864,
+   "title": "Первые кадры хоррора «Джейсон» — тринадцатой части «Пятницы, 13-е»",
+   "rubric": "Премьера",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmaHpBSFdWdk9oUHhJeWdNcUhrdldtT3JZOUIxQWVmRllJOHRTOHJNM1RfckFpeW5iaWItYjJNc3VTRUtMelhaVVRn?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTE9fUldvVmxYV1BUS29JbGw3ZlVwX2JIQldKMTRkTVZhYl9QeE1rQ01pVGlnb1NvU21BNndtdGNOZGsyVE81NVktbmpyNVFDbk9oWVF5RE9PSC1NUGFTZ2dhOUxkQXhmQnZsNHJzNXRCcVVNX0F0WC1haXdPRjlpT0Z1OTEyTjhoYnExWVNZNTFlR0piRGRUbVUyUUtBaDJ6a1lycWxTV1Q?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/26XwKS2aP2COh3QuWL7eZOW0o6Z.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 23"
+ "last_post_hour": "2026-12-22 00"
 }
