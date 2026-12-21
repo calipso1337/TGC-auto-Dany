@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797278223.4346654,
-   "title": "Гор Вербински снимет перезапуск «Святого» для Paramount",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130/",
-    "https://screenrant.com/the-saint-reboot-paramount-director-gore-verbinski-update/",
-    "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/oPUA0nsrakgXUnMx1O2LQveCtOU.jpg"
-  },
-  {
    "ts": 1797281759.6210794,
    "title": "Игровой «Как приручить дракона 2» выйдет раньше срока",
    "rubric": "Премьера",
@@ -1432,7 +1420,19 @@
    ],
    "image": "article",
    "image_url": "https://deadline.com/wp-content/uploads/2026/12/Betty-Gilpin-and-Meryl-Streep.jpg"
+  },
+  {
+   "ts": 1797884675.6320784,
+   "title": "Netflix заставил Бена Аффлека вернуть ИИ в фильм «Животные»",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://www.kinonews.ru/news_144793/",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeUhacnNyYnEyVEVieURJcWs4Y2FrLXFYOVlBS3o5LTlzQktWY1FiRHVTZHY3cHI0cVNUUVdrajlCdElKSkR1UmZIR0tzeUxVRno2SzVsUTdTN2ZSeVk4YW1IT3Q2Wm11enJTWk55RFNuaUR2X2dhZHNMUmF5YjVtUURJSnFua2o1OFBGMzNYMUV2ODFzMTllVg?oc=5",
+    "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 22"
+ "last_post_hour": "2026-12-21 23"
 }
