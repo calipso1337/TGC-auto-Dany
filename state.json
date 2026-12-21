@@ -1,25 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797274640.7282262,
-   "title": "Трейлер фильма «Властелин колец: Охота на Голлума»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.indiewire.com/news/trailers/the-hunt-for-gollum-trailer-andy-serkis-lord-of-the-rings-1235236227/",
-    "https://www.kinonews.ru/news_144663/",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9xb0dac3JNWEtyX1AtOWJmSVFUWjVrZVNia0R1ejRqWksxbmJxdDdjMk5KX2o1UUNudS1sSU9JMWZZX2N2WTc0QnBn?oc=5",
-    "https://www.film.ru/news/tizer-treyler-ohoty-na-golluma",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1YWlHcnlSOGFTVk1ueC1Pa2x5NlRPRUJrT25KZHg5NEdpcGprc0NPSlNjZzd6LWRwR09iVTRLQkM4N1BpNThlb3V6N2xjWkM3N3o3ejMtUXp5MVpCQU04bTdtczBDTDZDanNPdXJtaEtZM3FYMEVBUFlfQdIBgAFBVV95cUxOUlljTWkzMnJydHpjN3NTelBVRkh2YUloSmxLVlhVUGJJUEE1eFViSnRhV0QtemxkdXBsdDg2YktXT3drdVhtSnplOG5hVjloMGpzaHF1czJNcjE0LWRJdFpjRW5DS0QwSklLMVhMcVRfaTFteTRrbm1UVjl4cWdLbw?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWNaSnZZNFY1RHpIMkFEZEh1N21MRTZyV3FYamU5R3A4S3V2OV9PQ1J2VW54OXJaTm5QbE9YVGZBbXBGWUJDODZjUktrakNYZlFVeTFYbTNOYmhBMndaWnJOMzd1LXFtbW9qdWRvcTRLTllIOFppb2ttR3ZhdFRhbUE1ZHhNLW5FRVphQ0pNR0pmWjVkVjdOMlo4VWRkMVkwcGZuWXI5b1dTUUJDZVhhLVZHVjNwa3pvanFGWHBNeW9LcDhWSnYzck5MRGpFMHAybmJB?oc=5",
-    "https://www.slashfilm.com/2345453/the-lord-of-the-rings-the-hunt-for-gollum-trailer-jamie-dornan-aragorn/",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTlOdTFabTNaN3ZZMHJHNDR3RW41ckh3Ui1UTk5Mbmw2OFBMbkF2c0E3eVpOaUdHSDNjOGZwejExUkxoLVZvSm13V21obV8tVklQWDJFT1pFLTc4WWdvcXkyU0FsMEQ4UkhabjNUX3F3bGNkVnE1ZFJXWWtJUDN0TUZiSUdOSGdUQ2Jia3daTmFxUktqVlB2QnpPZUdjaWZoR2c?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxORWJBVk5HaGNyM1pDNEdPeUk2QkEwM1NPVjlKVTU0c0QtLWROUHRlX19aRHp6cVZGdTItOThfWDgxWWx4THVWMFJMSjNhT2h5eHFKSWdXaDZZR1haX3ZsYk5qSE91a2JVV2VDME1qbW8tMG5UNV9BWnRDUFFJSWtmSDhoaTVXM0FIUkVMVFg4RHNzcWpwQ0tUblBRTzdQdnJ0eE5kdnpKNnl1aFJNLXc?oc=5",
-    "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/aCubFc5ddEzeUVSjkwDAyAfzYnd.jpg"
-  },
-  {
    "ts": 1797278223.4346654,
    "title": "Гор Вербински снимет перезапуск «Святого» для Paramount",
    "rubric": "Индустрия",
@@ -1441,7 +1422,17 @@
    ],
    "image": "article",
    "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-21-at-1-13-11-pm.png"
+  },
+  {
+   "ts": 1797880638.8937008,
+   "title": "Бетти Гилпин присоединилась к сериалу «Поправки»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/betty-gilpin-meryl-streep-the-corrections-1237255746/"
+   ],
+   "image": "article",
+   "image_url": "https://deadline.com/wp-content/uploads/2026/12/Betty-Gilpin-and-Meryl-Streep.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 21"
+ "last_post_hour": "2026-12-21 22"
 }
