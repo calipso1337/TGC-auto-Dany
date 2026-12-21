@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797222323.9129286,
-   "title": "Вышел трейлер ромкома «Мечты сбываются» с Майей Хоук и Льюисом Пуллманом",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-mechty-sbyvayutsya-s-mayey-houk"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/7oihORN6wlSC9qKULcpVq7Kqv1l.jpg"
-  },
-  {
    "ts": 1797226833.6084805,
    "title": "Съемки пятого сезона хоррор-сериала «Извне» завершены",
    "rubric": "Сериалы",
@@ -1434,7 +1424,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg"
+  },
+  {
+   "ts": 1797830938.487156,
+   "title": "Том Круз поддержал «Дюну 3» и «Мстителей: Судный день»",
+   "rubric": "Касса",
+   "urls": [
+    "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/maf8PhSvDCdEwjEMbYfGpojR5RP.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 07"
+ "last_post_hour": "2026-12-21 08"
 }
