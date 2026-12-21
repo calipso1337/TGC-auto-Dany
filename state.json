@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797263944.6448035,
-   "title": "Тизер 2-го сезона «Рыцаря Семи Королевств» удивит фанатов",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRUo2aWZKSmVORUFFZV9MQVE2UExYQ3FxdTNObE11aGhhbXpKU29nTnpGUUZBRkZZalg2c09lMlpfWXlHMHlDS3pBbk9ZbW4zSV92NEo5VDFVczlUWlN4UE84SDBybEpFQU5oSEdFQTlKN1lRYUYySUtDN01nVkYyQXhZaGhaVGd4VzlkS1BaZlRUQVpVUEpBNi1md0JySmxjekllWG1MYm9hWXB0STZEVUYtMXk1X2NILXgxTWNlQnNIanY0ZTNZdlRpMmFScENFbGJFRHdWdzFOcGx0WUlkR2ZkMTZvSFlrNEpwY0NLaFFJRGs?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXI5eHpSUXpsdTV2cmlWRW0wckRqcUIzVnFUVDRROFFJNkxZOEdMOWtnTlFWTzhVaF80bllOc0tiME83amVLallWTGxrUlNBX2JjOHBheU5vc0VEZmlVYm9ZTzZKeG1ST1dwN0FYNlZuVDQxb3cwRTBRQVFfb0gyZVJLZUhpc3FuZWxFYXk2R3lSc3lpNGg5VWpCWHZTYnFaZ0NBX21OdWZGYm1RNmFBcndXaXExZVVlSi1r?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/hAbRaLoppKwyvjQdIsijzsjaz8q.jpg"
-  },
-  {
    "ts": 1797266300.673696,
    "title": "Николай Костер-Валдау и Мария Бакалова сыграют в триллере Body Man",
    "rubric": "Кастинг",
@@ -1442,7 +1431,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
+  },
+  {
+   "ts": 1797870633.0676374,
+   "title": "Вышел трейлер третьего сезона сериала «Питт»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://collider.com/the-pitt-season-3-trailer-hbo-max/",
+    "https://www.slashfilm.com/2352471/the-pitt-season-3-trailer-hbo-max/",
+    "https://screenrant.com/the-pitt-season-3-trailer-hbo/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 18"
+ "last_post_hour": "2026-12-21 19"
 }
