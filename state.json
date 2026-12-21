@@ -1413,7 +1413,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w780/ppX1pgyZjq1JCZ6KAAKR3McZNpl.jpg"
+  },
+  {
+   "ts": 1797822743.4066129,
+   "title": "Ушел из жизни Лэнс Хенриксен",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
+    "https://collider.com/lance-henriksen-dead-at-86/",
+    "https://screenrant.com/lance-henriksen-death-obituary/",
+    "https://www.hollywoodreporter.com/movies/movie-news/lance-henriksen-dead-aliens-millennium-1236781165/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/5F8cHWGlo2NIiswSn5ymL5ukgxG.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 01"
+ "last_post_hour": "2026-12-21 06"
 }
