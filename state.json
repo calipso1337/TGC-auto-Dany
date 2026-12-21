@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797266300.673696,
-   "title": "Николай Костер-Валдау и Мария Бакалова сыграют в триллере Body Man",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://deadline.com/2026/12/nikolaj-coster-waldau-theo-rossi-cast-in-body-man-1237249487/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/yZfTKwwMmYCiJylHAgJRkkXAcc2.jpg"
-  },
-  {
-   "ts": 1797269182.1520977,
-   "title": "Трейлер второго сезона мультсериала о Человеке-пауке",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://collider.com/your-friendly-neighborhood-spider-man-season-2-trailer/",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxONERYZlRqZFhFajJ0Z0ZMU1dlVVR3QWM0T2ZxVFUxQlpURDVyT1dmMl9PSnE3T195SjNxellkRHkxb3dJZzBKd1RfLUhSQVYwelo5eEJabEZBTFhaMEw0d3BobFJPNXRNUXM3SGRrRFBONnpSeFFjZ3lKMjExZEhTMnNfQkUwaGFoUkN0RXdsN2piQVRQQVJDUzFuTlhBTjg?oc=5",
-    "https://www.mirf.ru/news/my-tolko-nachali-treilere-vtorogo-sezona-vashego-drujelubnogo-soseda-cheloveka-pauka",
-    "https://www.slashfilm.com/2345051/your-friendly-neighborhood-spider-man-season-2-trailer/",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFhUXzNld0xXOEhoQ2dnN0laLTFsTjJla3pDWHlEWDNMLS0ycnNhaFhvVHB1Q0sxZGc2T3ItejhoTklFTExoZ2RKWU9qTkRrQlZfZ0JTb0xnU3A4cmJaTWNOaVc0b0tRN1IxM1p0REFFSDRtTUtkM0VXeG1nVG02aWo1bjhyaEV5RkVzSVo2V29qZ04x?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/kkT2B2gmynoh9kZMo1gromLNeqy.jpg"
-  },
-  {
    "ts": 1797274640.7282262,
    "title": "Трейлер фильма «Властелин колец: Охота на Голлума»",
    "rubric": "Трейлер",
@@ -1443,7 +1419,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg"
+  },
+  {
+   "ts": 1797875786.5079257,
+   "title": "Тимоти Шаламе и Селена Гомес в финальном трейлере мультфильма «Не одни»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://deadline.com/2026/12/not-alone-trailer-timothee-chalamet-selena-gomez-1237255794/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 19"
+ "last_post_hour": "2026-12-21 20"
 }
