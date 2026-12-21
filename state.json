@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797253890.5834851,
-   "title": "Новый фильм Гая Ричи с Бенедиктом Камбербэтчем",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSDdqa0w3dlFmVERkNC1GZU9qT2tlU3luRzZ1MV9Ndk9rb3hZWTQwaUE3OWhzYkZQZXdiLUZFNHhweFNERWlNWDJVQTFRQ3Q2UFBwRjdqek5HbUxrNWJQejl3a0dPSEFvS0Vfbnh4MHE2UzRGUFZEak8yUnNQLTA0eDZWTWNWbzk5QTdTMGR0ZVQ1RXNzb2hHWkxVdVE3bHFhenRNMjByUXowc3l6eFBIdEE2bnBEWkxadHREYU9NMkpydFhsQUx3TUxQSVZoUVpiRUd4YmNJR1hDa2hDR3VxRUFTZ0t1dm5OdGs0MkxR0gHzAUFVX3lxTE9YQW5sQldPWVRlYjFHTGlLdU9PRFhoZlE3Wnh5Wl9WRC04akRNTXNDb3pYSG94UGlET0s1cklNVDRJUnpOZkwyUFVVZ01IMXlzMmc0ZXNZSlhKN0VVcXpreWtMcXZYRGlTbWVfMzdYdVVGOXlUdUtkLWVlM1VwNHJkNGxwSzBCT1pubnJxdm40N1EwMHJoalg4SEtSbnRsX3hIN3Y0cTloUFdmMmQwYkZPVE9MemtnTnVISV9CdnlyVUVBamxwSGp2dVEtS0s3U0dZalFfVEg2WDk4bWlYTENGNmpKXzg4aFAwQWc2WS1GZzE5MA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/wz3MRiMmoz6b5X3oSzMRC9nLxY1.jpg"
-  },
-  {
    "ts": 1797263944.6448035,
    "title": "Тизер 2-го сезона «Рыцаря Семи Королевств» удивит фанатов",
    "rubric": "Сериалы",
@@ -1442,7 +1432,17 @@
    ],
    "image": "article",
    "image_url": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/keegan-michael-key-exclusive.jpg"
+  },
+  {
+   "ts": 1797867040.2204766,
+   "title": "Мэттью Макконахи вернется в ромком в роли президента США",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQkFqY1hJdkVEUlFlelQtVndtVTJyVlltSlhTUmthb1VuV2pHZGJwSEVsR0RkaEE3VTd2TUNyMXBVUlNxdHFKa3VXeDEwOEZmbjlRN3dhOXlCak1jeHY4elVsek9EM2NsSWlIZ0FnX2dmWlNkZ3BTNE1oanF6WXVlaWc0VU1mLVZIZDc5SjdUTHR4Z05NMVpNSHhyY1hza2psc1lwa2xZU2JrQWZQZ1k3MjFwajdPb3UxNGc?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 16"
+ "last_post_hour": "2026-12-21 18"
 }
