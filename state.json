@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797219466.107211,
-   "title": "Дени Вильнёв — о Роберте Паттинсоне и новом «Джеймсе Бонде»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
-    "https://deadline.com/2026/12/denis-villeneuve-bond-most-important-decision-1237249288/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/433lXlkdMGXzrpwnKM4Ul1sln15.jpg"
-  },
-  {
    "ts": 1797222323.9129286,
    "title": "Вышел трейлер ромкома «Мечты сбываются» с Майей Хоук и Льюисом Пуллманом",
    "rubric": "Трейлер",
@@ -1426,7 +1415,26 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/5F8cHWGlo2NIiswSn5ymL5ukgxG.jpg"
+  },
+  {
+   "ts": 1797826639.242332,
+   "title": "Питер Галлахер вернется в 5-м сезоне сериала «Позолоченный век»",
+   "rubric": "Сериалы",
+   "urls": [
+    "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
+    "https://screenrant.com/gilded-age-season-5-updates/",
+    "https://collider.com/the-gilded-age-season-4-finale-taissa-farmiga-blake-ritson-kelley-curran/",
+    "https://deadline.com/2026/12/the-gilded-age-cynthia-nixon-interracial-love-interview-1237255407/",
+    "https://deadline.com/2026/12/blake-ritson-the-gilded-age-season-4-finale-interview-1237255372/",
+    "https://collider.com/the-gilded-age-season-4-finale-george-bertha-marriage-carrie-coon-morgan-spector/",
+    "https://screenrant.com/gilded-age-season-4-episode-10-finale-ending-explained/",
+    "https://collider.com/the-gilded-age-season-4-larry-marian-wedding-louisa-jacobson-harry-richardson/",
+    "https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/",
+    "https://www.indiewire.com/features/interviews/gilded-age-season-4-finale-showrunners-ending-different-1235238012/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg"
   }
  ],
- "last_post_hour": "2026-12-21 06"
+ "last_post_hour": "2026-12-21 07"
 }
