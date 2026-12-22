@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797287625.02355,
-   "title": "Алекс Куртцман покидает CBS Studios после 15 лет работы",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://collider.com/star-trek-alex-kurtzman-leaving-cbs-studios-paramount-plus-future/",
-    "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/uDZxuaV19OYMhN7vuuVg1bSlqUM.jpg"
-  },
-  {
    "ts": 1797304215.0438492,
    "title": "Триллер «Бола» с Идрисом Эльбой выйдет в феврале 2027 года",
    "rubric": "Трейлер",
@@ -1429,7 +1418,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
+  },
+  {
+   "ts": 1797908876.6486847,
+   "title": "Дэниэл Рэдклифф не вернется к роли Гарри Поттера",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/uUFfo8RANo7tuckB6AZAnESne55.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 01"
+ "last_post_hour": "2026-12-22 06"
 }
