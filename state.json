@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797332369.6257691,
-   "title": "По «Ходячим мертвецам» снимут аниме и сольник Нигана",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.mirf.ru/news/hodyachie-mertvecy-poluchat-eshche-tri-seriala-vkluchaya-anime-chtoby-privlech-zumerov",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT2wtNUUwVGJqVWtfLWk2UE1XWnVJdm5WMzF0TE5PTTR6TjZaalIzdzh3d2hSQVo3c0J3NnFzNGs2bTRfaVVlUmdDV05QWUNTby1ERFdnUzRmTzBkdmpWMWhISXdDcWxvZ09qLUZaNUkwMDZvNHhsRVVONFprUzNrdE8wcG10ei1DQXJGUGdiWUgwbjh3bWJZ?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ScEJ6cmQzOTN2NDZ6NHBxSEdib2M1RElHMjVYNUR1REEtc3BFYzlObWRyN1hUV2piclJ0YVFWX0F5SmJZNHdsM1U3ZjBrckFwWjFsMm9qQ09SZUwtYm5xRzdKNE53WnlQb3ZPbi1rZmVPSUZSM0k4ZEFBWdIBgAFBVV95cUxOYktZWTZpdnRmdEhiZlZfX0E4bGFvQmY4d3ItWHBqQnRGNW0zZzgzUmdobkZodEl2RUlreDg2ZnZTV3h5emJ5TVpRT1NFUDZ6VjdMY2FzRWpoa3Y4Q0pUUVIyQ0toUnFKTG9pQ0V1RlB4a3NQb181UlJKaEItSUtjaA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/x4salpjB11umlUOltfNvSSrjSXm.jpg"
-  },
-  {
    "ts": 1797334355.5521562,
    "title": "Кевин Файги не против вернуть Джеймса Ганна в Marvel",
    "rubric": "Слухи",
@@ -1410,7 +1398,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg"
+  },
+  {
+   "ts": 1797938875.938945,
+   "title": "Xbox и Skydance экранизируют Halo и Warcraft",
+   "rubric": "Индустрия",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFhhYmZnd1RrcEdpZGktTnpWUVhHbF8xZklsQnFlRTYyUmo3U0ZqN2x1WHdzZjJERW12blQ5M2VJWmUwU0pGZkR3aEd0X2lCV2tYREctWUk4TDI1SmdURzh5X2F3TXRrRXVHVWZZNHZxeHNyVXVReXBvX1lSMXRvdlJOMzROYnNfVE5ZVnE0b2dEZnRwRjZpWlUtYzdrbXJIR3NfbndudjY3dlpZbEVNMzJ2bmR3SUJZbXBPR1dPd1Y0RmVVR0xaN1dfMWI4VkFIWV9TNDNZc2g?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/enh4mJN5UmAusxcRoWInIPrO1G2.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 13"
+ "last_post_hour": "2026-12-22 14"
 }
