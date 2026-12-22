@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797328660.268857,
-   "title": "Себастьян Ваничек может снять новую часть франшизы «Чужой»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.kinonews.ru/news_144666/",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93Y1hsSU0zU18zdmFDSEpIMGQybkpaZTVjRlg0dHN3WjhxY3BqdjV2Y3dnQVh4V28teGVBU0wxbkFETlhyUnNBYVFZYmg?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/kGGvOgUDtcRn7rkpE2dyNhx1Q8a.jpg"
-  },
-  {
    "ts": 1797332369.6257691,
    "title": "По «Ходячим мертвецам» снимут аниме и сольник Нигана",
    "rubric": "Сериалы",
@@ -1411,7 +1400,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ysCmtf9Y9fLDChZ88PXId5RbLP1.jpg"
+  },
+  {
+   "ts": 1797935396.1060693,
+   "title": "Сиквел «Однажды в… Голливуде» с Брэдом Питтом выходит на Netflix",
+   "rubric": "Премьера",
+   "urls": [
+    "https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 12"
+ "last_post_hour": "2026-12-22 13"
 }
