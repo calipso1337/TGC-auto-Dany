@@ -1,21 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797345367.0352032,
-   "title": "Трейлер «Нарния: Племянник чародея» от Греты Гервиг",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/vtoroy-treyler-narnii",
-    "https://www.mirf.ru/news/pervyi-treiler-filma-hroniki-narnii-plemyannik-charodeya",
-    "https://deadline.com/2026/12/narnia-magicians-nephew-trailer-aslan-jadis-greta-gerwig-1237155940/",
-    "https://www.slashfilm.com/2346348/narnia-the-magicians-nephew-trailer-netflix-meryl-streep-aslan-voice/",
-    "https://variety.com/2026/film/news/narnia-magicians-nephew-trailer-meryl-streep-aslan-voice-1236414275/",
-    "https://collider.com/narnia-the-magicians-nephew-new-trailer/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg"
-  },
-  {
    "ts": 1797355492.923452,
    "title": "Вышел трейлер финального сезона сериала «Мэр Кингстауна»",
    "rubric": "Сериалы",
@@ -1412,7 +1397,25 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/h6dQb9NoR8PkfEGqnwZqu9dllzB.jpg"
+  },
+  {
+   "ts": 1797951221.840308,
+   "title": "Вышел первый трейлер фильма «Легенда о Зельде»",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.kinonews.ru/news_144805/",
+    "https://www.hollywoodreporter.com/movies/movie-news/the-legend-of-zelda-movie-trailer-link-zelda-1236782183/",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdlFqbHpjQk10bHFlRm12TTRMZEY3WDFVSnVwaHNyQi1TdWlQWkU3SWdxX0swdjRoSnlFX3dlU0N6ZC1wbnBncEJoSjBhVFlCa25qRXZGeVU3R09WVmVqaVpfZVY1cHRTVGJOQUNERDNvbk5WeG02eVpZRVZtZnJFNVN5VWIzQ25DcmtzTVlOLWhJWTdyTDdGZ1pHcDNnLUZoNUgzMVBJM2JFN2JQYVFnX0w3ZGFfbTg?oc=5",
+    "https://collider.com/the-legend-of-zelda-live-action-trailer/",
+    "https://www.film.ru/news/legenda-o-zelde-poluchila-pervyy-treyler",
+    "https://www.mirf.ru/news/treiler-filma-po-the-legend-of-zelda",
+    "https://www.slashfilm.com/2353868/legend-of-zelda-movie-trailer/",
+    "https://screenrant.com/the-legend-of-zelda-movie-trailer/",
+    "https://variety.com/2026/film/news/legend-of-zelda-movie-trailer-link-nintendo-game-live-action-1236582690/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/oJoc1rH0fRmDLeMeiBDuB1lg69h.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 16"
+ "last_post_hour": "2026-12-22 17"
 }
