@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797311437.8259113,
-   "title": "HBO разрабатывает новый сериал во вселенной «Звездный путь»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.film.ru/news/zvezdnyy-put-na-hbo",
-    "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ywK4VrR7vL56mDGXDLMtFypwqA8.jpg"
-  },
-  {
-   "ts": 1797315796.0754414,
-   "title": "Вышел первый тизер фильма «Властелин колец: Охота на Голлума»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOajhkWm1pR3FRcmVVZl9lRnFfWjdOZ0doWGp3aTZnMVZMb1E4VnVucERmYVozSXRMTm9adXBONThGUmdVQTVTaWw2Y0owZkp3bEV5T0JEa0ZMeEYzRWFvMlJldy1ua2gwQzdfNFB0V1Q2Z2YzMldDVHJBVmZZbTFFLWR4TnVEOUkyejk4UnIxMHp0S3pLN21kQkxaNzA1am5EM0hqSkJLT3l3YVh2TUQ2dkE3bUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE1reG1pSFBXd2NwX3VQR0hGaHNtMlY4TThjNVd0ZF9FdWlmVVVIVWdNUG1yX01DakxiZEF1YVBTUE9Ya2E1V25UTGpQUFpGR2dxdFFkQXV5YjVhSWtnSVQ2ZjFBOTIyc3dyeUs4YTU4eHF0eDIwY3lCN0wzMFVUdU0?oc=5",
-    "https://screenrant.com/lord-of-the-rings-the-hunt-for-gollum-movie-cast-characters/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/7KSVqhFLmMJEcWSRXOv1R7ImzR2.jpg"
-  },
-  {
    "ts": 1797319218.134427,
    "title": "Шахрукх Кхан показал трейлер боевика «Король»",
    "rubric": "Трейлер",
@@ -1416,7 +1393,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/ApVDOyCTBPtPszRYSeD7mz5Pz3n.jpg"
+  },
+  {
+   "ts": 1797920703.6289732,
+   "title": "Сцена после титров «Мстителей: Судный день» доступна всем",
+   "rubric": "Касса",
+   "urls": [
+    "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+    "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1pxMjdJWGVhd2JJN25aVVZ2Z0pkeERjM0RYZDJrUnlEU2tEUHZWcndxVnB4ZmNRaXo0UUtHT2Z4ZURray1RUFExN3lWTFZ5Z1dVS3V2M1FrdHBrcEsyZWVKUkpHWHR1YVNvMGhFMU9xeUR4cWEzZjlERnNiaFlqVXRwME1TbUhPTDBoRWl2SUZKNk1MdFc5YWd6ZzBGZXZGSVM4Vw?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/hCzWbUoksNNCIjrLmyyYDRnI410.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 07"
+ "last_post_hour": "2026-12-22 09"
 }
