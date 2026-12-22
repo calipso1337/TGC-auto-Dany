@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797334355.5521562,
-   "title": "Кевин Файги не против вернуть Джеймса Ганна в Marvel",
-   "rubric": "Слухи",
-   "urls": [
-    "https://www.kinonews.ru/news_144669/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/cQJJ24S5gAIC21ewye4Zu1oJsIi.jpg"
-  },
-  {
    "ts": 1797339637.2489507,
    "title": "«La Bola Negra» повторил рекорд премии «Гойя» с 20 номинациями",
    "rubric": "Премии",
@@ -1408,7 +1398,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/w1280/enh4mJN5UmAusxcRoWInIPrO1G2.jpg"
+  },
+  {
+   "ts": 1797943497.25306,
+   "title": "Джиллиан Андерсон получит почётную премию лондонских кинокритиков",
+   "rubric": "Премии",
+   "urls": [
+    "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
+    "https://deadline.com/2026/12/gillian-anderson-london-critics-circle-awards-dilys-powell-1237256385/",
+    "https://www.hollywoodreporter.com/movies/movie-news/gillian-anderson-london-critics-circle-awards-dilys-powell-1236782094/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/h632/3Ny8ZYahb33vpqNEPNCE2IOXPew.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 14"
+ "last_post_hour": "2026-12-22 15"
 }
