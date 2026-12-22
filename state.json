@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797304215.0438492,
-   "title": "Триллер «Бола» с Идрисом Эльбой выйдет в феврале 2027 года",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/rt49KBIRH2L3wDP0Sj79RwMdd7A.jpg"
-  },
-  {
-   "ts": 1797309889.8413296,
-   "title": "Сериал «Хрустальное озеро» официально продлили на второй сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.film.ru/news/vtoroy-sezon-hrustalnogo-ozera",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wTEZnenpTeVBYWmZ1ZWhQemJWdW9xRG45LTlDdnN3WUhCM3JDSUhVamlVd1pXRFdTMVdfajJDQUtuRzZYYmowbGdZZHVxbHIzX01GWGdEMGVXdTZHeW9DRl94aEZhUQ?oc=5",
-    "https://deadline.com/2026/12/crystal-lake-renewed-season-2-peacock-1237249987/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wxiBsKFEOOFK8eQStWOykNORlXY.jpg"
-  },
-  {
    "ts": 1797311437.8259113,
    "title": "HBO разрабатывает новый сериал во вселенной «Звездный путь»",
    "rubric": "Индустрия",
@@ -1428,7 +1406,17 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/uUFfo8RANo7tuckB6AZAnESne55.jpg"
+  },
+  {
+   "ts": 1797915386.3660607,
+   "title": "Джейми Дорнан рассказал о поддержке Иэна МакКеллена на съемках",
+   "rubric": "Кастинг",
+   "urls": [
+    "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ApVDOyCTBPtPszRYSeD7mz5Pz3n.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 06"
+ "last_post_hour": "2026-12-22 07"
 }
