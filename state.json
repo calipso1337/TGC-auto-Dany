@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797323421.3545446,
-   "title": "Первые отзывы на «Мстители: Доктор Дум»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://www.film.ru/news/mirovaya-premera-doktora-duma",
-    "https://www.kinonews.ru/news_144665/",
-    "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/",
-    "https://screenrant.com/avengers-doomsday-first-reactions/",
-    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg"
-  },
-  {
    "ts": 1797328660.268857,
    "title": "Себастьян Ваничек может снять новую часть франшизы «Чужой»",
    "rubric": "Индустрия",
@@ -1413,7 +1399,19 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
+  },
+  {
+   "ts": 1797930696.598567,
+   "title": "Лиам Нисон высказался о возможном сиквеле «Заложницы»",
+   "rubric": "Слухи",
+   "urls": [
+    "https://www.kinonews.ru/news_144797/",
+    "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+    "https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/ysCmtf9Y9fLDChZ88PXId5RbLP1.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 11"
+ "last_post_hour": "2026-12-22 12"
 }
