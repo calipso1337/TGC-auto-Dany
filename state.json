@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797339637.2489507,
-   "title": "«La Bola Negra» повторил рекорд премии «Гойя» с 20 номинациями",
-   "rubric": "Премии",
-   "urls": [
-    "https://deadline.com/2026/12/goya-awards-2027-nominations-1237250534/",
-    "https://www.hollywoodreporter.com/movies/movie-news/spain-oscar-la-bola-negra-tops-goya-nominations-2027-record-1236777046/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg"
-  },
-  {
    "ts": 1797345367.0352032,
    "title": "Трейлер «Нарния: Племянник чародея» от Греты Гервиг",
    "rubric": "Трейлер",
@@ -1410,7 +1399,20 @@
    ],
    "image": "tmdb",
    "image_url": "https://image.tmdb.org/t/p/h632/3Ny8ZYahb33vpqNEPNCE2IOXPew.jpg"
+  },
+  {
+   "ts": 1797947201.6878905,
+   "title": "Трейлер финального сезона сериала «Золотое дно»: финал выйдет 21 января",
+   "rubric": "Трейлер",
+   "urls": [
+    "https://www.film.ru/news/treyler-finalnogo-zolotogo-dna",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZUVRT045bE5ybzFaUUZuZ3U2Z3hHWEQ0cjN1c2ZDTnhBRFVSNnlYa1Y0S05pR2FTUnRqd0o0dll5dU1TMzI1TGVHRFc4Ull5SG53Y0M3V09wNi0yMGt1WDZJS3RQcjlORnhMall0WDZQUUtQVlBkT0VGaVZNamQ3OGZTODdDb0JuVGJnT3NaRzVacU1hdUJ6RXNURGVPVU9oR1pmUkc3N2xleHh3dFQ0?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ201eWhRMDgxTkttMWpSTGZEWnVleU5abUFDN3NqelRzYU9HWmNmdEdzODlVWHYyb3BBcDU4SWdrQWw0dnA3Z2NGUXhPeVYtY0NqZExKTy1uV0NRY0ZCRURPcnpPNE84OHhoOWJmbVdfemJRT09ZUGUyRFhTeGNlNk95TFV1NGdncWRoNUc3eE5qQ2NyWFRZ?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQemFVQTBZMHFmS1BTdW5sai0waTZCM0dRd0ZBemlkYmpaYkdCcndPOXZnZ0dURVFMR3ZZSDVIUlN2YnpfNFViUHFXano0YnFLQmUxUURXLXVXUGNaVnE4bDBTZWF0c3RTakRXbjhsMXk4RGZRX0Rna0ZPUTVxYzVoZ0NpZFJIZ09nakdob1RVTmx2azJiN01hQm44UXBSa3FZUmdGRkd0MDg3OFFNSENmMFRNMTlvNDVZZDhYZVM2ZUtockVUQUdtY2VEMGYtekE?oc=5"
+   ],
+   "image": "tmdb",
+   "image_url": "https://image.tmdb.org/t/p/w1280/h6dQb9NoR8PkfEGqnwZqu9dllzB.jpg"
   }
  ],
- "last_post_hour": "2026-12-22 15"
+ "last_post_hour": "2026-12-22 16"
 }
