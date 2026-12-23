@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797432706.0562663,
-   "title": "Пятый и финальный сезон «Линкольна для адвоката» выйдет 11 февраля",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/the-lincoln-lawyer-premiere-date-season-5-photos-1237251758/",
-    "https://collider.com/netflix-the-lincoln-lawyer-season-5-release-date-first-look-images/",
-    "https://screenrant.com/the-lincoln-lawyer-season-5-release-date-first-look-photos/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/jBFOVEE5sMIyT141YIqIwyU8Y1D.jpg"
-  },
-  {
-   "ts": 1797435327.7402937,
-   "title": "Режиссёрская версия «Франкенштейна» Гильермо дель Торо выйдет на Netflix",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/artisans/news/guillermo-del-toro-frankenstein-the-reborn-cut-january-1236976334/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg"
-  },
-  {
    "ts": 1797438891.6643116,
    "title": "В Нью-Йорке пройдёт полная ретроспектива фильмов Андрея Звягинцева",
    "rubric": "Россия",
@@ -1264,7 +1242,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798035001.116336,
+  "ts": 1798040494.0972545,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
