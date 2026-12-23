@@ -23,6 +23,7 @@ import random
 import re
 import sys
 import time
+import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -381,13 +382,25 @@ def main():
         print("Ночь по Москве — не публикуем.")
         return
     state = load_state()
-    if not dry and not force and not wait_for_slot(state):
-        return
-    res = make_post(state)
-    if not res:
-        return
-    publish(res, dry)
+    try:
+        if not dry and not force and not wait_for_slot(state):
+            return
+        res = make_post(state)
+        if not res:
+            return
+        publish(res, dry)
+    except (Exception, SystemExit) as e:
+        # workflow сохраняет state.json даже при падении — оставляем там причину сбоя
+        err = "".join(traceback.format_exception(type(e), e, e.__traceback__))[-1500:]
+        for key in ("TELEGRAM_BOT_TOKEN", "GEMINI_API_KEY", "TMDB_API_KEY"):
+            if os.getenv(key):
+                err = err.replace(os.environ[key], "***")
+        err = re.sub(r"/bot\d+:[\w-]+", "/bot***", err)
+        state["last_error"] = {"ts": time.time(), "text": err}
+        save_state(state)
+        raise
     if not dry:
+        state.pop("last_error", None)
         state["last_post_hour"] = datetime.now(MSK).strftime("%Y-%m-%d %H")
         state["posts"].append({"ts": time.time(), "title": res["post"]["title"], "rubric": res["rubric"],
                                "urls": res["urls"], "image": res["image_src"], "image_url": res.get("image_url")})
