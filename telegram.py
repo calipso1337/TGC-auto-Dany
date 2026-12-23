@@ -5,7 +5,7 @@ import requests
 
 
 def _api(method, **kw):
-    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    token = os.environ["TELEGRAM_BOT_TOKEN"].strip()
     r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=60, **kw)
     data = r.json()
     if not data.get("ok"):
