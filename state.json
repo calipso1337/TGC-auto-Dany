@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797441676.4486494,
-   "title": "«Лэндмен» вернётся в начале 2027 года: первые кадры 3 сезона",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/taylor-sheridan-landman-season-3-release-window-first-look-images-2027/",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc0k2Rld1RGowT01OUkdBQ3dyVkwxWnlSMGhrcTNTTjFzOUNORjI5OFNtZ01mUDdqbVgwV0xMWnRnV3RKeFBac194aHNnZTRZX0VFVlQyYWtlMHNzOWRVa1Jadk04d2QxRlZrQU96d2Z2el9aLTdGWWNGYnFRXzUxcUI3Z3hpbG1pYWVFeHNvamVtSGplVWZIZm9LV0lrbHN5WXFuR25reWlXYU9ZSDZqV21sdEp3SHV4dEo2TVR3bVI1VFZfN3luQ2dXM2lTTG5hU29jS1BmTjc3Q28?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg"
-  },
-  {
    "ts": 1797445830.0267549,
    "title": "Джозеф Файнс и Дэнни Дайер сыграют в «Острове сокровищ» Ридли Скотта",
    "rubric": "Кастинг",
@@ -1232,7 +1221,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798045829.1889863,
-  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 358, in publish\n    telegram.send_with_preview(chat, caption, res[\"trailer\"])\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 25, in send_with_preview\n    return _api(\"sendMessage\", data={\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendMessage: Unauthorized\n"
+  "ts": 1798049353.2019312,
+  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
