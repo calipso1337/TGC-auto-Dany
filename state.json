@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797453443.8241668,
-   "title": "Focus Features снимет фильм об ограблении Citizen от автора «Поиска»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/focus-features-aneesh-chaganty-citizen-film-1236778566/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/uqqypUhIs4mb7pyVW4s43yQxk2B.jpg"
-  },
-  {
-   "ts": 1797456652.531827,
-   "title": "Адам Скотт озвучит дроида в фильме «Звёздные войны: Истребитель»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/star-wars-starfighter-cast-adam-scott-droid-ratchet/",
-    "https://screenrant.com/star-wars-starfigher-adam-scott-role-droid-confirmed/",
-    "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg"
-  },
-  {
    "ts": 1797461834.8456507,
    "title": "Себастиан Стэн сыграет Владимира Зеленского",
    "rubric": "Кастинг",
@@ -1201,7 +1179,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798056814.3849647,
+  "ts": 1798062838.0463226,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
