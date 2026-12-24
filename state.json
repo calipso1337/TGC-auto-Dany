@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797504958.3493695,
-   "title": "В Лондоне прошла премьера сериала HBO о Гарри Поттере",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUldXM1p6akw4TTRqWlFfM2dHRzdRLW9iRm1mQnA2QnhxbWJZenlWb0M1MjR0VjFIajR4RjNnYUNDS0hSREx4VlRLb0lCUUd5c0FNRjJvMHJtOHNTajhVUTdrOS00YWVHaFF4UHNZa3BzSDNDUzUtWG1GbnBVbDBhbVlhNHpyTVVkdnBlVndaRk4zcjdld1lCdWxheDg1LVZNdlVMMnJ1S1E1LTdQRkFEbDhhLVJnWTdhY1RYUlI5ZURVamZS?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczdZNHk3d19SMUNhbVAzYUZFX2pMZDE2dXFQYnZ0S2NjZF9BbUU5d3hnbU5LU3FSZjBLVmFDbHhiVWgtY3FFQW1XNDJJZWFjcWt6cVNmTExyYWU2bVpsOVk1MzNFOFR6UndWS3ZWNXdRUDFwU1JyNGR5WjVTb1ljdDE4Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDE4RkZiRG83Y08tY3FVZmhOOEIzbkcyTmZGU2p5eE9Kb3owRTNPQ241aWRPSHE4REtaZm9zaTMwV1JnVnFEVHhrYU9lN21rLXlqb1l2bG0weEJZZWJGREloaVNVeEZ4M2ppQkl0ZVdTZ0tjbkF6aGhVT2FTdUpuT1BlTnFEeVpaMFAxZFdHV3JJNThrUVZSMmt1ZGliRDhmSFBtOTFUNG1lQUprMWVJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMkljTE5jUTE5bmtmVnVJeXBaSzR6Q3o5SzFDa3EtRklFZEsyd1NuQkVNUUJMWmVDdmRoc3RDMUZSLVNFdElXanZMWDdYbjdYS3lVdGNXWjdMNlBNV2NEQnJRcGp2ZVF0SGxqVFg0bU50V3N3RDNwXzF4cFA3RFFSQ3lBeUlORG5DTmUyQV9qbFhwenRlSjhOQ1VhUVNPYVp4U2RDaTI2dUlpOW8?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/lqezKRfI8g8Fnjn6N2g918HDFI6.jpg"
-  },
-  {
-   "ts": 1797505918.4048872,
-   "title": "Дени Вильнёв назвал Роберта Паттинсона «рок-звездой» в роли Джеймса Бонда",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/global/denis-villeneuve-robert-pattinson-rock-star-james-bond-1236977767/"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/12/007.jpg"
-  },
-  {
    "ts": 1797509669.807872,
    "title": "«Одиссея» Нолана возглавила список номинантов премии лондонских критиков",
    "rubric": "Премии",
@@ -1099,7 +1076,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798109577.364948,
+  "ts": 1798111574.8181,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
