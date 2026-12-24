@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797461834.8456507,
-   "title": "Себастиан Стэн сыграет Владимира Зеленского",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875/",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUHpqQWw2XzktVXJGZEhoVFlvZW5xSjE2enFtMXBFaHFSclozTnNNQnVvZmw4SmhvQWZFWXR2TVBTaFBDMm9zTUpoOXo3NkJtR0VmZGM2S3hxbm5KWlFMZVRPa3hEOVpFTjVkX2paZkVzR0NRV2RKQno3TmIwTk1USThBZnFWcFNfdkRFU3RHcUZaUmJvWUxRd1p0X05fa28tUEgwN3R4WWQ0ODV5X1drR2RVbXNYdURQYjVtOGtXMXo1SGlWNkU2Q1hVQ0E?oc=5",
-    "https://www.kinonews.ru/news_144715/",
-    "https://www.film.ru/news/sebastian-sten-v-roli-zelenskogo"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/v20RLWst39klatsqUgSrwHxhwee.jpg"
-  },
-  {
    "ts": 1797478872.1157463,
    "title": "Новые лица в триллере Кристофера Маккуорри с Дензелом Вашингтоном",
    "rubric": "Кастинг",
@@ -1179,7 +1166,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798063651.1850948,
+  "ts": 1798081655.7041395,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
