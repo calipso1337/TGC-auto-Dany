@@ -1,18 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797541046.9266841,
-   "title": "Хуан Антонио Байона снимет фильм по «Атаке титанов» для Warner Bros",
-   "rubric": "Премьера",
-   "urls": [
-    "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
-    "https://collider.com/attack-on-titan-live-action-movie-ja-bayona-directing/",
-    "https://screenrant.com/attack-on-titan-movie-director-ja-bayona/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/9YoZrKl9CDNfpB37IZbFyKhGemP.jpg"
-  },
-  {
    "ts": 1797544154.3797002,
    "title": "«Джуманджи: Открытый мир» станет последним фильмом франшизы",
    "rubric": "Индустрия",
@@ -1009,7 +997,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798144956.0185337,
+  "ts": 1798147638.330844,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
