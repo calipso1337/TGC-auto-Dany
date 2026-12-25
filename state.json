@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797592904.6581302,
-   "title": "Сцену после титров «Мстителей: Судный день» покажут не во всех кинотеатрах",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg"
-  },
-  {
-   "ts": 1797597468.6862695,
-   "title": "Появились первые кадры фильма «Грейхаунд 2» с Томом Хэнксом",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVEdzOEtSVUxPTS1Rb2hCcU1TNzI0UjlNanpJdjNhOVY4clVyM0ZzWkxXQWRFSGpoa2Z6cV9iNDRXRWE0WS05ZWhJWHk4b0VlUksxSFJmU1Rha2d1TjYzLUhUOW1XMEZCSnlMc1BfUGNONVoxaWVwbWphVWh1blJJLXlORVpMTVUyS21RYzhhdTk?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/xXBnM6uSTk6qqCf0SRZKXcga9Ba.jpg"
-  },
-  {
    "ts": 1797601815.1358085,
    "title": "Трейлер фэнтези-драмы «Голос русалки»",
    "rubric": "Трейлер",
@@ -890,7 +870,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798197186.2715166,
+  "ts": 1798203669.8319452,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
