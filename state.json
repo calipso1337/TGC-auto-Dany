@@ -1,30 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797601815.1358085,
-   "title": "Трейлер фэнтези-драмы «Голос русалки»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-golosa-rusalki",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQXdxYVhCUFIwYnJNd0FLSnRHZmtwWlNtRVpqVnBHZEhha091dzVnTURmMW44VVd4bHBuRHY2U2U1UnpndDRBYU9GOXo5M2F6VVJkNV8yNnZ6bFRGOFNIVGFadXg3RVY3endhVDRjMzJiUTk2RGJlSklWY1Z2QWVOUlNhX0lhWGw0VTY1eVdaTUNHT1czLWUwVzZFMGpuREYxQ0J4UTBic1lCVG9UVUtEcnBCVEZVVmFMSDR0UHI1SXdzU3JtM0owQm1FS3Z1TmJ3?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/eME5eWGs3KrRBEWLwhVTndCY46v.jpg"
-  },
-  {
-   "ts": 1797602985.675815,
-   "title": "Объявлены номинанты премии Гильдии художников по костюмам",
-   "rubric": "Премии",
-   "urls": [
-    "https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/",
-    "https://deadline.com/2026/12/costume-designers-guild-awards-2027-nominations-list-1237253797/",
-    "https://www.hollywoodreporter.com/movies/movie-news/costume-designers-guild-awards-nominations-digger-avengers-1236779878/",
-    "https://www.indiewire.com/awards/results/costume-design-guild-awards-nominees-2027-full-list-1235237919/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/r57L2UBLPKcHdZQYg8tagv9XqK2.jpg"
-  },
-  {
    "ts": 1797607296.6347878,
    "title": "Фильм «Мстители: Судный день» побил рекорд сборов",
    "rubric": "Касса",
@@ -870,7 +846,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798204386.1423748,
-  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 358, in publish\n    telegram.send_with_preview(chat, caption, res[\"trailer\"])\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 25, in send_with_preview\n    return _api(\"sendMessage\", data={\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendMessage: Unauthorized\n"
+  "ts": 1798210875.6885269,
+  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
