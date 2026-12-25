@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797579407.7531857,
-   "title": "Трейлер финального 5-го сезона «Мэра Кингстауна»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdk1SOTY4Tk4xREJHZ3dJSEJQN29vWHk2RFhPVUxpZHZwVjZyVnZ4NGNoZGtJMEl1S19CMTc4ZjExd0JKelRsOUU4NGdPbGNOOGxjeTg0MEdvQnJoRHZVNTRoejFHRDQwOXdKeVVYTVAxMzllMGJFeG41U1lYakNvTW1TRjN5aGxmWS1LVXdzTVAyV0lGTkFjT2NISmstV094V0c0Nmo1M3QySURvUUk2SnhDWnJ6c0lhUmhtdlNjQTdKZ250YXdnVEdmRzNiSFB1MHZvZVZxV0szUzZUS3FlVFU3NDZldw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/la9f0zk3bjujOQKQI4G5FUFTcla.jpg"
-  },
-  {
-   "ts": 1797582100.7473,
-   "title": "Вышел первый трейлер байопика Scorpions «Ветер перемен»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-bayopika-scorpions"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/qqdsyNxwFr5OCvTZ0PFAjzT3quH.jpg"
-  },
-  {
    "ts": 1797586571.7687824,
    "title": "Леа Сейду сыграет в мини-сериале Hulu «Аномальная жара»",
    "rubric": "Кастинг",
@@ -933,7 +913,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798183399.0008624,
+  "ts": 1798187835.5160172,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
