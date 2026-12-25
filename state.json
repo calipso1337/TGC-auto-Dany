@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797607296.6347878,
-   "title": "Фильм «Мстители: Судный день» побил рекорд сборов",
-   "rubric": "Касса",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wN09ZR2pJRnRCT1pDTjl4bnRxcGw3Rm5jVnJjdmthczF6Y0ZLUUMxTUhIQUM5R3lJQWsxazh3czFrdEVvLXpVcUZiN3FPVmFQREl1a3lzcHBOa3FGOUF1Q2dCNnUyRmQxSk9Wa1hn?oc=5",
-    "https://screenrant.com/dune-part-three-box-office-domestic-preview-total/",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWFoRWV1VTk1MlpVUVhaNGRYUzAzMW14OTRfX0hMT0N2NHVsRk1MajlWYmpHX29TNml5aElVU3dqMFIwVnNMTDlhcjFyRFV0R2NRcEF3UzdxWm5NTHM4UUxPT1ByaXF0YnRueUwwb1doZmZqQnYwMlRJUzROZmpQUDJRXzQ0SmRwaldlaXZ1TDJ1MlkyeS0yNi15U050TFlkZ2Y3dg?oc=5",
-    "https://collider.com/avengers-doomsday-doctor-doom-dungeon-missing-characters-death/",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzJ0OFlBMU1rb2RKNTA0bWNZRU1adXFuaU9FQzRrTHJmcnJNbWU0S0FiQXFrdVdieEZjWFJ1eWVTUlh1TkU2SWVPTXE0MTZlXzNRNUtkbWw0ZTZxbWhtZ2pvSkt2S1pCNUh5c1R6UXJaUVZYaDdtUkE4c1c1THI1a3pBbjRaZHRsZ3VGNHdBdDVHRDVDZ2dNMlk0S0RSMGFaSkVNbG0tY2thTkl6eTJBWTNpbnZEQmg3?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTExUdTZ2MUJObnpRWDVrV01UcUsycHgtQzMzNnQ1N1R1TnFxMWlFNmdsXzAxTjFkcmdydnNmOFpKamNJajhxWXU0RFhIaVlRYnVvYWxHQU9uS1piUC1CRGVQN2ZMZ0lkTGhjSFJaSDQtZVY4TlhHWW15czlqajFYX2c2eGNXMXB4bHhXbXF0ZW5nTlNtcTczd19Na3Jfd3JPRlhCQm1nMTg0cHlkd3oxTzlITkJWQVVPajNOenRISWZsT2kz?oc=5",
-    "https://screenrant.com/avengers-doomsday-box-office-domestic-preview-total/",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWp0YnVqY1U3Vmw1emhjR29nd3ZPekxhOU01TFBnblplc3ZseTY1LW5iSUVBc2c2Szg5dVBGRVRlakUxUHRkWFAyWXhWa0hZQnhEbzdQMkItRkRsb1hkMDBsUjRLZmcyTElETGg4NjFiNk8zM1FsZEsyMWZ0NTdkTHM4TzF2X3k0c1M3ckRvVjZ1Y0xydS1Na09OV1owelFXaUpMTVFhTGpRTDNSaEF6MUZYUFlTUEc0dXlRSXRDOFhhNHN2Qnc0VjJXZE5oX01TdW5iMA?oc=5",
-    "https://screenrant.com/avengers-doomsday-cameos-secret-characters-explained-ranked/",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81akt3N1c1dkx1ek9fLTNKUDQ5UXF3ejZvR2tTLUJhX3FUMXN1cHFMelNqR3lJSnFGeVVyWDhSZ043YXV5RnlKUFZuUGJHLTJ4b0VseWNHaVVXaU5CYkJ3MWZ0QU1KQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBMTEyVFZzZFRNeWRtYnQxZFAtUW5JQllQR3dSYTZXMnpSWXdCdE1QM25DelBJcWFRNThNdzBFNnV0V0YtNHZxT3FzVFM3dlg0SmNqRHZjRlBUTzJXOXdiRGd1Xy0xeDQ?oc=5",
-    "https://www.slashfilm.com/2350266/avengers-doomsday-rotten-tomatoes-audience-score-win-marvel/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg"
-  },
-  {
    "ts": 1797612023.2036388,
    "title": "Кейт Хадсон сыграет в триллере «Бедствия» от Prime Video",
    "rubric": "Сериалы",
@@ -846,7 +825,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798210875.6885269,
-  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
+  "ts": 1798213207.188593,
+  "text": "7, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 9, in _api\n    r = requests.post(f\"https://api.telegram.org/bot{token}/{method}\", timeout=60, **kw)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 134, in post\n    return request(\"post\", url, data=data, json=json, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request\n    return session.request(method=method, url=url, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request\n    resp = self.send(prep, **send_kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send\n    r = adapter.send(request, **kwargs)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 711, in send\n    raise ConnectionError(err, request=request)\nrequests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))\n"
  }
 }
