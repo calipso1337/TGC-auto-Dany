@@ -1,29 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797548150.306827,
-   "title": "Эдди Мерфи и Гай Ричи делают сериал «Председатель»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://deadline.com/2026/12/eddie-murphy-the-chairman-gets-new-showrunners-guy-ritchie-1237253574/",
-    "https://screenrant.com/eddie-murphy-guy-ritchie-the-chairman-peacock-order/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/gyxFK1IW5WexDR520OMaxiuRcsz.jpg"
-  },
-  {
-   "ts": 1797564017.0872576,
-   "title": "Роберт Паттинсон и Мэтт Ривз снимут ремейк «Скрытого»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
-    "https://deadline.com/2026/12/robert-pattinson-remaking-the-hidden-matt-reeves-1237253859/",
-    "https://www.hollywoodreporter.com/movies/movie-news/robert-pattinson-the-hidden-remake-1236774853/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2NmdN2nUxoxRtZWa0qa2b9etoKy.jpg"
-  },
-  {
    "ts": 1797567074.9195673,
    "title": "Тимоти Шаламе пошутил про «Оскар» в промо SNL",
    "rubric": "Премии",
@@ -986,7 +963,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798150826.1304452,
+  "ts": 1798169654.1470313,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
