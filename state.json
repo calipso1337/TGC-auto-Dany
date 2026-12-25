@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797631037.1552756,
-   "title": "Сиквел «Дней грома» с Томом Крузом снимут в начале 2027 года",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://collider.com/tom-cruise-days-of-thunder-2-filming-start-window-2027/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/t61Pj0FsdvM5JSEdzTcbpLM4ZaH.jpg"
-  },
-  {
-   "ts": 1797631820.89325,
-   "title": "Эдди Мерфи снимется в сериале Гая Ричи",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://www.kinonews.ru/news_144749/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w780/d3ZDvSpmVOfI3rESnlk6x1Y67E1.jpg"
-  },
-  {
    "ts": 1797652037.6076632,
    "title": "Вселенная Halo получит полнометражный фильм от Skydance",
    "rubric": "Сериалы",
@@ -791,7 +771,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798235363.863285,
+  "ts": 1798237458.5550888,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
