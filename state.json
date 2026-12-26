@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797713208.932201,
-   "title": "Скарлетт Йоханссон — о роли в сиквеле «Бэтмена»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/4uaHnYDDpUTj0nCg6YqBKab50YW.jpg"
-  },
-  {
-   "ts": 1797715663.3737993,
-   "title": "Для 3 сезона «Грызни» уже ищут актеров",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tWmpfMU9zU2d0TkJNTTNYR0prTjUyX08zTXhvdGt3YXFReXliTjEtaTFVT3g1Wk1BRWM0aVF6aHJ3TGMtcTkwbDNnWWVaWTVUc2xJNFU1b0M0emRyZWJGaUZoMEllbWZpNnNSM1l2S0cxQVFnRXpWMHRKT3lUdw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg"
-  },
-  {
    "ts": 1797721096.0021088,
    "title": "Скарлетт Йоханссон сыграет в фильме «Бэтмен. Часть 2»",
    "rubric": "Кастинг",
@@ -583,7 +563,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798317008.3687215,
+  "ts": 1798320746.9370735,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
