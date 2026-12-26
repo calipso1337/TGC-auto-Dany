@@ -1,27 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797693870.8867154,
-   "title": "4 сезон «Магической битвы» получил новый трейлер и дату премьеры",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ZeTRSSzUwZTk0c283MTlCamoyV3ZRX3RwUklVYjQyQ2tRbjg4NHhoUVRwei13SG9NMU9xcENJWFN2eUpzeU5td0xWY3FyOF9WcVZBaGhxRGxTTGpWMndsODAxVGVMcFVZcHZJTTljd1ptQWJVZjctY0k4OA?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQXluWDRnT2lCQUtMZ240d0xLblVsZmJUMGZXdXdNQnZreXpsUURyMmxXQS1KYVNpYkszNjVTeFFyWWNSdEdCOFJVRUVnQzFtU25CYUFzOFBTTVBpQnczRlptU2dscmV0TW9Oc2VOb1RXSkcxd0NXTEtfeHJ1QkZLMTdEaFdsRGtFeS1iNWVOcEF6eGJGLUJ2NEZqTHo1UzNf?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/imFE1Aeex1K5wMazVgUCRoH56th.jpg"
-  },
-  {
-   "ts": 1797696553.5708327,
-   "title": "Сериал «Спартак: Дом Ашура» спасён и получит второй сезон",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDBSeWJNbGUxaGxYeFVNb3p5SUdJWXplOUpoOWZtdW5VS1BSZkNndXdYeTNQMUs2VEpHR1Y5V21zbzdaV2RRUW0zc2RqOXdxTVFUeUZDa1p6NVNZRlBQcnFjZXZzQXZtekJLY3NhMTFYTzV0VlI0Nk4zQmRJemtqaGFUMF9CQ3NMb3IwLVRqM1VpSW9oMFdPM1Y2dVA5UWRzZlZaUVZIZ1ppQ1NPOEUzUmREaU5WeDdUYXZxcHhJVTA?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/c78kbj781ddvmSn5mgLWFQbC7di.jpg"
-  },
-  {
    "ts": 1797702739.1821666,
    "title": "Янг Мазино и Кристофер Экклстон сыграют в сай-фай триллере «Морская звезда»",
    "rubric": "Кастинг",
@@ -637,7 +616,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798298042.0298927,
+  "ts": 1798302456.978322,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
