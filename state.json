@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797691214.906062,
-   "title": "В новом «Гарри Поттере» первому матчу по квиддичу посвятят целую серию",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVzFualZnQ0VrSGRlLUNHNUJ3WjVSQ3ZwZUZBcXdFaERLRXp0N3hYS0xpQWtKam1PRWVxSWluMUpoRUdYZ1ZidkFXZGdyMGxKQXNCajg2QWt3TEdEWm1kb3Ryc0N3Y3lBc0hOQXNISlFQNlhpZGxZdHVUUTZWQkRpZ0V0WGM1TmtlaHYzU0Y4RURJeEUwWDdRc2xJTmZSR3RNNFNfZGFSNUl6ZXJhU0VLM05rQ3FxWnBUZ0ZGbElqUmRKRjBXbmowNF9idTdzYmtUaWEyVnB3NjByQ3ZsZlJybEhEeWxCczdvX0NyQVpR?oc=5",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSzFTMnZZTG9jZ202N3NLMXRfOXBwa3h0NmdXQ3E3R3FsYzZxYnRmNUlLazFQQ0RnYXlZZER6VTFuTDFvYnR2ZWxQbDNNTmktOWtUSExENUdGT0JUMGppRWQ1dGU2NjlzWFlvaW56a1hWcjdWU3J6T3QweDI2angweEdTU0JVNWIwVW9oRmNvbHF5V08wa1N0TVl3NFI2elVTenVtTHpIMVNTbVFmZ2hxNEM4Vms2eV9ubWhHQ2xaZnZUZTFlOHJrbdIBzgFBVV95cUxNYUI0RGNMc2ZnQy1VYnVCWkdDSGVIYy1UUW5IOXQ2UW54ZG9WTFFhRThNZGRTS0xxd3RsNzhMT3hfZFJSSEQxZW5FS3ZEMjhOZ1BwNTh1N1g0M0ZQbk5zLTRhU0dmYVRfd21WekN3UmdQTU1XQWlMcnhXMVhsa1AzYXVSQmI1UW9GVktTa2l4aDc4M3hwTVNZaG5ULU9mUjd5VXdrbzhOSktPQ0VIdUhXS0NmV3dKS3g0ZnJRdGQwbkU0azBvRlVCMTNQZnJydw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/26MCwfwuARprid6gIdyx1TY0jOb.jpg"
-  },
-  {
    "ts": 1797693870.8867154,
    "title": "4 сезон «Магической битвы» получил новый трейлер и дату премьеры",
    "rubric": "Трейлер",
@@ -648,7 +637,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798294162.6265438,
+  "ts": 1798298042.0298927,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
