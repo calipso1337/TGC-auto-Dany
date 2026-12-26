@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797652037.6076632,
-   "title": "Вселенная Halo получит полнометражный фильм от Skydance",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://collider.com/halo-movie-confirmed/",
-    "https://collider.com/warcraft-series-fallout-producers-jonathan-nolan-lisa-joy/",
-    "https://www.hollywoodreporter.com/movies/movie-news/skydance-halo-movie-warcraft-tv-series-1236780621/",
-    "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
-    "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/fM845n4lxpX3GtTo1DGvjSVAv1Z.jpg"
-  },
-  {
    "ts": 1797655934.791375,
    "title": "Мэтт Дэймон и Бен Аффлек узнали, кто из них лучший актёр по версии Netflix",
    "rubric": "Индустрия",
@@ -771,7 +757,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798237458.5550888,
+  "ts": 1798257326.9066887,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
