@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797680857.4925752,
-   "title": "Анонсирован новый фильм «Моя геройская академия»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdzNwVVVVb0NneUp6ZzRhdFd3ekFscmd0Z3MzLXlIcVlCaGN6TEdUdXFsUGg3aGZmR1p2ZFVFTTNDN2tJcy0wdUFMYXFXUkZ3X1hJaFNla1R1eEZjTXhyNzFpelhyRDM2b2xmeWtMUm9PbUlfZTdHbHNFeDdUZl9sS3VmZ2lmM0FwMVhSQ0s3MWpTYXhiWVhxSjlWaFVSc0wwZDdaMmVFMEJkTk80LVE?oc=5",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSkJNQ3RUa21oUjVVYkNzY3FOOWFuMy14SU5CZV9jWHpKTVhqWnNzcWVZaEI1SU1vbmJfZHNmTHdybmlkcmpnbzBKeWhFSGhDWHFSRHZQRjZMRHYwenM1ZmhWa3daR0NkRmd6OS1zUC1Gc3lXUUtnZUptelJ6aVdrck5vRDRETThKZHFxOHdIbURGZDEzTUk3MUlSYnRRbkFfWXBmUy0wZmU1WGM1LV9obUIyUEQ3aXhrVkNzaHVuclZ4d0JSOWN4dUxiNW1TUUV4R1ZUQXdjbzI0NnAyS1BYeENlRGZCWUMyYXhv0gHwAUFVX3lxTE5PbF9DaTVFSzc1aGtxMko4QU5MRTRkeFdYZnN2Vlo1WXJTUU5wSlBLNTJ3bG5GYlhTNVBYcmJkVVFSSGQ1R0hKQk9fV05oQ0Q2WjZrMnVscVktVkhVTXEtYmJfQ3Vtc1B4VWtWQWgzVHJCdnhaMHVONTVJUzliRnZNOHUyMEEtZFFmY05CZEs4aXJqZ2IwMXE3TGhxOUltejZVV0Nvdzc3OGF3OUoybm5NNG93R09WUE0yVjRNM2s5QU9IVi1aRnlfQTA5RWUzZ2NUd3F2QUE1cHowTWlhakRydU1vYUdxRjRJQmU3YXNfNQ?oc=5"
-   ],
-   "image": "article",
-   "image_url": "https://variety.com/wp-content/uploads/2026/09/My-Hero-Academia-You-Say-Run.jpg"
-  },
-  {
-   "ts": 1797682755.6287825,
-   "title": "Новый «Чужой» может обойтись без Рипли и «Вейланд-Ютани»",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMnh4cUpjMDdQVXJHVllEcnFwMjdHZndLSzRLRW82MmVRdWRhaWNtVEJIdjVRaTBEM2dpNkdFSy1TaUNYazRPTkZkUVhsdEE1Y0NnZ2ROaFFTTDB0d1JxZDNBclRsc2ViWDQ2Z1R2SUN0Wjhnd0ZRR0M4cG5xVmlUWWRNMEJBNndhSnQtZnplYzZubWhRMk5uVWhqZ1libTEwZTlrRkhEQ1NNZVVjMHBOZXM3dGROS0M5NFVqeUc3OG9ZWDQyZU1saW51ZTdmT2NwUDNVREwwTVVwWjBzUDMtQnNRV1ZCUTNMSTEzUUlJcw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg"
-  },
-  {
    "ts": 1797688138.562967,
    "title": "Анонсирована игра «Война за Вестерос» с участием Джона Сноу",
    "rubric": "Сериалы",
@@ -680,7 +658,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798283744.6659367,
+  "ts": 1798289391.8456097,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
