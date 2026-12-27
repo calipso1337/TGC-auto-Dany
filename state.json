@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797793847.3579926,
-   "title": "Тома Харди заподозрили в срыве съемок 3 сезона «Гангстерленда» из-за GTA 6",
-   "rubric": "Слухи",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNcDNjTDFaNG1KYzVWUDhOeXF6RWE3RkpaQzlUOHYtV2lzdWJfSERWMmJvRmJ4ZHE1Sk9BSW5GR3NGMURSRzFmRC00cC0ybU9sdV9IQjlXVzlZMVBMOXg4WTQ4eFgxVEd1QjEwVEt3QzMwLUlMVmVlUU9TZXBIb2V5MHNjUk9ZemJidGtieHQxU0RiOVhYTDB0UC1DSjRUQQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/d81K0RH8UX7tZj49tZaQhZ9ewH.jpg"
-  },
-  {
    "ts": 1797798120.0952086,
    "title": "Первые кадры сериала «Гарри Поттер»: Джонни Флинн в роли Люциуса Малфоя",
    "rubric": "Сериалы",
@@ -387,7 +377,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798396946.879606,
+  "ts": 1798401389.1667452,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
