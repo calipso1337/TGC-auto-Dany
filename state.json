@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797721096.0021088,
-   "title": "Скарлетт Йоханссон сыграет в фильме «Бэтмен. Часть 2»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/naZFeXyIBdqIZo1JjSrrhbcTB4P.jpg"
-  },
-  {
-   "ts": 1797737907.4124725,
-   "title": "«28 лет спустя 3»: Дэнни Бойл объяснил, почему Sony не спешит с триквелом",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/2rIPm9RsSwlr3Zpf9uYY266pH1Q.jpg"
-  },
-  {
    "ts": 1797739697.212718,
    "title": "Ричард Келли хочет снять продолжение «Донни Дарко»",
    "rubric": "Индустрия",
@@ -563,7 +543,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798323742.654713,
-  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
+  "ts": 1798342963.6581707,
+  "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 358, in publish\n    telegram.send_with_preview(chat, caption, res[\"trailer\"])\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 25, in send_with_preview\n    return _api(\"sendMessage\", data={\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendMessage: Unauthorized\n"
  }
 }
