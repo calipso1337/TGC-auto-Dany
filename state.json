@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797769935.740911,
-   "title": "ТНТ и «Кинопоиск» выпустили финальный трейлер сериала «Тайный город»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGJUQWpGdkdUV0F6bURWTzhrWHBvRlJZd1hiU0xfNHRMUTM2alkwRjBkVFZ0LTNpalBsekhWcWhDOVZXVlQwcW0zU2tKTWVHaGttUmxqNUF5c2loREt1SlQxSDl3VGhrT0NqcDBpOW11UUMtcVFvUFVHckhYS1JYRDhNZ1p4eVBHU3dFazA5NWxRaWVOdHA2VFZuVktYZk05ZW1XeUU1cXBySDNuQUtNRHk0VWVzbWlOcGJqMWdjc2lRNTQ3MlRWSXRn?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1797773627.9450877,
    "title": "Завершились съемки пятого сезона сериала «Ричер»",
    "rubric": "Сериалы",
@@ -464,7 +454,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798369948.8886752,
+  "ts": 1798375075.8267362,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
