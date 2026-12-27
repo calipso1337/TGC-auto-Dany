@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797785884.2778091,
-   "title": "Опубликован тизер третьего сезона сериала «Фоллаут»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aa3I0Q1JYYWhyVC1kRHpvSTZ1aXBoV1NldTlmRHVRM3dXckZMUVFlT01sQ3ZraWlxWXRVTXlfV1VrN2xMMzhPT21qcGZrX0k?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg"
-  },
-  {
-   "ts": 1797786866.9209795,
-   "title": "Трейлер третьего сезона аниме «Магия и мускулы»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNY2JlQ29XbHdhc19RcGFoRlVGLU1UNjdRR3M1SDlxMEJIalVkbHhqcmttWGlpVFU3N291aFlkVVgzeTJxaXFLbUpFLXVpWS1NRXIyNFpoaDZCRDU3dnlWSnI5bW5yQmpvUTZVN0pZZGw5by1wTURMX0h4bEl3X0pUTXhKRzFaOVFLTFlqY296amtEeDZQRFV4OFpuN1c2Tk5HLVY0NGF2Zm81ZXpFQm03VFBkSFRpYmtlaUFuRW5NSlN4dXFZelNIV0NpQWJWRUVHM1E?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1797791596.2763338,
    "title": "Дени Вильнёв обошёлся без ИИ при создании «Дюны 3»",
    "rubric": "Индустрия",
@@ -417,7 +397,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798388420.2273545,
+  "ts": 1798393563.7166467,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
