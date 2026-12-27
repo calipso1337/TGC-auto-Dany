@@ -1,20 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797756683.435266,
-   "title": "«Человек-бензопила» вернётся со вторым сезоном летом 2027 года",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR0dpQ0ZVVjh3WWEzZXJXSWt6TmRRNVJMd2JWa2pPT3B3Ym5vQXdGMjU1SGYtdkpwclRqQUR2VVZDRjF6RnRPSVZBNDZDWnoyaU5SeHV0ZW5jRUxyejJYUDl0aEluQjY2VnZZeFVSZVRqQVBUU1M4ajh5QUpVNFJrSmZ2bG8tQU0?oc=5",
-    "https://screenrant.com/chainsaw-man-season-2-summer-2027-release-date-trailer/",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2U1cjNnVGJILTd4aGc5Nmk2QjZXVW9HU3NMN3JEZ2tONG8xbUs3b0hTZmg3MTUyVFVxSW5uVXMxZmVPXzVEbm5xT3pwTHpjRjhtUEoxUkx6Nl9ZQ3F4WC1wV1VIb2RjSk0xMTB5TEI0SW9xbEhuTldDUFI2MVZCWnRhR00wMVNma09ZUXdqTTNMMFYyUmhaQjA5SnZUb2paWE9HX2lmOA?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHMjBzTERYeTM0b0JYSEd4QmFuYUlaVjhndXMybEgtSG5mRy1lQkNHZlowT05ocjdFeWhrRnBFcWJHZnJtbE1QbUtoUjh2c0NIWnhUS3JJVzJ2eXhmZDhxdExrdw?oc=5",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUmlDdVNNNWtrMmhzS3hQWmZ2UDNBamJMMEdpZUZ6aEQ2N1diTkNPMFFVWXZSSG01TXQwbzZPS2sweHhYSDZiY1RPS205R3F1Ym9CcjFOUHFHMnZ6dEpYdlBJbmJNRXVlVkkxYjBDbnZuUmlWMzVsOXBHSGlDazJibTdUVVVlZ2RZbVJDZHpuMG9TUnZpd2RveFBIZk44bFczRmJHd3Rhc3VTVnU0Q29XTEo2SDRheG4wZkZPVEMwQ0NwbWxlczdjU1JkYlVrY1ZTMHVZOWxLOVJLN2dFUG9F?oc=5"
-   ],
-   "image": "banner",
-   "image_url": null
-  },
-  {
    "ts": 1797759867.4523938,
    "title": "Сериал «Секретный уровень» официально продлили на второй сезон",
    "rubric": "Сериалы",
@@ -500,7 +486,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798360458.9535785,
+  "ts": 1798363010.2736764,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
