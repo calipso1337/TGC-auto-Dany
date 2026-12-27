@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797745207.9665587,
-   "title": "Аниме «Дандадан» получит фильм и третий сезон",
-   "rubric": "Премьера",
-   "urls": [
-    "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/9f3YOHjVhoejYYtB9zZWCL5OlC2.jpg"
-  },
-  {
-   "ts": 1797748191.2896104,
-   "title": "Аарон Тейлор-Джонсон похудел ради хоррора «Вервульф»",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/aaron-taylor-johnson-werwulf-preparation-diet-silence-1236780760/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/1FJ1T657TcQFqavlf4blZayajOr.jpg"
-  },
-  {
    "ts": 1797752115.4072678,
    "title": "Тимоти Шаламе призвал ограничить ИИ в эфире SNL",
    "rubric": "Индустрия",
@@ -533,7 +513,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798349490.9865062,
+  "ts": 1798353828.4285774,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 358, in publish\n    telegram.send_with_preview(chat, caption, res[\"trailer\"])\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 25, in send_with_preview\n    return _api(\"sendMessage\", data={\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendMessage: Unauthorized\n"
  }
 }
