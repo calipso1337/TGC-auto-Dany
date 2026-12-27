@@ -1,16 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797773627.9450877,
-   "title": "Завершились съемки пятого сезона сериала «Ричер»",
-   "rubric": "Сериалы",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbFVNeml1ODZKcEtQQUdkaUtoSlJkTmxDWmlraXlPR2RzQXdtcDNIQktvYUstbm5ocjlfVDdxc2JNVF83X1pzeFM0V1g3VmxxWGlfRzZpVjVMVUEwN05CXzFKRDJVS3g3Y3FyaWp2TTdkb0tLSUYzMWxhX0k5WUd6bmo4ZVR3Vkk2VUJHZFIxd2VMS0ZDUzBDRDk4WXRIby01bXdZeHZyMHlDYW92MXMydE5TenhkaFVscXAxcC0zTUp4eU0?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/JYgqp8g2kI3SEus9XBDSHukfBN.jpg"
-  },
-  {
    "ts": 1797778441.3317575,
    "title": "Кевин Файги: Мстители: Судный день перезапустят MCU",
    "rubric": "Индустрия",
@@ -454,7 +444,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798377080.6882849,
+  "ts": 1798380654.8647277,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
