@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797842796.7400427,
-   "title": "Каст «Острова сокровищ» Ридли Скотта",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Fa2g4OFZKTkp4Yk1CMlpSTmYyUEJHN2I2SklYVUlpbTJiMHgwNy1palM4UU1tVFR1c1BBcWRyRmJkU19FTUFMaUhvellKZm1vQm9GOFdyMVNNai1BQzVqRXlsbGU2enY0TFI2Y2FkTDI3UEdJcTUwM2U3TQ?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/frfbAejN3wD1eCzxzNQTSy6hK6X.jpg"
-  },
-  {
-   "ts": 1797845855.2115648,
-   "title": "Трейлер хоррора Play House от Focus Features и Blumhouse",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/treyler-horrora-play-house"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/adokp1PQlFPXc3uCNC7MHtZ6yNS.jpg"
-  },
-  {
    "ts": 1797849892.0100482,
    "title": "Новые кадры второго сезона «Асоки»",
    "rubric": "Сериалы",
@@ -280,7 +260,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798447281.7077398,
+  "ts": 1798451330.139785,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
