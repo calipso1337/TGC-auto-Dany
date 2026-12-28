@@ -1,17 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797890039.3408864,
-   "title": "Первые кадры хоррора «Джейсон» — тринадцатой части «Пятницы, 13-е»",
-   "rubric": "Премьера",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmaHpBSFdWdk9oUHhJeWdNcUhrdldtT3JZOUIxQWVmRllJOHRTOHJNM1RfckFpeW5iaWItYjJNc3VTRUtMelhaVVRn?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTE9fUldvVmxYV1BUS29JbGw3ZlVwX2JIQldKMTRkTVZhYl9QeE1rQ01pVGlnb1NvU21BNndtdGNOZGsyVE81NVktbmpyNVFDbk9oWVF5RE9PSC1NUGFTZ2dhOUxkQXhmQnZsNHJzNXRCcVVNX0F0WC1haXdPRjlpT0Z1OTEyTjhoYnExWVNZNTFlR0piRGRUbVUyUUtBaDJ6a1lycWxTV1Q?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/26XwKS2aP2COh3QuWL7eZOW0o6Z.jpg"
-  },
-  {
    "ts": 1797892180.021614,
    "title": "Дени Вильнёв объяснил, почему выбрал Роберта Паттинсона на роль Бонда",
    "rubric": "Индустрия",
@@ -153,7 +142,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798493364.4500525,
+  "ts": 1798496245.279677,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
