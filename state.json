@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797935396.1060693,
-   "title": "Сиквел «Однажды в… Голливуде» с Брэдом Питтом выходит на Netflix",
-   "rubric": "Премьера",
-   "urls": [
-    "https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg"
-  },
-  {
-   "ts": 1797938875.938945,
-   "title": "Xbox и Skydance экранизируют Halo и Warcraft",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOFhhYmZnd1RrcEdpZGktTnpWUVhHbF8xZklsQnFlRTYyUmo3U0ZqN2x1WHdzZjJERW12blQ5M2VJWmUwU0pGZkR3aEd0X2lCV2tYREctWUk4TDI1SmdURzh5X2F3TXRrRXVHVWZZNHZxeHNyVXVReXBvX1lSMXRvdlJOMzROYnNfVE5ZVnE0b2dEZnRwRjZpWlUtYzdrbXJIR3NfbndudjY3dlpZbEVNMzJ2bmR3SUJZbXBPR1dPd1Y0RmVVR0xaN1dfMWI4VkFIWV9TNDNZc2g?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/enh4mJN5UmAusxcRoWInIPrO1G2.jpg"
-  },
-  {
    "ts": 1797943497.25306,
    "title": "Джиллиан Андерсон получит почётную премию лондонских кинокритиков",
    "rubric": "Премии",
@@ -66,7 +46,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798539051.5672905,
+  "ts": 1798544789.6505184,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
