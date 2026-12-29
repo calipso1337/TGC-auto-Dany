@@ -1,28 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797927591.1507401,
-   "title": "Скарлетт Йоханссон в трейлере «Изгоняющий дьявола: Мученики»",
-   "rubric": "Трейлер",
-   "urls": [
-    "https://www.film.ru/news/vtoroy-treyler-izgonyayushchego-dyavola"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg"
-  },
-  {
-   "ts": 1797930696.598567,
-   "title": "Лиам Нисон высказался о возможном сиквеле «Заложницы»",
-   "rubric": "Слухи",
-   "urls": [
-    "https://www.kinonews.ru/news_144797/",
-    "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
-    "https://deadline.com/2026/12/liam-neeson-future-taken-franchise-exhausted-1237256318/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/ysCmtf9Y9fLDChZ88PXId5RbLP1.jpg"
-  },
-  {
    "ts": 1797935396.1060693,
    "title": "Сиквел «Однажды в… Голливуде» с Брэдом Питтом выходит на Netflix",
    "rubric": "Премьера",
@@ -88,7 +66,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798531893.0395174,
+  "ts": 1798537572.8881788,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
