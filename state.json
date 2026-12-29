@@ -1,19 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797920703.6289732,
-   "title": "Сцена после титров «Мстителей: Судный день» доступна всем",
-   "rubric": "Касса",
-   "urls": [
-    "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
-    "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
-    "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1pxMjdJWGVhd2JJN25aVVZ2Z0pkeERjM0RYZDJrUnlEU2tEUHZWcndxVnB4ZmNRaXo0UUtHT2Z4ZURray1RUFExN3lWTFZ5Z1dVS3V2M1FrdHBrcEsyZWVKUkpHWHR1YVNvMGhFMU9xeUR4cWEzZjlERnNiaFlqVXRwME1TbUhPTDBoRWl2SUZKNk1MdFc5YWd6ZzBGZXZGSVM4Vw?oc=5"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/w1280/hCzWbUoksNNCIjrLmyyYDRnI410.jpg"
-  },
-  {
    "ts": 1797923901.547875,
    "title": "Дэвид Коренсвет о сиквеле «Человек завтрашнего дня»",
    "rubric": "Индустрия",
@@ -112,7 +99,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798520886.3840299,
+  "ts": 1798526027.4526846,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
