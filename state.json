@@ -1,26 +1,6 @@
 {
  "posts": [
   {
-   "ts": 1797892180.021614,
-   "title": "Дени Вильнёв объяснил, почему выбрал Роберта Паттинсона на роль Бонда",
-   "rubric": "Индустрия",
-   "urls": [
-    "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
-  },
-  {
-   "ts": 1797908876.6486847,
-   "title": "Дэниэл Рэдклифф не вернется к роли Гарри Поттера",
-   "rubric": "Кастинг",
-   "urls": [
-    "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/"
-   ],
-   "image": "tmdb",
-   "image_url": "https://image.tmdb.org/t/p/h632/uUFfo8RANo7tuckB6AZAnESne55.jpg"
-  },
-  {
    "ts": 1797915386.3660607,
    "title": "Джейми Дорнан рассказал о поддержке Иэна МакКеллена на съемках",
    "rubric": "Кастинг",
@@ -142,7 +122,7 @@
  ],
  "last_post_hour": "2026-12-22 17",
  "last_error": {
-  "ts": 1798496245.279677,
+  "ts": 1798515854.237212,
   "text": "Traceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 361, in publish\n    telegram.send_photo(chat, res[\"photo\"], caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 391, in main\n    publish(res, dry)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/main.py\", line 364, in publish\n    telegram.send_photo(chat, images.make_banner(res[\"post\"][\"title\"], res[\"rubric\"]), caption)\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 17, in send_photo\n    return _api(\"sendPhoto\",\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/TGC-auto-Dany/TGC-auto-Dany/telegram.py\", line 12, in _api\n    raise RuntimeError(f\"Telegram {method}: {data.get('description')}\")\nRuntimeError: Telegram sendPhoto: Unauthorized\n"
  }
 }
